@@ -69,4 +69,3 @@ Multiplicative and Additive Attention introduce additional weight matrices, whic
 2) ![Validation Loss](/images/Validation_loss.png)
 ![Training Loss](/images/train_loss.png)
 
-dddd
