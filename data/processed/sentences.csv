@@ -1,0 +1,1131 @@
+sentence_id,entry_id,headword,headword_en,khowar,english,english_raw,khowar_raw
+1,,,,ہیسہیس دورواباداریر۔,He got the house settled and functioning properly.,He got the house settled and functioning properly.,ہیسہیسَ دُوروَابادَاریر۔
+2,1.0,اپاک,mouth,ڈقو اپاک ݯ ھ موران۔,The boy's mouth is hurting.,The boy's mouth is hurting.,َ)۱َ(َ ڈقو اپاک ݯ ھَ مَوران۔
+3,1.0,اپاک,mouth,ای اپاک لو دی نوپرائی۔,He didn't even say a single sentence.,He didn't even say a single sentence.,۲(ََایَ اپاک لو دیَ نوَپرائی۔
+4,1.0,اپاک,mouth,تہ اپاکزوالو۔,Your mouth is sweet.,Idiom. Your mouth is sweet. (i.e. you say good things),۳(ََتہَ اپاکَزوالو۔
+5,2.0,ا تر وݯیک,"to tear, rip",مہ پیٹیک ا تر وݯی شیر۔,My doputtah scarf is torn.,My doputtah (scarf) is torn.,مہ پیٹیک ا تر وݯیَ شیر۔
+6,3.0,ا تیک,"to enter, go into",ہیس رغیشٹی دوری ا تیتائی۔,S/he went into the house early.,"S/he went into the house early. (as in winter, when the days are short)",۱(ََہیسَ رغیشٹیَ دوری ا تیتائی۔َ
+7,3.0,ا تیک,"to enter, go into",دکانی ݯھوغ ا تیتائی۔,A thief entered/broke into the shop.,A thief entered/broke into the shop.,۲(ََ دکانیَ ݯھوغ ا تیتائی۔َ
+8,4.0,ا چو غن,liquid,ا چو غن شیاقکورے۔,Make thin mud.,Make thin mud (i.e. too liquid to carry in a spade).,ا چو غنَ شَیاقََکورے۔
+9,4.0,ا چو غن,liquid,ا چوغنیو متےدیت، ݱاقیو ت و پیے۔,Give me the thin liquid part; you drink the thick part.,Give me the (thin) liquid part; you drink the thick part.,ا چوغنیوَ متےدیت،َݱاقیو ت و پیےَ۔َ
+10,5.0,ا څ,spring,سونوغرا ا څ بو شینی۔,There are many springs in Sonoghor.,There are many springs in Sonoghor.,سونوغرا ا څ بو شینی۔
+11,6.0,ادراخ,"hillside, mountain slope which has usable resources",پایان گنی ادراختو بیمان۔,I am taking the goats to the hillside.,I am taking the goats to the hillside.,پایان   گنی ادراختو بیمانَ۔
+12,7.0,ادینا,Friday,ادینا دوݰاوشوئی۔,Friday was yesterday.,Friday was yesterday.,ادیناَ دوݰَاوشوئی۔
+13,8.0,ارقا,upper back,مہ ارقا ݯ ھموران۔,My back is hurting.,My back is hurting.,۱(ََمہ ارقاَ ݯ ھموران۔
+14,8.0,ارقا,upper back,ارقا کوچھاوے۔,Scratch my back.,Scratch (my) back.,۲(ََارقا کوچھاَوَے۔َ
+15,9.0,اڑوک,pumpkin,اڑوک شخ نوکوسانا؟,Aren't you going to make pumpkin curry?,Aren't you going to make pumpkin curry?,اڑوک شخ نوَکوسانا؟
+16,10.0,اڑی,duck,اڑیو خون اڑیوگیردانہ۔,The murder of a duck is its own fault.,Proverb. The murder of a duck is its own fault. (Applied to a person who knowingly invites harm to himself.),۱(َ اڑیو خون اڑیوََگیردانہ۔
+17,10.0,اڑی,duck,ہیہ سال اڑی نو ہانی۔,This year the ducks haven't come.,This year the ducks haven't come.,۲(ََہیہ سالَ اڑی نو ہانی۔َہیہَسالَاڑیَنوَہانی۔َ
+18,11.0,اژیک,to be born,اژیلیاژیکو بومبراکی کوسی۔,On the birth of a baby we congratulate each other.,On the birth of a baby we congratulate (each other).,اژیلیَاژیکو بومبراکی کوسی۔
+19,12.0,اݱغال,wife,تہ ژاؤ اݱغالداریاریرا؟,Has your son gotten married?,Has your son gotten married?,۱(ََتہ ژاؤ اݱغالداریَاریرا؟
+20,12.0,اݱغال,wife,جم اݱغال موشو زندگی۔,A good wife is a man's life.,A good wife is a man's life.,۲(َ جم اݱغالَ موشو   زندگی۔َ
+21,13.0,ا سپرو,blossoms,ژوڑی ا سپرو کوریشینی۔,1 The apricot trees have blossomed.,(1) The apricot trees have blossomed.,۱(ََژوڑی ا سپرو کوریَشینی۔
+22,13.0,ا سپرو,blossoms,ڈقو سو ا سپرو ن سانی۔,Pox came out on the boy.,Pox came out on the boy. (The boy has smallpox.),َ ڈقوَ سَو ا سپرو ن سانی۔ََ)۲( (2)
+23,13.0,ا سپرو,blossoms,ا س پوسار ا سپسار دوریاسورا؟,Is my younger sister at home?,Is (my) younger sister at home?,ا س پََوَسار)   ا سپسارَ دََوَریََاسورا؟
+24,15.0,ا سپہ,our,ا سپہژغہ بو ا ݰاک۔,Our place/region is very cold.,Our place/region is very cold.,۱(َ ا سپہَژغہ بو ا ݰاک۔
+25,15.0,ا سپہ,our,ا سپہگوسیان۔,We are coming.,We are coming.,۲(َ ا سپہََگوسیان۔
+26,16.0,ا ستاد,carpenter,ا ستاددار تچھیران۔,The carpenter is smoothing/fitting the wood with an adze.,The carpenter is smoothing/fitting the wood (with an adze).,ا ستادَدار تچھیرانَ۔َ
+27,17.0,ا ستاذ,teacher,ا ستاذ سباق ݯیݯھیران۔,The teacher is teaching a lesson.,The teacher is teaching a lesson.,ا ستاذَ سباق ݯیݯھیران۔
+28,18.0,ا ستری,"female, feminine",پائے ا ستریچھانیاریر۔,The goat gave birth to a female kid.,The goat gave birth to a female kid.,پائے ا ستریستریَچھانیََاریر۔
+29,19.0,ا ستور,horse,ا ستور ہلیئک گران بیتی شیر۔,It has become expensive to keep a horse.,It has become expensive to keep a horse.,ا ستورَ ہلیئک   گران بیتیَ شیر۔
+30,26.0,ا شپیرو,white,اریر۔ سمان,The shirt was too short for me.,The shirt was too short for me.,َاریر۔سمان
+31,27.0,س,,یورئوےپ ا ھکوڑشپیرو جم ا شن. ا بوش پر اسمان ݱنگزمین ڈنگ۔ وخیک,A white Chitrali hat is a nice thing.,A white Chitrali hat is a nice thing.,یورئوےَپ ا ھکوڑشپیرو   جم ا شن).َا بوش پرََ))۱۲((   اسمانَ ݱنگَزمینَ ڈنگ۔َ     وخیک(2)
+32,29.0,ا سنیک,to swim,چھ ویورو۔,The boys are swimming in the pond.,The boys are swimming in the pond.,چھ ویوَرَوَ   ۔
+33,30.0,ڈق چھتو ا سنینیان ا شٹ وریک,"to run away, escape",ݯھوغ پو لوسوموڑار ا شٹورتائی۔,The thief escaped from the police.,The thief escaped from the police.,ݯھوغ پو لوسوَموڑار ا شٹورتائی۔
+34,31.0,ا شٹوک,"play, game",ڈق ا شٹوککونیان۔,The boys are playing/dancing.,The boys are playing/dancing.,ڈق ا شٹوکشٹوکَکونیان۔
+35,32.0,اش رو,tears,اشر وانغوݯار کوریمہ نسہہائی۔,Weeping a waterfall of tears s/he came to me.,Weeping a waterfall of tears s/he came to me.,اشر وانَغوݯار کوریَمہ نسہَہائی۔
+36,33.0,ا شلاک,"unfermented, unleavened",چپوتی ا شلاکبیرائی۔ مہ ژارے نوہوئی۔,The bread turned out to be unleavened; I wasn't able to digest it easily.,The bread turned out to be unleavened; I wasn't able to digest it (easily).,چپوتیَ ا شلاکََبیرائی۔مہ ژارے نوَہوئی۔
+37,35.0,ا شلوک,"piece, shaving, chip",تروئی ا شلوکانسورا چائے لوچھیتائی۔,Tea was made with only three chips of wood.,Tea was made (lit. boiled) with (only) three chips of wood.,تروئی ا شلوکانَسورا چائے لوچھیتائی۔
+38,36.0,ا ش لوک,dried up,بݯھوڑ لیشوؤدیئی ا ش لوک کار دو۔,The calf unobserved sucked the cow dry.,The calf (unobserved) sucked the cow dry.,بݯھوڑ لیَشَوؤَدیئَیََ ا شَ لوک کاََر دُو۔
+39,37.0,ا شلیک,smooth,جم ا شلیکدارو گناسانگیے۔,Bring a nice smooth piece of wood.,Bring a nice smooth piece of wood.,جم ا شلیکَدارو   گناسَانگیے۔
+40,38.0,ا شناری,thing,کیہ ا شناریمتدوسانا؟,Do you want to give me something?,Do you want to give me something?,کیہ ا شناریَمتَدوسانا؟
+41,39.0,ا ݰاک,cold,چھ ویومہ ا ݰاکاریر۔,Last night I felt cold.,Last night I felt cold.,چھ ویوَمہ ا ݰاکَاریر۔
+42,40.0,ا ݰ کما,stomach,ڈقو ا ݰ کما ݯ ھم وران۔,The boy's stomach is hurting.,The boy's stomach is hurting. (The boy has a stomach ache.),۱(ََ ڈقوَ ا ݰ کما ݯ ھم وران۔
+43,40.0,ا ݰ کما,stomach,ہے موشو ا ݰ کما ݯ ھم وران۔,That man's stomach is hurting.,That man's stomach is hurting.,۲(ََہے موشو ا ݰ کَماَ ݯ ھم وران۔
+44,41.0,اف,down,ا وغ اف بیران۔,The water is flowing down.,The water is flowing down.,ا وغ اف بیران۔
+45,42.0,ا لو,potato,ا لو م دگلاشٹہ جم بونی۔,Potatoes grow well in Madaglasht.,Potatoes grow well in Madaglasht.,ا لوَ م دگلاشٹہ   جم بونی۔
+46,43.0,الیک,to take away,ت ھویکو الیکو بوسا؟,1 Can you carry the rifle?,(1) Can you carry the rifle?,۱(  ت ھویکو الیکو بوسا؟
+47,43.0,الیک,to take away,کومو روڈقو الیکو نوزوئیتائی۔,2 The girl refused to marry the boy.,(2) The girl refused to marry the boy.,کومو رَوَڈقو الیکو نوَزوئیتائی۔َ   )۲(
+48,44.0,امبوہ,many,امبوہ ائی کون نولیتام۔,I didn't find many eggs.,I didn't find many eggs.,امبوہ ائی کََوَنَ نوََلیتام۔
+49,45.0,ام و,"raw, uncooked",حلوا ام و بیرائی۔,The halwa is not thoroughly cooked learned upon tasting it.,The halwa is not thoroughly cooked (learned upon tasting it).,حلوا ام وَ بیرائی۔َ)۱(
+50,45.0,ام و,"raw, uncooked",ام و نو کوری کݰے، خائی۔,"Plow without leaving any gaps, okay.","Plow without leaving any gaps, okay.",۲(َ ام وَ نو کوری   کݰے، خائی۔َ
+51,46.0,ان,high mountain slopes,انت و سختݰئیلی گمب وریشینی۔,There are extremely beautiful flowers on the high mountain slopes.,There are extremely beautiful flowers on the high mountain slopes.,انت وَ سختَݰئیلیَ   گمب وریَشینی۔
+52,47.0,انداؤ,fever,مہمیکی انداؤ ژونی بیتی اس ور۔,My uncle has a fever.,My uncle has a fever.,مہَمیکی انداؤَ ژونی بیتی اس ور۔
+53,48.0,انزیئک,to send,اوا ن ݰان انزیتام۔,I sent a gift.,I sent a gift.,َاوا ن ݰان انزیتام۔ََ)۱(
+54,48.0,انزیئک,to send,مہ برار متے ا ستور انزیتائی۔,My brother sent me a horse.,My brother sent me a horse.,۲(ََمہ برارَ متے ا ستور انزیتائی۔
+55,49.0,انگار,fire,انگار بوغد و بیرائی۔,The fire has gone out.,The fire has gone out. (just observed now),انگار بوغد و بیرائی۔
+56,50.0,انگیک,to bring,ہسے کیہ پائسہانگیکوبیتائیا؟,Was s/he able to bring any money?,Was s/he able to bring any money?,ہسےَ کیہ پائَسہَانگیکوََبیتائیا؟
+57,51.0,اوا,I,اوا ہن ون گیتیاسوم۔,I have come today.,I have come today.,اواَ ہن ون گیتیََاسوم۔
+58,52.0,اوچوہتی,"three days before today , four days ago",جمعہ اوچوہتی اوشوئی۔,Friday was three days before today.,Friday was three days before today.,جمعہ اوچوہتیَ اوشوئی۔َ
+59,53.0,اوچے,and,اوا اوچے مہ دینار کھاڑ ایبا ربار بیر وا۔,Would that I and my beloved were of like mind.,Would that I and my beloved were of like mind. (line from song of Sher-e-Mulk),اوا اوچے مہ دینارَ کھاڑَ ایََبُا ربار بیر وا۔
+60,54.0,اوݯ,"green, blue",گاز اوݯ بیتیشینی۔,The grass has become green.,The grass has become green.,گاز اوݯ بیتیََشینی۔
+61,55.0,اوڑین,a variety of millet,اوڑینژ وتی کہاک جم ائیکوندرینی۔,"By eating millet, hens lay eggs well.","(By) eating millet, hens lay eggs well.",اوڑینَژ وتی   کہاک جم ائیکونَدرینی۔
+62,56.0,ا وغ,water,ا وغ لچ ھوران۔,The water is boiling.,The water is boiling.,ا وغ لچ ھوران۔
+63,57.0,اونشٹ,eight,اونشٹ انا چائے بیرائی۔,Tea was once available at eight annas they say.,Tea was (once available at) eight annas (they say).,اَوَنشٹ انا چائے بیرائی۔َ
+64,58.0,اوہتیری,"day before yesterday , three days ago",اوہتیری بوݰی اوشوئی۔,It had rained the day before yesterday.,It (had) rained the day before yesterday.,اوہتیری بوݰیَ اوشوئَیَ۔
+65,59.0,اوہڅ,bear,اوہڅ دوسیموچیئی۔,"Having caught a bear, to make it into a blacksmith.","Proverb. Having caught a bear, to make it into a blacksmith. (Applies to a situation when a person is totally unsuited for a task.)",اوہڅ دوسیَاوہڅَدوسیَموچیئی۔َموچیئی۔
+66,60.0,اہتی,"satisfied, with a full stomach",اہتی نوہوتام۔,I didn't get enough to fill my stomach I am not full.,I didn't get enough to fill my stomach (I am not full).,اہتیَ نوَہوتام۔
+67,61.0,ا ی,one,مہ ای برارمہ سار لوٹ ا ی څیق۔,One of my brothers is older than me; the other is younger.,One of my brothers is older than me; the other is younger.,مہ  ای برارَمہ سار لوٹ ا ی څیق۔
+68,62.0,ا ی کما,"a few, some",ا ی کما ژون ن وما گونی۔,A few persons have not yet turned up.,A few persons have not yet turned up.,ا ی کماَ ژون ن وما گونیَ۔
+69,63.0,ائی کون,egg,کہاک ائی کوندریتائی۔,The hen laid an egg.,The hen laid an egg.,کہاک ائی کونَدریتائی۔
+70,64.0,ائیہ,up,شاپیر ائیہبیران۔,The wolf is going up the slope/mountain.,The wolf is going up (the slope/mountain).,شََاپیر ائیہََبیران۔
+71,65.0,ا یواک,root,ایواکان نیزی پلیتائی۔,S/he pulled out the roots and burned them.,S/he pulled out the roots and burned them.,ایواکانَ نیزی پلیتَائَیَ۔
+72,67.0,ب بار,"load, burden",ا ی باردارو شور روپیا کونیان۔,They sell one man's load of wood for Rs.100.,They sell one (man's) load of wood for Rs.100.,۱(ََا ی بارَدارو شورَ روپیا کونیان۔َ
+73,67.0,ب بار,"load, burden",توخمیران پونج بار مݰکیتائی۔,My in-law asked for five slaughtered animals.,My in-law asked for five slaughtered animals.,َتوخمیران پونج بارَ مََݰَکیتائی۔ََ)۲(
+74,68.0,باردوخ,axe,باردوخو سورا دارچھینیمان۔,I am cutting wood with an axe.,I am cutting wood with an axe.,باردوخو سورا دارَباردوخوَسوراَدارَچھینیمان۔َچھینیمان۔
+75,69.0,باریکی,"thin, narrow",باریکی پونین چھویو کوسین نوبوئی۔,One can't walk on narrow paths at night.,One can't walk on narrow paths at night.,باریکیَ پونین چھویو کوسین نوَبوئی۔
+76,70.0,باز و,arm,باز ووییدرونگاوے۔,Stretch your arm a little this way.,Stretch your arm a little this way.,باز وَوَییََدرونگاوے۔
+77,71.0,باز وری,sleeve,پیرانو باز وری ا سک وردیردیبویان۔,The sleeves of the shirt are going to be too short.,The sleeves of the shirt are going to be (too) short.,پیرانو باز وَری ا سک وَردیردیَبویان۔
+78,72.0,باہس,flame,بائس تہ پلیر۔,The flame will burn you.,The flame will burn you.,بَائس تہ پلیر۔
+79,73.0,باؤ,bundle,باؤ جوش بیشیرروپیہ۔,A bundle of fodder is twenty rupees.,A bundle of fodder is twenty rupees.,باؤ جَوش بیشیرَروپیہ۔
+80,74.0,بپ,old man,بپ لو کیہ پرائی چوڑیتائی۔,What the old man said was very amusing.,What the old man said was very amusing.,بپ لو کیہ پرائی چوڑیتائی۔
+81,75.0,بݯھوڑ,calf,لیش و بݯھوڑو نیویریتائی۔,The cow weaned the calf.,The cow weaned the calf.,لیش وَ بݯھوڑو نیویریتائی۔َ
+82,76.0,بخ,hole,چایجوش بخہوئی۔,There is a hole in the teakettle.,There is a hole in the teakettle.,چَایجوش بخَہوئی۔
+83,77.0,برار,brother,برارو لوڑی اس پوسارو الوس۔,Look at the brother and then marry the sister.,"Look at the brother and (then) marry the sister. (i.e. If the brother is handsome, the sister will probably also be beautiful.)",برارو لوڑی اس پوسارو الوس۔
+84,78.0,براغیئک,to bleat,کیڑی براغیئکو خبارہوتام۔,When the sheep bleated I became alert.,When the sheep bleated I became alert.,کیڑی براغیئکو   خبارَہوتام۔
+85,79.0,بران,male sheep,انو بران ادراخہ ک ھل بیتی اسونی۔,Wild male sheep have become extinct on the mountain slopes.,Wild (male) sheep have become extinct on the mountain slopes.,انو بران ادراخہ ک ھل بیتیَ اسونی۔
+86,80.0,بر و,eyebrows,بر و دششر وئیشینی۔,His/her eyebrows have grown too much.,His/her eyebrows have grown too much.,بر وَ دَششَر وَئیََشینی۔
+87,81.0,بر وک,kidney,بر وکݯھومیکو اس پتالوت بغائی۔,When his kidney pained him he went to the hospital.,When his kidney pained him he went to the hospital.,بر وکَݯھومیکو اس پتالوت بغائی۔
+88,82.0,برول,numb,دار بتݯھامیئکار اچی ز خم برول ہوئی۔,After hurting for a little while the wound became numb.,After hurting for a little while the wound became numb.,دار بتَݯھامیئکار اچیَ ز خم برولَ ہوئی۔
+89,83.0,برون,ridge between fields,برونہ توری خ ور۔ م وڑی خ ور۔,On top of the ridge is one thing; on the bottom is another.,Lit. On top of the ridge is one thing; on the bottom is another. (i.e. The weather changes after very short distances.),برونہ توری خ وَرَ۔َم وَڑی خ وَر۔
+90,84.0,بریژایو,sister-in-law,بریژایگینی بوع زت کونی۔,Sisters-in-law pay one a lot of respect.,Sisters-in-law pay one a lot of respect.,بریژایگینی بوَع زت کونی۔
+91,85.0,بریک,to die,جہازار یو غیری اوبریتائی۔,He died in a plane crash.,He died in a plane crash.,َجہازار یوَ غیری اوبریتائی۔ََ)۱(
+92,85.0,بریک,to die,بریک خبار کوری نو گوئی۔,Death does not inform one before coming.,Death does not inform one before coming. (Death comes unexpectedly.),۲(ََبریک   خبارَ کوری نوَ گوئی۔َ
+93,86.0,برینیک,"to shear, cut hair",کیڑیانبرینیتائی۔,S/he sheared the sheep.,S/he sheared the sheep.,کیڑیانََبرینیتائی۔
+94,87.0,بڑانگ,open space/gap in a forest or hedge,لوو کہاکو گانی ای بڑانگین ن سی ڑوپ اریر۔,The fox took the hen and escaped through a gap in the bushes.,The fox took the hen and escaped through a gap (in the bushes).,َلوو کہاکو گانیَ ای بڑانگین ن سیَ ڑوپَ اریر۔
+95,88.0,ب ڑڅ,"short, dwarf",ب ڑڅ ڈقان فوجہ نوگانینیان۔,They don't take short boys in the army.,They don't take short boys in the army.,ب ڑَڅ ڈقان فوجہ نوََگانینیان۔
+96,89.0,بڑوک,bud,گمبوریو بڑوکان چھینیکو مو لاکے۔,Don't let anyone pick the buds of the flower.,Don't let anyone pick the buds of the flower.,گَمبوریوَ بڑوکان چھینیکو مو لاکےَ۔َ
+97,90.0,بڑیئک,to defeat,پہلوانسفانتے بڑیتائی۔,The wrestler defeated all of them.,The wrestler defeated all of them.,پہلوانپہلوانَسفانتے بڑیتائی۔
+98,91.0,بزبار,eagle,بزبار کہاکو اوائی۔,The eagle took away the hen.,The eagle took away the hen.,بزبار کہاکو اوائی۔
+99,91.0,بزبار,eagle,بس نوژی بومان۔,That's enough - I don't want to eat any more.,That's enough - I don't want to eat (any more).,بس نوَژی بومان۔
+100,92.0,بشار,"question, inquiry",مہسار بشار نو اریر۔,S/he didn't ask me.,S/he didn't ask me.,مہَسار بشار نو اریر۔
+101,93.0,بشون و,song,پران و بشون وروخڅون و بیتی شینی۔,The old songs have been forgotten.,The old songs have been forgotten.,پران و بشون وَروخڅَون و بیتَیََ شینی۔
+102,94.0,بݰ,"part, share, portion",ژوروت بݰ اوائی۔,S/he took her/his daughter's share to her.,S/he took (her/his) daughter's share to her.,۱(ََ ژوروَت بݰ اوائی۔
+103,94.0,بݰ,"part, share, portion",ݯھیترو جو بݰ ارینی۔,They divided the field into two parts.,They divided the field into two parts.,۲(َ ݯھیترو   جو بݰ ارینی۔َ
+104,95.0,بݰ,"to be done, worth doing",د شل نو کوریکو بݰ۔,Verbal abuse is not worthy of being done.,(Verbal) abuse is not worthy of being done. (i.e. should not be done),د شل نو کوریکو بݰ۔َ
+105,96.0,بݰیک,trust,مہ سار بݰیک نواریر۔,S/he didn't trust me.,S/he didn't trust me.,مہ سارَ بݰیک نومہَسارَبݰیکَنوَاریر۔َاریر۔
+106,97.0,بک,throat,بک ݯ ھم وران۔,My throat is hurting.,(My) throat is hurting.,بک ݯ ھم وَران۔
+107,98.0,بل,"top, lid",بتھالو بلو باند ار وا؟,Did you close the lid of the bottle?,Did you close the lid of the bottle?,بتھالو بلو باند ار وا؟
+108,99.0,بلپھاک,hawk,بلپھاک کو ڑوچیو اوائی۔,A hawk took away the chicken.,A hawk took away the chicken.,بلپھاک کو ڑوچیو اوائی۔َ
+109,100.0,بلپھاک,lightning,بلپھاک کویان۔,Lightning is flashing.,Lightning is flashing. (It is lightning.),بلپھاک کویان۔
+110,101.0,ب لخ,slope,ب لخوواغ لشٹووسارکمبوئی۔,The price of sloping land is less than that of flat land.,The price of sloping land is less than that of flat land.,ب لخوَواغ لشٹووَسارکمَبوئی۔
+111,102.0,بو,"much, very",بوݯھ وݰیک ار اچی گمب وریو بی ساؤز بونی۔,After blooming a flower's seeds are formed.,After blooming a flower's seeds are formed.,بوݯھ وَݰیَکََ بوݯھوݰیکار اچی گمب وَریوَ بَیََ سََاَؤَزَ بونی۔َ
+112,103.0,بوردیک,to grow,ننو جمدیئی اژیلی ݰاؤ بارد ور۔,"If a baby nurses well, it will grow quickly.","If a baby nurses well, it will grow quickly.",ننو جمَدیئی اژیلیَ ݰاؤ بارد وَر۔
+113,104.0,ب وڑی,birch,ب وڑی دار کݰینی ساؤزیئکوتجم۔,Birch wood is good for making plows.,Birch wood is good for making plows.,ب وَڑی دارڑیَدارَ کَݰینیَ سََاَؤزیئکوتََجم۔
+114,105.0,بوڑیک,to fry,پش ور بوڑیکو نو اویوئی۔,When s/he fried meat s/he did not eat it.,When s/he (one person) fried meat s/he (another person) did not eat it.,۱(َ پشَ ور بوڑیکو نو اویوئی۔َ
+115,105.0,بوڑیک,to fry,ملالہ گیکو تت ژاوو بوڑیتائی۔,"When the son came late, his father scolded him.","When the son came late, his father scolded him.",۲(ََ ملالہ گیکوَ تت ژاوو بوڑیتائی۔َ
+116,106.0,بوژونی,"boundary line, border",پا کستانو اوچے افغان ستانو بوژونی تور خما شیر۔,The boundary between Pakistan and Afghanistan is at Torkham.,The boundary between Pakistan and Afghanistan is at Torkham.,َپا کستانو اوچے افغان ستانو بوژونیَ تور خماَ شیر۔
+117,107.0,بوسک,thick,بوسک زپ یو مونوت جم۔,Thick clothes are good for winter.,Thick clothes are good for winter.,بوسکَ زپ یو مونوت جم۔
+118,108.0,بوݰیک,to rain,ج و بسار یی باݰیران۔,It has been raining for two days.,It has been raining for two days.,ج وَ بسار یی باݰیران۔
+119,109.0,بوغ و زو,frog,بوغ وزو بخی بغائی۔,The frog went into a hole and vanished.,The frog went into a hole (and vanished).,بوغ وَزو بخی بغَائُیُ۔
+120,110.0,بول,"army, force",ق دیما بول گیتی دوران تالانکوراؤ استانی۔,In the old days it is said that armies used to plunder the houses.,In the old days (it is said that) armies used to plunder the houses. (indirect knowledge),۱(َ ق دیما بول گیتیَ دََوَران تالانََکوراؤَ استانی۔َ
+121,110.0,بول,"army, force",ق دیما بول گیتی دران تالان کوراؤتانی۔,In the old days armies used to plunder the houses.,In the old days armies used to plunder the houses (direct knowledge).,َ)۲(َ ق دیماَ بولَ گیتیَ دران تالانَ کوراؤتانی۔َ
+122,111.0,بول موژی,earthquake,ہیہسال ای دش دوڑ بول موژی اریر۔,This year there was a very severe earthquake.,This year there was a very severe earthquake.,ََہیہَسالَ ایَ دش دوڑ بول موژی اریر۔
+123,112.0,بول مو ژو,earthquake,ہیہہیہسال ای دشدوڑ بول مو ژو اریر۔,This year there was a very severe earthquake.,This year there was a very severe earthquake.,َہیہہیہَسالَ ایَ دشَدوڑ بول مو ژو اریر۔َ
+124,113.0,بولمی ژو,earthquake,ہیہسال ای دشدوڑ بولمی ژو اریر۔,This year there was a very severe earthquake.,This year there was a very severe earthquake.,َہیہَسال ایَ دشَدوڑَ بولمی ژو اریر۔
+125,114.0,ب وم,"earth, ground",بوݰیکو پھولوکب وما دیتی کوئیبغانی۔,"When it rained, the drops fell on the earth and vanished.","When it rained, the drops fell on the earth and vanished. (or, The drops of of rain fell on the earth and vanished.)",بوݰیکو پھولوکََب وَماَ دیتیَ   کوئیََبغانی۔
+126,115.0,ب وم بر,bumblebee,بوم بر کہ پرائی سخت ݯ ھمیر۔,If a bumblebee stings you it hurts severely.,If a bumblebee stings (you) it hurts severely.,بومَ بر کہ پرائیَ   سخت ݯ ھُمیر۔
+127,116.0,بوم بوریݰ,thunder,بوم بوریݰ کوریکوڈق بہ توئیتائی۔,When it thundered the boy became frightened.,When it thundered the boy became frightened.,بوم بوریݰ کوریکوَڈق بہ توئیتائی۔
+128,117.0,ب وؤ,owl,ب وؤ ان وسو نوپاشیر۔,Owls can't see during the day.,Owls can't see during the day.,ب وَؤ ان وَسو نوََپاشیر۔
+129,118.0,بوؤت,evening meal,بوؤت ژوتی ہاتام۔,I have come after eating my evening meal.,I have come after eating (my) evening meal.,بوؤتَ ژَوتیَ ہاَتام۔
+130,119.0,بوؤک,wife,ہتوغو بوؤک پیڅھی بغائی۔,His wife left him temporarily.,His wife left (him) (temporarily).,ہتوغو بوؤک پیڅھی بغائی۔
+131,120.0,بوؤل,appearamce of the Pleiades and moon together,بوؤل بیکو چھویوسخت ا ݰاکبوئی۔,When the Pleiades and the moon appear close to each other it is very cold on that night and dangerous for crops.,When the Pleiades and the moon appear close to each other it is very cold on that night (and dangerous for crops).,بوؤلَ بیکو چھویوَسخت ا ݰاکَبوئی۔
+132,121.0,بوہرت,stone,بوہتین ڑوووپرائی۔,He hit the fox with a stone.,He hit the fox with a stone. (He threw a stone at the fox and hit it.),۱(ََبوہتین ڑوووبوہتینَڑوووَپرائی۔َپرائی۔
+133,121.0,بوہرت,stone,بوہ توئیک ڈق شاپیرو پوشی بوہتوئیتائی۔,The boy saw the wolf and was frightened.,The boy saw the wolf and was frightened.,بوہ توئیک )۱(ََڈَقََ شاپیرو پوشی بوہتوئیتائی۔َ
+134,121.0,بوہرت,stone,شاپیر ریکو ڈق بوہتوئیران۔,The boy is afraid of wolves.,The boy is afraid of wolves.,۲(ََشاپیر ریکوَ ڈقَ بوہتَوئیران۔َ
+135,122.0,بوئیک,bird,بوئیک شلیو اپھیئی اوانی۔,The birds pecked the rice and took it away.,Lit. The birds pecked the rice and took it away. (Sense: The birds ate up all the rice grains in the field.),بوئیکَ شَلیو اپھیئی اواَنی۔
+136,123.0,بوئیک,to plant,پھور دو بوئیک مہخوش۔,I love planting plants/trees.,I love planting plants/trees.,پھور دَو بوئیکَ مہَخوش۔
+137,124.0,بی,seed,بی نواژیتائی۔,The seed hasn't sprouted.,The seed hasn't sprouted.,بیَ نوََاژیتائی۔
+138,125.0,بیچ,aunt,بیچو پوشاؤ بی اسور۔,S/he has gone to meet his/her aunt.,S/he has gone to meet his/her aunt.,بیچو پوشاؤَ بیَ اسور۔
+139,126.0,بیرموغ,walnut,ہیہ سال بیرموغان لاؤبو شیر۔,This year the walnut crop/yield is good.,This year the walnut crop/yield is good.,ہیہ سال بیرموغان لاؤََبو شیر۔
+140,127.0,بی رو,relative,مہ پھتی بیرو پشاورااباد۔,Some of my relatives are settled in Peshawar.,Some of my relatives are settled in Peshawar.,مہ پھتیَ بیرو پشاوراَاباد۔
+141,129.0,۔ بی ڑو,"blowpipe, flute",بی ڑوئین انگارو پھوئے۔,Blow the fire with a blowpipe.,Blow the fire with a blowpipe.,۱(َ بی ڑوئین انگارو پھوئے۔
+142,129.0,۔ بی ڑو,"blowpipe, flute",ڈوم بیڑو بشیران۔,The Dom professional musician is playing a flute.,The Dom (professional musician) is playing a flute.,۲(ََڈوم بیڑو بشیران۔
+143,130.0,بیڑیک,"to wrap, swaddle",ڈیکو بیڑی کیانیبوسان؟,Why have you wrapped your leg?,Why have you wrapped your leg?,۱(ََڈیکو بیڑی کیانیَبوسان؟
+144,130.0,بیڑیک,"to wrap, swaddle",ڈقو بیڑی اسوسانو؟,Have you swaddled the baby boy or not?,Have you swaddled the (baby) boy or not?,َ ڈَقوَ بیڑی اسوساََنو؟َ)۲(
+145,131.0,بیزار,"annoyed, sick of",غیردی اچی گیاؤ مہ بیزاراریر۔,Going and coming back repeatedly s/he has annoyed me.,"Going and coming back repeatedly s/he has annoyed me. (or, I am sick of him/her coming and going again and again.)",غیردیَ اچیَ گیاؤ مہَ بیزارَاریر۔
+146,132.0,بیزیمیک,to sell,ہنون کیاغ بیزیمیکوبیتاوا؟,Were you able to sell anything today?,Were you able to sell anything today?,ہنون کیاغ بیزیمیکوََبیتاوا؟
+147,134.0,۔ بیشڈین,,ہیہ بیشڈینا کیہ وت خوشان نوہوتام۔,I have never been happy in this damned place.,I have never been happy in this damned place.,ہیہَ بیشڈیناَ کیہ وت خَوَشان نوَہوتام۔
+148,135.0,بیشیر,twenty,بیشیر بٹی ژو مݰکیتائی۔,S/he asked for 20 baṭis of grain.,S/he asked for 20 baṭis of grain.,بیشیر بٹیَ ژوَ مݰکیتائی۔
+149,137.0,بیک,to go,بیک مݰکیسانا؟,Do you want to go?,Do you want to go?,بیکَ مݰکیسانا؟
+150,138.0,بیل,"spade, ash scoop",بیلوسورا توق مت انگیے۔,Bring me some mud with a spade.,Bring me some mud with a spade.,بیلوَسورا توقَ مت انگیے۔
+151,139.0,بیہچیک,"to remain, be left",پختی بیہچیتائی۔,Some rice is left.,(Some) rice is left.,۱(َ پختی بیہچیتائی۔
+152,139.0,بیہچیک,"to remain, be left",ا ستور بیہچیتائی۔,The horse is so tired that it can't walk any more.,The horse is (so) tired (that it can't walk any more).,۲(َ ا ستور بیہچیتائی۔
+153,140.0,پ پارویزیک,to conclude a function or ceremony,خوشانیو پارویزی تھے بوغے۔,Complete the celebration and then go.,"Complete the celebration and then go. (i.e., complete the celebration before you go.)",۱(ََخوشانیوَ پارویزی تھے بوغےَ۔َ
+154,140.0,پ پارویزیک,to conclude a function or ceremony,اوا مینوان پارویزی اچی گوم۔,I will see off the guests and come back.,I will see off the guests and come back.,۲(ََاوا مینوان پارویزیَ اچی گوم۔َ
+155,141.0,پاز,chest,داران پازہ ٹیپ کوری اوائی۔,S/he took away an armful of wood.,S/he took away an armful of wood.,۱(ََدارانَ پازہَ ٹیپ کوری اوائی۔َ
+156,141.0,پاز,chest,پازو چن کوری یورا ن شیتائی۔,He sat bare-chested in the sun.,He sat bare-chested in the sun.,۲(ََپازو   چن کوری یورا ن شیتائَیَ۔
+157,142.0,پاٹ گان,"eggplant, brinjal",پاٹ گان شخزوا لو بوئی۔,Cooked eggplant is very tasty.,Cooked eggplant is very tasty.,پاٹ گانَ شخَزوا لو بوئی۔
+158,143.0,پاٹ نگیڑ,tomato,پاٹ نگیڑ گوغینیہونی۔,The tomatoes have been infested by bugs.,The tomatoes have been infested by bugs.,پاٹ نگیڑ گوغینیَہونی۔
+159,144.0,پاغیک,to sharpen,واژو پاغیالاوا؟,Have you sharpened the adze and brought it?,Have you sharpened the adze and brought it?,واژوَ پاغیََالاوا؟
+160,145.0,پا لم,"fine, small",ژوؤ پا لم پیݰے۔,Grind the grain fine.,Grind the grain fine.,ژوؤ پا لم پیݰے۔
+161,146.0,پچیئک,to cook,یور پچیران۔,The sun is roasting me/us.,The sun is roasting (me/us).,یور پچیران۔
+162,147.0,پچ ھمبہ,Thursday,پچ ھمبین نوغ دوری بینیان۔,On Thursday they are going to their new home.,On Thursday they are going to their new home.,پچ ھمبین نوغَ دوری بینیان۔
+163,148.0,پختوری,"sunny, sunny side of valley",پختوری ژغا نیامتݰاؤ تریر۔,Crops ripen early/earlier in sunny places.,Crops ripen early/earlier in sunny places.,پختوریَ ژغا نیامتَݰاؤ تریر۔
+164,149.0,پختی,"rice , any whole boiled grain or legume",ژیریا پختی پچیتانی۔,They cooked rice at the celebration.,They cooked rice at the celebration.,ژیریاَ پختی پچیتانی۔
+165,150.0,پران و,old,پرانو ختان یو غیریتائی۔,The old house collapsed.,The old house collapsed.,پرانو   ختان یو غیریتائی۔
+166,151.0,پریچھیک,to throw away/out,کاغووارغانو پریچھیتائی۔,S/he threw out the carcass of the crow.,S/he threw out the carcass of the crow.,کاغوکاغوَوارغانو پریچھیتائی۔
+167,152.0,پڑغوچھیک,to become entangled in something,بݯھوڑ پڑغوچھیروبیرائی۔,The calf has got entangled in ropes.,The calf has got entangled (in ropes). (learned upon seeing the entangled calf),بݯھوڑ پڑغوچھیروََبیرائی۔
+168,153.0,پژال,shepherd,پژال پایان ن ما انگوئی۔,The shepherd hasn't yet brought the goats.,The shepherd hasn't yet brought the goats.,پژالَ پایان ن ما انگوئی۔
+169,154.0,پست,"low, down",ک ھرسی ݱنگ، میز پستشیر۔,The chair is high but the table is low.,The chair is high (but) the table is low.,ک ھرسیَ ݱنگ،َمیز پستَشیر۔
+170,155.0,پسہ,you,پشہ کا گنی الائی؟,Who brought you?,Who brought you?,۱(َ پشہ کاَ   گنیَ الائی؟
+171,155.0,پسہ,you,مہ؟,Is the pen yours or mine?,Is the pen yours or mine?,مہ؟
+172,156.0,پشانی,forehead,پشانی چھوتیمان بیتیشیر۔,His/her/your forehead is smudged with dust.,(His/her/your) forehead is smudged with dust.,پشانی چھوتیمانَ بیتیََشیر۔
+173,157.0,پ شور,"meat, flesh",پ شور نو پوچی رو بیرائی۔,The meat is not fully cooked.,The meat is not fully cooked. (just observed),پ شور نو پوچی رو بیرائی۔
+174,158.0,پشین,afternoon approximately 12:30 - 4:00 p.m,پشینو ن میژای بجار پ روشٹی وا چور بجار اچی نوبوئی۔,The afternoon prayer cannot be said before one o'clock or after four o'clock.,The afternoon prayer cannot be said before one o'clock or after four o'clock.,پشینو ن میژَای بجار پ روشٹُیَُ وا چورَ بجارواَچورَبجارَ اچی نوَبوئی۔
+175,159.0,پل من ڈوک,butterfly,بو سون کہہوئی پل من ڈوک گونی۔,When spring comes the butterflies come.,When spring comes the butterflies come.,بو سََوَن کہَہوئی پل من ڈوک گونی۔
+176,160.0,پ لوݰ و,flea,س روزوموڑا پ لوݰو بوئی۔,Beneath juniper trees there are usually fleas.,Beneath juniper trees there are usually fleas.,س روزوَموڑا پ لوݰو بوئی۔
+177,161.0,پلوغ,apple,پلوغانلاؤ نیکی۔,There is no fruit on the apple trees.,There is no fruit on the apple trees.,پلوغانَلاؤ نیکی۔
+178,162.0,پلیلی,ant,پلیلی ماڑیا مہتھام خالی نو بوئی۔,Lit. In an anthill death is never absent.,Proverb. Lit. In an anthill death is never absent. (i.e. Death is never absent in a place where many people live. > Death is a part of life.),۱َ(   پلیلیَ ماڑیاَ مہتھام خالی نو بوئی۔
+179,162.0,پلیلی,ant,پلیلی ڈق لہازہوئی۔,The poor little boy got sick.,The poor little boy got sick.,۲َ(   پلیلیَ ڈق لہازَہوئی۔
+180,163.0,پلیئک,to burn,چائےمہ پلیتائی۔,The hot tea burned me.,The (hot) tea burned me.,چائےمہ پلیتائی۔
+181,164.0,پنڈو رو,round,کغاذو پنڈورو چھینے۔,Cut the paper round.,Cut the paper round.,کغاذو پنڈورو چھینے۔
+182,165.0,پوچیک,"to ripen, to be cooked",ٹیکی پ چوران۔,Bread is cooking being cooked.,Bread is cooking (being cooked).,ٹیکیَ پ چوران۔
+183,166.0,پوݯ,feather,پوݯ پو لوئیکو خیر گویان۔,I smell burning feathers.,I smell burning feathers. (Lit. The smell of burning feathers is coming.),پوݯ پو لوَئیکو خیر گویان۔
+184,167.0,پور,"last year, previous year",پور بوݰیک نو بیتی زمین پو لوئیتائی۔,"Since it didn't rain last year, the land all dried up.","Since it didn't rain last year, the land (all) dried up.",پور بوݰیک نو بیتیَ زمین پو لوئیتائی۔
+185,168.0,پر دوم,leopard,مالان پر دومژیر دو۔,"A leopard ate the cattle unobserved event, learned later.","A leopard ate the cattle (unobserved event, learned later).",مالان پر دَُوُمَژیر دو۔َ
+186,169.0,پو روزیک,"to be finished, to come to an end",مہژیری تفہ جم بیتی پور وزیتائی۔,My festivities have come to a fine conclusion.,My festivities have come to a fine conclusion.,مہَژیری تفہ جم بیتیَ پور وزیتائی۔
+187,170.0,پو رونیک,"to sieve, strain, sift",پیݰیرو پورونی ݰپیککورے۔,Sift the flour and make bread.,Sift the flour and make bread.,پیݰیرو پوَرونیَ   ݰَپیکََکورے۔
+188,171.0,پوریک,"to lie down, to sleep",انوسو پوریک مہ کیہ خوشنو۔,I don't like to sleep during the day.,I don't like to sleep during the day.,انوسو پوریکَ مہ کیہ خوشَنو۔
+189,172.0,پوشی,cat,پوشیݯھیر تان مݰکیر۔,Cats want only milk.,Cats want only milk.,پَوَشیََݯھیر تانَ مݰکیر۔
+190,173.0,پوشیک,to see,چھویو ݯھوغو نوپوشیتانی۔,They didn't see the thief at night because of darkness.,They didn't see the thief at night (because of darkness).,چھویو ݯھوغوَ نوَپوشیتانی۔
+191,174.0,پوݰ,"manure, fertilizer",ڈق پوݰسیرینیاں۔,The boys are hauling manure carrying and bringing.,The boys are hauling manure (carrying and bringing).,ڈق پوݰَسیرینیاں۔
+192,175.0,پوݰپ,wool,پوݰپار شوساؤزبوئی۔,From wool handloom cloth is made.,From wool handloom cloth is made.,پوݰپارَ شوَسََاَؤَزَبوئی۔
+193,176.0,پو لوئیک,to burn,پختی پولوئیرو بیرائی۔,The rice is burned just observed.,The rice is burned (just observed).,پختی پولوئیرو بیرائی۔
+194,177.0,پولی,"rotten, decomposed",پولی پلوغ تروق بوئی۔,A rotten apple is bitter.,A rotten apple is bitter.,۱(َ پولیَ پلوغ تروق بوئی۔َ
+195,177.0,پولی,"rotten, decomposed",پولی رویو کیہزندگی۔,What life does a chronically ill person have?!,What life does a chronically ill person have?! (implied: none),۲(َ پولیَ رویو کیہَزندگی۔َ
+196,178.0,پولیک,"to roll, wrap",زپو ڈیکیپولیتام۔,I wrapped the cloth around my leg.,I wrapped the cloth around my leg. (i.e. I wrapped my leg in cloth.),زَپو ڈیکیپوَڈیکیَپولیتام۔َپولیتام۔
+197,179.0,پون,"road, path, travel",پون پونا ن شاؤ بغاتام۔,I went along sitting at many places on the road.,I went along sitting (i.e. resting) at many places on the road.,پون پونََا ن شاؤ بغاتام۔
+198,180.0,پوندیک,to please,ژیری مت کیہ پون نوپرائی۔,I didn't enjoy the celebration much.,I didn't enjoy the celebration much.,ژیری مت کیہ پون نوَپرائی۔
+199,181.0,پونج,five,پونج چ موٹای غو باہرکینو۔,The five fingers are not equal in size.,(The) five fingers are not equal in size.,پونج   چَ مَوٹََای غوَ باہرکیَنو۔
+200,182.0,پونگ,foot,پونگ بوہتہ شریخیپرائی۔,I stubbed my toe on a rock and it was injured.,(I) stubbed (my) toe on a rock (and it was injured).,پونگ بوہتہ شریخیََپرائی۔
+201,183.0,پہان,bottom,ٹ ونجو پہانہ بخ بیتیشیر۔,There is a hole in the bottom of the earthen vessel.,There is a hole in the bottom of the earthen vessel.,ٹ وَنجو پہانہَ بخَ بیتیََشیر۔
+202,184.0,پیا رو,desire to drink,اوا اوغ پیارین قاقہوتام۔,I am completely dried out from thirst.,I am completely dried out from thirst.,َاوا اوغَ پیارین قاقَہوتام۔ََ)۱(
+203,184.0,پیا رو,desire to drink,ا وغ پیارو گویان۔,I am feeling thirsty.,I am feeling thirsty.,۲(َ ا وغ پیارو گویان۔
+204,185.0,پیٹیک,"doputtah, chaddar",پیٹیک پر دوئی اسور۔,She is wearing a dupattah.,She is wearing a dupattah.,پیٹیک پر دوئیَ اسور۔
+205,186.0,پیݯ,hot,چائے پیݯ بیرائی۔ مہ پلیتائی۔,The tea was hot learned upon drinking it; it burned me.,The tea was hot (learned upon drinking it); it burned me.,چائے پیݯ بیرائی۔َمہ پلیتائی۔
+206,187.0,پیڅھیک,"to leave, abandon, give up",ت ھوئیک پیڅھیتائی۔,S/he fired a/the gun.,S/he fired a/the gun.,ت ھوئیک پیڅھیتائی۔
+207,188.0,پیݰی رو,flour,خلتوؤ پیݰی روشیرا؟,Is there any flour in the bag?,Is there (any) flour in the bag?,خلتوؤ پیݰی روَشیرا؟
+208,189.0,پیݰیک,to grind,خوراپیݰیران۔,The mill is grinding.,The mill is grinding.,خوراََپیݰیران۔
+209,190.0,پیران,"shirt, frock",پیران کوموروت ا س کردی اریر۔,The shirt was too short for the girl.,The shirt was too short for the girl.,پیران   کوموروت ا س کردی اریر۔
+210,191.0,پین,"intensely, fast",پین دے مہ گونہہائی۔,S/he came to me running quickly.,S/he came to me running quickly.,پین دے مہَ گونہپینَدےَمہَگونہَہائی۔َہائی۔
+211,192.0,پینگاہ,day after tomorrow,پینگاہ حجار گویان۔,S/he is coming back from Haj the day after tomorrow.,S/he is coming back from Haj the day after tomorrow.,پینگاہ   حجار گویان۔
+212,193.0,پینگاچھوئی,tomorrow,پینگاچھوئی غاڑشیر۔,Tomorrow afternoon there is a polo match.,Tomorrow (afternoon) there is a polo match.,پینگاچھوئیَ غاڑَشیر۔
+213,194.0,پھ پھال,plowshare,پھال بوہتی ݯوکی چھیتیبغائی۔,The plowshare struck on a rock and broke.,The plowshare struck on a rock and broke.,پھالَ بوہتیَ ݯوکیَ چھیتیَبغائی۔
+214,195.0,پھان,palm of hand,کو رم کوری پھان کوشہونی۔,Because of working hard his/her/my palms became blistered.,Because of working (hard) (his/her/my) palms became blistered.,کو رم کوری پھان کوشَہونی۔
+215,196.0,پ ھ توک,eyelashes,پ ھتوک ا شپیروہونی۔,His/her/your/my eyelashes turned white.,(His/her/your/my) eyelashes turned white.,پ ھتوک ا شپیروَہونی۔
+216,197.0,پ ھروال,shalwar,پ ھروالو پو ا تر وݯی شیر۔,The cuff of the shalwar is torn.,The cuff of the shalwar is torn.,پ ھروالو پو ا تر وَݯیَ شیر۔َ
+217,198.0,پ ھکوڑ,Chitrali hat,مہ پ ھکوڑو گان اوائی۔,The wind took my hat.,The wind took my hat. (i.e. blew it away),مہ پ ھکوڑو گان اوائی۔
+218,199.0,پ ھنیک,to blow up into the air,گانہیمو پ ھنیران۔,The wind is blowing the snow up into the air.,The wind is blowing the snow up into the air.,۱(َ گانَہیمو پ ھنیران۔
+219,199.0,پ ھنیک,to blow up into the air,دیہقان گومو پلالو پ ھنیران۔,The farmer is winnowing the stack of threshed wheat.,The farmer is winnowing the stack of threshed wheat.,۲(ََدیہقان گومو پلالو پ ھنیران۔
+220,200.0,پھوخ,"soft, loose",پش ور جم پھوخ بیتی شیر۔,The meat has become nice and soft.,The meat has become nice and soft.,۱َ(  پش ور جم پھوخ بیتیَ شیر۔
+221,200.0,پھوخ,"soft, loose",لین پھوخ بیتیشیر۔,The knot has become loose.,The knot has become loose.,۲َ(  لین پھوخ بیتیََشیر۔
+222,201.0,پ ھور,"peak, top",تونیݰوزومو پ ھورا بی ہال ہوئی۔,The ibex went to the mountain top and stayed there.,The ibex went to the mountain top and stayed there.,تونیݰوَزومو پ ھورا بیَ ہالَ ہوئی۔
+223,202.0,پھور دو,"plant, sapling",پھور دوݯوکیشینی۔,The plants have taken root and are growing.,The plants have taken root (and are growing).,پھور دوَݯوکیََشینی۔
+224,203.0,پھوست,"skin, hide",پھوست بوٹ لین نو بویان۔,Leather shoes are not to be found.,Leather shoes are not to be found. (i.e. not available),پھوست بوٹ لین نو بویان۔
+225,204.0,پ ھوک,small,پ ھوک کہہوئی دی گانیسا؟,"Even if there is only a little, will you take it?","Even if there is only a little, will you take it?",پ ھوک کہَہوئیَ دی گانیسا؟
+226,205.0,پھولوک,"grain, drop",کہاکان تے پھولوکدراوے۔,Give grain to the hens.,Give grain to the hens.,کہاکان تے پھولوکَدراوے۔
+227,206.0,پھونیک,to dance,پ ھوئیک ݯ ھوتیو گان پ ھوئی اوائی۔,The wind blew away the soil.,The wind blew away the soil.,پ ھََوَئیک )۱(ََݯ ھوتیو گان پ ھََوَئیَ اوائی۔َ
+228,206.0,پھونیک,to dance,ژوؤ پ ھوئی پازگاہکورے۔,Blow the grain and clean it.,Blow the grain and clean it. (i.e. Clean the grain by blowing it.),۲(ََژوؤ پ ھوئی پازگاہَکورے۔
+229,207.0,پھی,wooden shovel used for winnowing or snow removal,پ ھیو سورا ہیمشیپینی۔,People remove snow with a snow shovel.,(People) remove snow with a snow shovel.,پ ھُیو سورا ہیمیوَسوراَہیمَشیپینی۔َشیپینی۔
+230,208.0,پھی رو,ashes,دار پو لوئی پھیروہونی۔,The wood burned and became ashes.,The wood burned and became ashes.,دار پو لوئی پھیروَہونی۔
+231,209.0,پھیک,"quiet, silent",پھیک بیتی کیانیبوسان؟,Why are you sitting so quietly?,Why are you sitting so quietly?,پھیکَ بیتیَ کیانیََبوسان؟
+232,210.0,ت تاری,sugar,پ روشٹی زمانا تاری لیک گیرانبیرائی۔,It was reportedly difficult to obtain sugar in the old days.,It was (reportedly) difficult to obtain sugar in the old days.,پ رََوَشٹیَ زمانا تاریَ لیک گیرانََبیرائی۔
+233,211.0,تاڑ,key,تاڑ تونجہونی۔,The keys are lost.,The keys are lost (i.e. got lost).,تاڑ تونجَہونی۔
+234,212.0,تازہ,"healthy, in good condition, okay",تزہ بیتی کسیران۔,"Having recovered, he is walking.","Having recovered, he is walking (i.e. able to walk).",تزہَ بیتی   کسیران۔
+235,213.0,تائم,"rich food, dishes, feast",کیہ تائم کوری ا سومی!,What rich food you have cooked!,What rich food you have cooked! (ironic sense),کیہ تَاَئم کوری ا سومی!
+236,214.0,تاؤ,"cooking iron, griddle",تاؤ نو پیڅھیاسونی۔,They haven't yet put the cooking iron in place to cook bread.,They haven't yet put the cooking iron in place (to cook bread). (i.e. They haven't started to cook bread yet.),تاؤ نو پیڅھیَاسونی۔
+237,215.0,تائے,children's toy,تائےکوری ڈقو اشٹوکاوے۔,"Play with the child by saying ""tai, tai"".","Play with the child by saying ""tai, tai"". (e.g. when applying burnt goat-horn paste to a child's face).",تائےَتائےکوریَ ڈقو اشٹوکاوے۔
+238,216.0,تت,father,نن توݰو کین تت یوزو کین۔,A mother is like the warm shelter of a heap of straw; a father is cold like a block of ice.,Proverb. A mother is (like) the (warm) shelter of a heap of straw; a father is (cold like) a block of ice.,نن توݰو کین تت یوَزو کین۔
+239,217.0,ت ݯ,male goat,ژاؤ اژیکو ت ݯ کݰی ژیریاریر۔,"When his son was born, he slaughtered a goat and held a celebration feast.","When his son was born, he slaughtered a goat and held a celebration feast.",ژاؤ اژیکو ت ݯ   کݰی ژیریَاریر۔
+240,218.0,ترانگ,tight,ترانگ زپمہ دش۔,I don't like tight clothes.,I don't like tight clothes.,ترانگَ زپَمہَ دش۔َ
+241,219.0,ت رق,"crack, crevice, crevasse",کھانج بول موژیہ ت رق بغائی۔,The wall cracked in the earthquake.,The wall cracked in the earthquake.,کھانج بول موژیہ ت رَق بغائی۔
+242,220.0,ت روپ,radish,ت روپشوروؤتے بزارا گونی۔,Radishes come into the market in autumn.,Radishes come into the market in autumn.,ت روپَشوروؤتے بزارا گونی۔
+243,221.0,ت روپ,salt,ٹھوشتہ ٹ پ ترین۔ ترینو ت روپ پین۔,The wooden dish is full of yogurt; the yogurt is too salty.,The wooden dish is full of yogurt; the yogurt is too salty. (This tongue-twisting phrase is used as a pronunciation test for children.),ٹھوشتہ ٹ پ ترینَ۔ ترینو ت روپ پین۔
+244,222.0,تروق,bitter,تروقژوڑیمہ ا ݰکامو ݯ ھمیتائی۔,The bitter apricot gave me a stomach ache.,The bitter apricot gave me a stomach ache.,تروقَژوڑیَمہ ا ݰکامو ݯ ھمیتائی۔
+245,223.0,تروئی,three,تروئی ژونژی بونیان۔,Three people are eating.,Three people are eating.,تروئیَ ژونَژی بونیان۔
+246,224.0,ترین,"buttermilk, yogurt",شوت ترین نوژیبوم۔,I don't eat sour yogurt.,I don't eat sour yogurt.,شوت ترین نوَژیبوم۔
+247,225.0,ت ݰ,straw,ت ݰو گان اوائی۔,The wind took the straw away.,The wind took the straw away.,ت ݰو گان اوائی۔
+248,226.0,تف,heat,تف کوریکوڈق بوغاؤ اوغو ا تینیان۔,"When they feel hot, boys go and get in the water.","When they feel hot, boys go and get in the water.",تف کوریکوَڈق بوغاؤ اوغو ا تینیان۔
+249,227.0,تک,odd number,تائیت کوراک تک ݰوائے مݰکیتائی۔,The amulet maker asked for an odd number of beads.,The amulet maker asked for an odd number of beads.,تائیت کوراک تکَ ݰوائےَ مݰکیتائی۔
+250,228.0,ت و,you ?,تو دیگوسانا؟,Do you also want to come?,Do you also want to come?,تو دیََگوسانا؟
+251,229.0,ت وپ,cannon,نوغورامینو گیکو ت وپ پیڅھاک بیرانی۔,When guests came to the fort people would fire cannons in salute it is heard.,When guests came to the fort people would fire cannons (in salute) (it is heard).,نوغوراَمینو گیکو ت وپ پیڅھاک بیرانی۔
+252,230.0,توخمیران,father of son-in-law or daughter-in-law,مہ توخمیران بو جمموش۔,The father of my son/daughter-in-law is a very góod man.,The father of my son/daughter-in-law is a very góod man.,مہ توخمیران بو   جمَموش۔
+253,231.0,توری,"up, upper, above",توری دورت و بی اسور۔,S/he has gone to the upper house.,S/he has gone to the upper house.,توریَ دورت و بی اسور۔
+254,232.0,توریک,"to reach, arrive at",شامہ پت یی نو توریتائی۔,S/he didn't reach here by evening.,S/he didn't reach here by evening.,۱(ََشَامہ پت یی نو توریتائی۔َ
+255,232.0,توریک,"to reach, arrive at",تھوئیک نو توریتائی۔,The bullet didn't hit its mark.,The bullet (lit. rifle) didn't hit (its mark).,۲(َ تھوئیک نو توریتائی۔َ
+256,232.0,توریک,"to reach, arrive at",گوم توریتائی۔,The wheat has ripened.,The wheat has ripened.,۳(ََگوم توریتائی۔َ
+257,233.0,توق,mud,بوݰیکو سخت توق ہوئی۔,When it rained it became very muddy.,When it rained it became very muddy.,بوݰیکوَ سخت توقَ ہوئی۔
+258,234.0,تونجیئک,to lose,دوݰ اوا تن گڑیو تونجیتام۔,Yesterday I lost my watch.,Yesterday I lost my watch.,دوݰ اوا تن   گڑیو تونجیتام۔
+259,235.0,تونی ݰو,ibex,تونیݰو ݱنگ زوما ہالبونی۔,Ibexes live on/in high mountains.,Ibexes live on/in high mountains.,تونیݰوتونیݰوَ ݱنگ زوماَ ہالََبونی۔
+260,236.0,تیغ,"sharp , steep",تیغ دہارا گان مہلوݰیتائی۔,On the steep ridge the wind tormented me.,On the steep ridge the wind tormented me.,تیغ دہارا گانَ مہَلوݰیتائی۔
+261,237.0,تھ تھاغ,tree branch,تیز گانہم رݯھو تھاغ ن ݰپوڑیتانی۔,In the strong wind thin branches of the mulberry tree split off.,In the strong wind (thin) branches of the mulberry tree split off.,تیز گانہَم رݯھو تھاغ ن ݰپوڑیتانی۔
+262,238.0,ت ھرار,"intelligent, clever",ت ھرارروئے کو رم ہوݰ کوئی۔,An intelligent person understands how to work.,An intelligent person understands how to work.,ت ھرارَروئے کو رمَ ہوݰ کوئی۔
+263,239.0,تھریشٹ و,onion,تھریشٹ و پو لوئیتانی۔,The onions dried up for lack of water.,The onions dried up (for lack of water).,َ تھریَشٹ و پوَ لوئیتانی۔َ
+264,240.0,ت ھڑخہ,gall bladder,ت ھڑخو پ ھت کوریکو پ شور تروق بوئی۔,"If one breaks the gall bladder, meat becomes bitter.","If one breaks the gall bladder, meat becomes bitter.",۱(ََت ھڑخو پ ھتَ کوریکو پ شور تروقَ بوئی۔َ (1)
+265,240.0,ت ھڑخہ,gall bladder,کوئی ت ھڑخائی دوس۔,"Be careful, lest you hit the gall bladder.","Be careful, lest you hit the gall bladder.",کوئی ت ھڑخائیَ دوس۔َ
+266,241.0,ت ھس,water container with spout,ت ھسہ پیݯ ا وغ متے انگیے۔,Bring me a pitcher of warm water.,Bring me a pitcher of warm water.,ت ھسہ پیݯ ا وغَ متے انگیے۔
+267,242.0,ت ھفہ,"quite, very",تیز گیتی تھفہ جمارو۔,You did very well to come quickly.,You did very well to come quickly.,تیزَ گیتی تھفہَ جمَارو۔
+268,243.0,ت ھل,fat,حیوانہیٹہ ت ھل بونی۔,Animals get fat when they graze free.,Animals get fat when they graze free.,حیوانَہیٹہ ت ھل بونی۔
+269,244.0,ت ھلاخ,sickle,ت ھلاخمہ چموٹی پرائی۔,The sickle hit and cut my finger.,The sickle hit (and cut) my finger.,ت ھلاخَمہ   چموٹیَ پرائی۔
+270,245.0,ت ھلیئک,to fatten,لیشو ت ھلیئکو نوبیتاؤ۔,You weren't able to fatten your cow.,You weren't able to fatten your cow.,لیشو ت ھَلیئکو نولیئکوَنوَبیتاؤ۔
+271,246.0,ت ھما لوق,"fondness, doting, pet",پوشیو کیہ ت ھمالوق کوری اسوس۔,What a spoiled pet you have made of your cat.,What a (spoiled) pet you have made of your cat.,پوشیو کیہ ت ھمالوق کوری اسوس۔
+272,247.0,ت ھما مو,many,ت ھما مورو ےغیچی گونیان۔,Many people are visible.,Many people are visible.,ت ھما موَرو   ےََغیچَیَ گونیان۔
+273,248.0,ت ھمیز,"courtesy, decency, good behavior",مینوان سوم جم تھمیزاریر۔,S/he behaved very courteously with the guests.,S/he behaved very courteously with the guests.,مینوان سومَ جم تھمیزمینوانَسومَجمَتھمیزَاریر۔َاریر۔
+274,249.0,ت ھون,"active, emotional, volatile",لوڑی تھونری ݰوؤ گنے۔,Look carefully and select/take/buy an active bull.,Look (carefully) and select/take/buy an active bull.,۱(ََلوڑی تھونَری ݰوؤ   گنے۔
+275,249.0,ت ھون,"active, emotional, volatile",تت تنژاووتے ت ھون ہوئی۔,The father spoke to his son emotionally/angrily for a specific reason.,The father spoke to his son emotionally/angrily (for a specific reason).,َ تتَ تنَژاووتے ت ھَون ہوئی۔َونَہوئی۔ََ)۲(
+276,250.0,تھونک,thin,تھونک کغاذ مت دیت۔,Give me a piece of thin paper.,Give me a piece of thin paper.,تھونکَ کغاذ متَ دیتَ۔َ
+277,251.0,ت ھوہت,ford,تھوہت دیکو بہتوئیتام۔,I feared entering the ford and did not enter.,I feared entering the ford (and did not enter).,تھوہت دیکوَ بہتوئیتام۔ََ)۱(
+278,251.0,ت ھوہت,ford,تھوہتی دیتی بوہتوئیتام۔,I got frightened when I entered the ford.,I got frightened when I entered the ford.,۲(ََتھوہتیَ دیتی بوہتوئیتام۔َ
+279,252.0,ت ھوئ یک,to spit,تھوئ یکو بچے دودیریبوغے۔,Go far away to spit.,Go far away to spit.,تھوئَ یکو بچےَ دودیرَیَبوغے۔
+280,253.0,ت ھوئیک,gun,ت ھوئیک پیڅیک بند بیتی شیر۔,Firing of guns has been prohibited.,Firing of guns has been prohibited.,ت ھوئیک پیڅیک بند بیتیَ شیر۔
+281,254.0,تھیئک,"to remain/stay quiet, still",ڈقانتے تھیئک نو بوئی۔,The boys can't stay still.,(The) boys can't stay still.,ڈقانتے تھیئک نو بوئی۔
+282,255.0,ٹ ٹارا,mulberry wine/liquor,ٹارا تروقبوئی۔,Mulberry wine is bitter.,Mulberry wine is bitter.,ٹاراَ تروقَبوئی۔
+283,256.0,ٹ پ,"full, full of, in abundance, lots of",جنالیہروئے ٹ پ بیتی اسونی۔,The polo ground is full of people.,The (polo) ground is full of people.,جنالیہَروئے ٹ پ بیتیَ اسونی۔
+284,257.0,ٹ ق,"thoughtlessness, haste",ٹ ق کوری لودیتی تنسورااوسیتاؤ۔,By speaking thoughtlessly you have made people laugh at you.,By speaking thoughtlessly you have made people laugh at you.,ٹ ق کوری لوَدیتی تنَسوراَاَوَسیتاؤ۔
+285,259.0,ٹ ون,tight,شمینی ٹ ون بیتیشیر۔,The rope has been tied very tight.,The rope has been tied very tight.,۱(ََ شَمینی ٹ ونَ بیتیَشیر۔
+286,259.0,ٹ ون,tight,کھوٹ ٹ ون بیتیشیر۔,The clouds are very thick.,The clouds are very thick.,۲(َ کھوٹ ٹ ون بیتیََشیر۔
+287,260.0,ٹونگ,pear,ٹونگ نو پوچیشیر۔,The pear is not ripe.,The pear is not ripe.,۱)  ٹونگ نو پوچیََشیر۔
+288,262.0,ٹیر,"in deep sleep, unconscious",اوروئی ٹیر بیتیاسور۔,S/he is sleeping very deeply.,S/he is sleeping very deeply.,اوروئی ٹیر بیتیَاسور۔
+289,263.0,ٹیک,"top, upper/elevated part",جیپو ٹیکہ ن شی ہاتام۔,I came sitting on top of the jeep.,I came sitting on top of the jeep.,۱(ََجیپو ٹیکہ ن شیَ ہاتام۔َ
+290,263.0,ٹیک,"top, upper/elevated part",ا وغ ٹیکہ ا ولوئیتائی۔,Water spilled on the elevated platform of the house.,Water spilled on the elevated platform of the house.,۲(َ ا وغ ٹیکہ ا ولوئیتائی۔
+291,264.0,ٹیکی,"round loaf of bread, baked in closed metal vessel",ٹیکی ا مو بیرائی۔,The bread is uncooked inside learned on breaking it and seeing it.,The bread is uncooked inside (learned on breaking it and seeing it).,ٹیکی ا مو بیرائی۔
+292,265.0,ٹھ ٹ ھخیئک,"to knock at, hit lightly",دواہتہ کا ٹ ھخیران۔,Someone is knocking at the door.,Someone is knocking at the door.,دواہتہ کا ٹ ھخیران۔
+293,266.0,ٹ ھخی دیک,"to doze, nod off",ٹ ھخی دیکو څیقوپوریتانی۔,"When the child began to doze, they put him/her to bed.","When the child began to doze, they put him/her to bed.",ٹ ھخیَ دیکو څیقوَپوریتانی۔
+294,267.0,ٹ ھریک,"to sip, drink",ٹ ھریکو بݰ کاڑی ساؤزاوے۔ ا چو غن,Make some soup which one can drink/sip.,"Make some soup which one can drink/sip (i.e.thin, not too thick to sip).",ٹ ھریکو بݰ کاڑی سَاََؤزاوے۔َ)ا چو غن(
+295,268.0,ٹ ھریئک,"vc to cause to drink/sip, to give to drink/sip",ا وغمہ ٹ ھراوے۔,Give me a sip of water.,Give me a sip of water.,ا وغَمہ ٹ ھراوے۔
+296,269.0,ٹ ھشٹ,flat round vessel,ٹ ھشٹہ کیٹوری متے انگیے۔,Bring me some dried mulberries in the basin.,Bring me some dried mulberries in the basin.,ٹ ھشٹہ کیٹوریَ متے انگیے۔
+297,270.0,ٹھور بیک,to fall,اوا ژویو ٹیکہ ٹھورہوتام۔,I fell on the bank of the water channel.,I fell on the bank of the water channel.,اوا ژویو ٹیکہ ٹھورَہوتام۔
+298,271.0,ٹھوریئک,to cause to fall,ک ھرسیو ٹھوریتام۔,I overturned the chair accidentally.,I overturned the chair (accidentally).,ک ھرسیو ٹھوریتام۔
+299,272.0,ٹھوس,,ٹھوس زپݰاؤ ناغزی نو بوئی۔,Dull-colored clothes do not get dirty quickly.,Dull-colored clothes do not get dirty quickly.,ٹھوسَ زپَݰاؤ ناغزی نو بوئی۔
+300,273.0,ٹ ھون,pillar,سنجیر ٹ ھونانسورا ٹھیئ ور۔,The main roof beam rests on the pillars.,The main roof beam rests on the pillars.,سنجیر ٹ ھونانَسوَرا ٹھیئ ور۔
+301,274.0,ٹھونگی,small axe,ٹھون گیو سورادارچھ ینیمان۔,I am cutting wood with a small axe.,I am cutting wood with a small axe.,ٹھون گُیو سورایوَسوراَدارَچھ ینیمان۔
+302,275.0,ٹھی سو ٹھا سو,whispering,ٹھی سوٹھا سو کوریکو ہوݰ نو اریتام۔,"When they whispered, I didn't understand.","When they whispered, I didn't understand.",ٹھی سوَٹھا سو کوریکوَ ہوݰ نو اریتام۔
+303,276.0,ٹھیشٹ و,onion,ٹھیشٹوچ ھیناواغیچھار اش رو گونی۔,While cutting onions tears come from one's eyes.,While cutting onions tears come from one's eyes.,َََٹھیشٹوَچ ھیناواَغیچھار اش رو گونی۔
+304,277.0,ٹھینگ,slope,ٹھینگو ڈیلپرائی۔,S/he fell/rolled down the slope.,S/he fell/rolled down the slope.,ٹھینگو ڈیلَپرائی۔
+305,279.0,جا بجا,"unable to move, disabled",جم ا سوسا اسور۔,Because of back pain s/he is unable to move.,Because of back pain s/he is unable to move.,جم ا سوسا      َاسور۔
+306,281.0,جائداد,property,جماردیژاوو غون۔,A son-in-law is also like a son.,A son-in-law is also like a son.,جمارَدیَژاوو غون۔
+307,283.0,جزیر,"out of order , dilapidated",جمعہ ادینین بوئی۔,The machine is out of order.,The machine is out of order.,جمعہ ادینین بوئی       ۔
+308,285.0,جست,even,ج میژ یر بومیان؟,Why are the two of you sitting idle?,Why are the two of you sitting idle?,ج میژ یر    َبومیان؟(1)
+309,286.0,جمیلی,,جمیلیو خفہ کوریکو ارواہان دش بونی۔,"When one offends a jaméli, the ancestral spirits of the house are offended/angry and may cause damage.","When one offends a jaméli, the ancestral spirits of the house are offended/angry (and may cause damage).",جمیلیو خفہ کوریکو ارواہانَ دش بونی۔
+310,287.0,جنجال,quarrel,جنجال مو کو رور۔,Don't quarrel.,Don't quarrel.,جنجالَ مو کو رور۔
+311,288.0,جو,two,جوروپیا چائے کا دویان؟,Who gives tea for two rupees?!,Who gives tea for two rupees?! (implied: no one does),جوَروپیا چائے کاَ دویان؟
+312,289.0,جواب,"answer, reply",جوابدیکو ل گینی نوغیریتائی۔,His/her tongue did not move to answer.,Lit. His/her tongue did not move to answer. (i.e. No answer came to his/her tongue.),جوابَدیکو ل گینیَ نوَغیریتائی۔
+313,290.0,جوارائے,maize bread,جوارائےشی توؤ سو جم بوئی۔,Maize bread is good with buttermilk.,Maize bread is good with buttermilk.,جوارائےَشیُ توؤَ سو جم بوئی۔
+314,291.0,جواری,"maize, corn",جواری پولوئی شیر۔,The maize crop is dried up almost dead for lack of water.,The maize (crop) is dried up (almost dead for lack of water).,جواری پولوئیَ شیر۔
+315,292.0,جوا لو,"both, two people",جوالو گونیان۔,Two people are coming.,Two people are coming.,جوالو گونیان۔
+316,293.0,جوان,mature,ژاؤ جوان کہہوئی تتو بچویر۔,"When a son grows up, he lightens his father's work.","When a son grows up, he lightens his father's work.",ژاؤ جوان کہَہوئیَ تتو بچویر۔
+317,294.0,جو خوئی,"of changeable mood, fickle",جو خوئی روئےمہ دش۔,I don't like people of changing mood/fickle people.,I don't like people of changing mood/fickle people.,جََوَ خََوَئیَ روئےَمہَ دش۔
+318,295.0,جور,"together, joined as a pair",جور کوری باشیتانی۔,They sang a duet.,They sang a duet. (i.e. as a pair),جور کوری باشیتانی۔
+319,296.0,جوش ای,eleven,جوش ای ائی کون کنیتام۔,I bought eleven eggs.,I bought eleven eggs.,جوش ای ائی کَونَ   کنیَتام۔
+320,297.0,جوشت وݰ,food/fodder for cattle and goats or sheep,جوش ت وݰ ک ھل بیتی تکلیفہوئی۔,"Because the fodder for the animals was finished, they were in trouble.","Because the fodder for the animals was finished, they were in trouble.",جوش ت َوَݰ ک ھل بیتی تکلیفَہوئی۔
+321,298.0,جوش,fodder,جوشژیبونیان۔,They cattle are eating fodder.,They (cattle) are eating fodder.,جوشََژیبونیان۔
+322,299.0,جوش,ten,جوشروپیہ مݰکیران۔,S/he is asking for ten rupees.,S/he is asking for ten rupees.,جوشَروپیہَ مݰکیران۔
+323,300.0,جوݰیک,"to consider, judge",زا رو جوݰی کومو رو توغو نو اوائی۔,"Considering him old, the girl didn't marry him.","Considering him old, the girl didn't marry him.",زا رو جوݰی   کومو رو توغو نو اوائی۔
+324,301.0,جوہ جو,twelve,جوہجوموش ݰپیکوتہانی۔,Twelve men came for a meal.,Twelve men came for a meal.,جوہجوَموشَ ݰپیکوتَہانی۔
+325,302.0,جیپ,pocket,جیپ بخ بیتی پائسہ تونج بی رو۔,"When/because my pocket got a hole in it, my money was lost unobserved.","When/because (my) pocket got a hole in it, (my) money was lost (unobserved).",جیپ بخ بیتیَ پائسہ تونج بی رو۔
+326,302.0,جیپ,pocket,دروݯھو غروڅ کیاغ نو بیرائی۔ خالی ݮنݮال کبیرائی۔,The bunch of grapes wasn't usable; there were only a few grapes on the stem/bunch.,The bunch of grapes wasn't usable; there were only a few grapes on the stem/bunch.,َدروݯھوَ غروڅ کیاغَ نوَ بیرائی۔ خالیَ ݮنݮَال کََبیرائی۔
+327,302.0,جیپ,pocket,رینیو ݮنݮیرابوتے۔,Fasten the dog on a chain.,Fasten the dog on a chain.,رینیو ݮنݮیراَبوتے۔
+328,303.0,چ چا خر,spinning wheel,واؤ چاخرااسور۔,The old woman is working at the spinning wheel.,The old woman is (working) at the spinning wheel. (i.e. she is spinning.),واؤ چاخراََاسور۔
+329,304.0,چار شنبہ,Wednesday,چار شنبین بوک انگونیان۔,They are bringing the bride on Wednesday.,They are bringing the bride on Wednesday.,چار شنبین بوک انگونیان۔
+330,305.0,چارہ,"means, solution, recourse",کیہ چارہ نو توری پھیک بیتی ہالہوئی۔,"Not finding any recourse/solution, s/he gave up.","Not finding any recourse/solution, s/he gave up (Lit. stayed quiet).",کیہ چارہ نو توری پھیک بیتیَ ہالََہوئی۔
+331,306.0,چاڑ دیک,to clap,سوم ہوست چاڑ کونی۔ ای ہوستچاڑچاڑ نو کوئی۔,Lit. Both hands clap; one hand doesn't clap.,Proverb. Lit. Both hands clap; one hand doesn't clap. (Sense: In order to get something from someone one has to give something.),َسوم ہوست چاڑ کونی۔ ای ہوستسومَہوستَچاڑَکونی۔َایَہوستَچاڑَچاڑَ نو کوئی۔َ
+332,307.0,چاڑی,having scars on the face,ای چاڑی موش دیپوشیتام۔,I also saw a man with a pockmarked face.,I also saw a man with a pockmarked face.,ای چاڑی موش دیَپوشیتام۔
+333,308.0,چاغیز,whip,چاغیزو پھوستار ساؤزینی۔,They make whips of leather./ Whips are made of leather.,They make whips of leather./ Whips are made of leather.,چاغیزو پھوستار سَاََؤزینی۔
+334,309.0,چا کو,knife,چاکومہ چموٹوپھیرکیتائی۔,The knife cut my finger.,The knife cut my finger.,چاکوَمہ   چَموٹوَپھیرکیتائی۔
+335,310.0,چائے,tea,چائے نو پی کوکوبیمیان؟,Why are you plural leaving without having tea?,Why are you (plural) leaving without having tea?,چائے نو پَیََ کوکوَبیمیان؟
+336,311.0,چٹی,loss,موݰیچو ٹیکا چٹی ہائی۔,There was a loss on the contract for lucerne.,There was a loss on the contract for lucerne.,۱(ََموݰیچو ٹیکا   چٹیَ ہائی۔َ
+337,311.0,چٹی,loss,داران چٹی گانیتام۔,I bought the wood without proper measurement on an estimate.,I bought the wood without proper measurement (on an estimate).,۲(ََداران   چٹی گانیتُام۔َ
+338,313.0,چدین,metal pot,چدینہ ٹ پ پختی کو رور۔,Cook a pot full of rice.,Cook a pot full of rice.,چدینہ ٹ پ پختی کو رَور۔َ
+339,314.0,چشٹ,"lunch, midday meal",چشٹ ژوتی بوغے۔,Have lunch before you leave.,Have lunch before you leave.,چشٹَ ژوتیَ بوغے۔
+340,315.0,چق,"inclination, trend, tendency, likelihood, readiness",چ ھویو بوݰیکو چق۔,It is likely to rain tonight.,It is likely to rain tonight.,چ ھویو بوݰیکو   چق۔َ
+341,316.0,چلینگی,"small bird, sparrow",چلینگی اسمانوت ت ھ لپ۔,A sparrow desires the sky.,Proverb. A sparrow desires the sky. (Sense: A person wants to do more than he is able to do.),چلینگیَ اسمانوت ت ھ لپ۔
+342,317.0,چمبور,dried apricots,چمبوران چمبوروغ کوری پیکو مزا کوئی۔,When one drinks soup made of dried apricots it is very enjoyable.,When one drinks soup made of dried apricots it is very enjoyable.,چمبوران   چمبوروغ کوَری پیکو مزا کوئَیَ۔
+343,318.0,چماخ,flint stone,ووخیک تان چماخو ا شتیکھیر۔,A person from Wakhan praises his own flint.,Proverb. A person from Wakhan praises his own flint. (Sense: Every person praises his own thing.),ووخیک تان   چماخو ا شتیکھیر۔
+344,319.0,چمچہ,spoon,چمچہ گنی ژیبیکو واہڅیکویان۔,When one eats with a spoon it is convenient/easy.,When one eats with a spoon it is convenient/easy.,چمچہ   گنیَ   ژیبیکو واہڅیََکویان۔
+345,320.0,چ ملتوخ,slap,جو چ ملتوخدیکو پھیکہوئی۔,"When s/he was slapped twice, s/he kept quiet.","When s/he was slapped twice, s/he kept quiet.",جو   چ ملتوخَدیکو پھیکَہوئی۔
+346,321.0,چ موٹ,finger,چ موٹو ځوخدیکو ژریغ اریر۔,When a thorn pricked his/her finger s/he shrieked.,When a thorn pricked his/her finger s/he shrieked.,چ موٹو ځوخَدیکوَ ژریغ اریر۔
+347,322.0,چ مٹکیر,young girl,تہژور چ مٹکیرہویا؟,Has your daughter grown up?,Has your daughter grown up?,تہَژور   چ مٹکیرَہویا؟
+348,323.0,چن,"naked, bare",چن بیتی یورامو ن شے۔,Don't sit bare-skinned in the sun.,Don't sit bare-skinned in the sun.,چن بیتی یوراَمو ن شے۔
+349,324.0,چنگیک,"to lie, tell falsehoods",چنگیکو پون ا سکوردی۔,The road of a lie is short.,Proverb. The road of a lie is short. (i.e. A lie is quickly found out.),چنگیکو پون ا سکوردی۔َ
+350,325.0,چوٹیک,"to drip, leak",بوݰیکو ختان چوٹیتائی۔,When it rained the room leaked.,When it rained the room leaked.,بوݰیکو   ختان چوٹیتائی۔َ
+351,326.0,چور,four,چور ژون پتی کونیان۔,Four persons are playing cards.,Four persons are playing cards.,چورَ ژون پتی کونیان۔
+352,328.0,چوڑیک,"to warble, chirp, twitter, sing",ما یون چوڑیران۔,An oriole is warbling.,An oriole is warbling.,ما یون   چَوڑیران۔
+353,329.0,چو مر,iron,پیݯ چومریمودوسے۔,Don't touch the hot iron.,Don't touch the hot iron.,پیݯ   چومریَموَدوسے۔َ
+354,330.0,چھ چھاغ,shade,چھاغہ ن شیکومہ ا ݰاکاریر۔,"On sitting in the shade, I felt cold.","On sitting in the shade, I felt cold.",چھاغہ ن شیکوَمہ ا ݰاکَاریر۔
+355,331.0,چھانی,"kid, baby goat",چھانی ننودیران۔,The kid is suckling its mother.,The kid is suckling its mother.,چھانیَ ننوَدیران۔
+356,332.0,چ ھت,"pond, lake",چھت ن ݰپوڑیتائی۔,The bank of the pond broke and the water flowed out.,The bank of the pond broke (and the water flowed out).,چھت ن ݰپوڑیتائی۔
+357,333.0,چ ھوچی,morning,چ ھوچی رغیشٹی روپھیتام۔,I got up early in the morning.,I got up early in the morning.,۱َ(ُ چ ھوچیَ رغیشٹیَ روپھیتام۔
+358,333.0,چ ھوچی,morning,چ ھوچی بینیان۔,They are going tomorrow.,They are going tomorrow.,۲(َ چ ھوچیَ بینیان۔
+359,334.0,چ ھوئی,"night, darkness",چ ھویو بیری موکوسے۔,Don't wander around outside at night.,Don't wander around outside at night.,چ ھَویو بیری موَکوسے۔
+360,335.0,چ ھینیک,to cut,ا وغو کا چ ھینیتائی؟,Who cut off the water?,Who cut off the water?,ا وغو کا چ ھینیتائی؟
+361,336.0,ݯ ݯار,"dry, dehydrated",کٹوری ݯار بیتی شینی۔,The dried mulberries are completely dehydrated.,The dried mulberries are completely dehydrated.,کَٹوری ݯارَ بیتی شینی۔َ
+362,338.0,ݯاؤ,"rank, status, office, position",ݯاؤ نو شیرو روئے کیاغ کوریکونو بوئی۔,A person with no status can't do anything.,A person with no status can't do anything.,َݯاؤ نو شیرو روئےَ کیاغَ کوریکوَنوَ بوئی۔َ
+363,339.0,ݯتلوڑیک,to take a quick look/glance,ݯت لوڑیمت لو دیت۔,Take a look and tell me what you see.,Take a look and tell me (what you see).,ݯت لوڑیَمت لوَ دیت۔َ
+364,340.0,ݯکھیئک,to chew,څیق لوسی پا لم ݯکھاوے۔,Take small bites and chew well.,"Proverb. Take small bites and chew well. (Sense: Don't attempt more than you can do. Compare the English proverb ""Don't bite off more than you can chew."")",څیق لوسی پا لم   ݯکھاوے۔
+365,341.0,ݯوچھیک,to gnaw,رینی کوڑو نہ تان ݯچھیر نہ خوروت دوئی۔,The dog neither gnaws the bone itself nor gives it to anyone else.,"The dog neither gnaws the bone itself nor gives it to anyone else. (Compare the English idiomatic phrase ""dog in the manger"".)",َرینی کوڑو نہ تان   ݯچھیر نہ خوروتَ دوئی۔
+366,342.0,ݯو ݯھو,dry,زپ ݯوݯ ھو نو بیتی شینی۔,The clothes haven't dried.,The clothes haven't dried.,زپ   ݯََوَݯ ھو نو بیتیَ شینی۔
+367,343.0,ݯوقھیک,to coo,کو ڑو ݯوقھیران۔,The partridge is cooing.,The partridge is cooing.,۱(َ کو ڑو ݯوقھیران۔َ
+368,343.0,ݯوقھیک,to coo,خور دی کا بو ݯوقھینیان۔,Many other people are also flattering trying to get the same thing.,Many other people are also flattering (trying to get the same thing).,۲(ََ خور دی کا بو ݯوقھینیان۔َ
+369,344.0,ݯوکیک,"to adhere to, become fixed",پھور دو ݯوکیتانی۔,The plants have taken root.,The plants have taken root.,۱(َ پھور دوَ ݯوکیتانی۔
+370,344.0,ݯوکیک,"to adhere to, become fixed",دور ݯوکی شیر۔,The house is on fire.,The house is on fire.,۲(ََ دورَ ݯوکیَ شیر۔
+371,345.0,ݯیݯھیک,to learn,ݯیݯھی اچی ݯیݯھاوے۔,First learn and then teach!,(First) learn (and) then teach!,ݯیݯھی اچی   ݯیݯھاوے۔
+372,346.0,ݯیݯھیئک,to teach,جم ݯیݯھیئک بو مش کل۔,It is very hard to teach well.,It is very hard to teach well.,۱(ََ جم   ݯیݯھیئک بوَ مَش کل۔َ
+373,346.0,ݯیݯھیئک,to teach,کوس پویارمت ݯیݯھاوے۔,Send me a message through someone.,Send me a message through someone.,۲(َ کوس پویارَمت   ݯیݯھاوے۔َ
+374,348.0,ݯھ ݯ ھمیئک,"to cause to pain, hurt",پختی مہ ݯ ھمیران۔,The rice is hurting my stomach.,The rice is hurting my stomach. (i.e. giving me a stomach ache),پختیَ مہ ݯ ھمیران۔
+375,349.0,ݯ ھوتی,"dry soil, dust, dirt",ݯ ھوتی مو کتاوے۔,Don't stir up dirt/dust.,Don't stir up dirt/dust.,۱َ(  ݯ ھََوتیَ مو   کتاوے۔
+376,349.0,ݯ ھوتی,"dry soil, dust, dirt",ݯ ھوتیو موڑی بغائی۔,S/he went under the soil.,Lit. S/he went under the soil (i.e. died).,۲(َ ݯ ھوتیوَ موڑی بغائی۔َ
+377,349.0,ݯ ھوتی,"dry soil, dust, dirt",ݯ ھوتی انگیتی کھانجومانیتام۔,I brought soil and plastered the wall.,I brought soil and plastered the wall.,َ)۳(ََݯ ھوتیَ انگیتی کھانجوَمانیَتام۔
+378,350.0,ݯھوغ,thief,ݯھوغ دی خدائے ریر۔ خ څمدی خدائےریر۔,The thief calls on God that no one should see him; the owner also calls on God that he not suffer a theft.,Proverb. The thief calls on God (that no one should see him); the owner also calls on God (that he not suffer a theft). (Sense: Every person prays for his own benefit.),َݯھوغ دی   خدائے ریر۔   خ څمَدیَ خدائےَریر۔
+379,351.0,ݯھومیک,"to pain, hurt",ہنونمہ کپال ݯ ھ موران۔,My head is hurting today.,My head is hurting today.,ہنونَمہ   کپالَ ݯ ھ مَوران۔
+380,353.0,ݯ ھونیک,"to step, tread, put the foot down",توقہ ݯ ھونی ا شوپیتائی۔,S/he stepped in the mud and slipped.,S/he stepped in the mud and slipped.,توقہ ݯ ھونی ا  شوپیتائی۔
+381,354.0,ݯ ھوئی,hunger,ݯ ھوئی کوری اوشوئی۔ پختیو جم اویوتام۔,I was hungry so I ate a lot of rice.,I was hungry (so) I ate a lot of rice. (lit. 'Hunger afflicted me.'),ݯ ھوئَیَ کوَری اوشوَئَیَ۔ پختیو   جمَ اویوتُام۔َ
+382,355.0,ݯھوئے,six,ݯھوئے بیشیرروپیہ گنیتائی۔,S/he took Rs.120 6 x 20.,S/he took Rs.120 (6 x 20).,ݯھوئے بیشیرََروپیہ   گَنیتائی۔
+383,356.0,ݯ ھیاک,"sick person, patient",ݯ ھیاک کیہ حالا ا سور؟,How is the patient?,How is the patient?,ݯ ھیاک کیہ حالا ا سور؟
+384,357.0,ݯھی تر,field,تہہیہ ݯھی تر جو چکیئیشیرا؟,Is this field of yours two chakorum?,Is this field of yours two chakorum?,تہَہیہ ݯھی تر جو   چکیئیَشیرا؟
+385,358.0,ݯھیر,milk,لی شو ݯھیر نودویان۔,The cow isn't giving milk.,The cow isn't giving milk.,لی شو ݯھیر نوَدویان۔
+386,359.0,ݯ ھیو,overjoyed,ژاؤ اژیکوݯ ھیوہوتام۔,When my son was born I was overjoyed.,When (my) son was born I was overjoyed.,ژاؤ اژیکوَݯ ھَیوَہوتُام۔
+387,360.0,ح حا جت,"need, necessity",گیر مہ حاجتبویان۔,I need a saw.,I need a saw.,گیر مہ حاجتَبویان۔
+388,361.0,حا لت,condition,حالت خرابشیر۔,The conditions are bad.,(The) conditions are bad.,حالت خرابَشیر۔
+389,362.0,حاؤل,"barely, slightly, just",ت روپ حاؤل خل بیتی شیر۔,The salt is barely tasteable.,The salt is barely tasteable (i.e. is too little).,ت رَوپ حاؤل   خل بیتیَ شیر۔
+390,364.0,خ خ څم,"owner, one who nourishes",ہیہ پایو خ څم کا؟,Who is the owner of this goat?,Who is the owner of this goat?,ہیہ پایو   خَ څم کا؟
+391,365.0,خبار,"news, information",کیہ خبار گنی نو گیتیاسور۔,S/he hasn't brought any news/information.,S/he hasn't brought any news/information.,کیہ خبار   گَنی نوَ گیتیَاسور۔
+392,366.0,ختان,room,ختان ک ھو شون کویان۔,The room makes smoke.,"Lit. The room makes smoke. (i.e. The room is smoky. Smoke doesn't exit properly, making it smoky)",ختان ک ھََوَ شون کویان۔َ َ)۱(
+393,366.0,ختان,room,ختومانساؤزیئی براروسار تنہا ہوئی۔,He made a house and separated from his brother.,He made a house and separated from his brother. (Previously they were living together.),ختومانَساََؤزیئیَ براروسارَ تنہاَ ہوئی۔َ َ)۲(
+394,367.0,خدائے,God,خدائے پرائی۔,God gave it to me.,God gave it (to me).,خدائے پرائی۔
+395,368.0,خراب,"bad, spoiled",مہ ریڈیو خراب بیتیشیر۔,My radio is spoiled/broken.,My radio is spoiled/broken (i.e. doesn't work).,مہ ریڈیو خراب بیتیَشیر۔
+396,369.0,خ روش,"itchy skin disease, mange",پائے خ روش بیتیاسونی۔,The goats have become mangy.,The goats have become mangy.,پائے خ رَوش بیتیََاسونی۔
+397,370.0,خڑانگ,quilt,خڑانگ چھویو مہ پیݯ نواریر۔,The quilt didn't keep me warm at night.,The quilt didn't keep me warm at night.,خڑانگ چھویوَ مہَ پیݯ نوَاریر۔
+398,371.0,خڑاؤ,rat,خڑاؤ بردوکیو ژوتی بخاریر۔,A rat gnawed a hole in the leather sack.,A rat gnawed a hole in the leather sack.,خڑاؤ بردوکیوَ ژوتیََ بخَاریر۔
+399,373.0,۔ خفا,"angry, annoyed",لو کار نو کوریکو تت خفا بوئی۔,"If you don't heed his words, father will be annoyed.","If (you) don't heed his words, father will be annoyed.",لوَ کار نو کوریکو تت خفاَ بوئی۔
+400,374.0,خ فس,cage,بوئیک خ فسی اسونی۔,The birds are in a cage.,The birds are in a cage.,بوئیک خ فسی اسونی۔
+401,375.0,خلاس,finished,من پیݰیروسوت بسہخلاسہوئی۔,A maund approximately 40 kilos of flour was finished in a week.,A maund (approximately 40 kilos) of flour was finished in a week.,من پیݰیروَسوت بسہَخلاسَہوئی۔
+402,376.0,خلتہ,"sack, bag",جوش بٹی ژو ای خلتوؤبغائی۔,Ten baiṭ s of grain fit into one sack.,Ten baiṭ s of grain fit into one sack.,جوشَ بٹیَ ژو ای خلتوؤَبغائی۔
+403,377.0,خلت ھبار,,خلتھبار بو لو ن وما گونی۔,The party of in-laws has not yet arrived.,The party of in-laws has not yet arrived.,خلتھبار بو لو ن وما گونی۔َ
+404,378.0,خم,"flat, level",خم بائی کم بائی۔,"Lit. Let it be level; let it be less. i.e. Even a small, level plot is better than a larger sloping one.","Proverb. Lit. Let it be level; let it be less. i.e. Even a small, level plot is better than a larger sloping one.",خم بائیَ   کم بائی۔
+405,379.0,خمیئک,to cause to come down,ݯھوغو دوسی ای کما خمیتام۔,I caught the thief and hit him a few times.,I caught the thief and hit him a few times.,۱(ََݯھوغوَ دوسی ای کما   خمیتام۔َ
+406,379.0,خمیئک,to cause to come down,بو رویان گنی بی توغو جم خمیتام۔,I took a lot of people along and caused him a lot of loss.,I took a lot of people along and caused him a lot of loss (i.e. caused him to spend a lot on entertaining us).,۲(ََبو رویَان   گَنی بی توغو جم   خمیتام۔َ
+407,380.0,خور,other,خوردی کیہ لودوسانا؟,Do you want to say something else?,Do you want to say something else?,خورَدی کیہ لوَدوسانا؟
+408,381.0,خورا,water mill,لالو خورائی کیہشیر؟,What does a lal high-status person have to do in a water-mill?,"Proverb. What does a lal (high-status person) have to do in a water-mill? (i.e. He has nothing to do there. That is, high-status people shouldn't take part in low-level/status tasks.)",لالو خورائیَ کیہَشیر؟
+409,382.0,خورمہ,date,پ ھتی خورمہ گوغینی بیتی شینی۔,Some but not all of the dates are worm/bug-infested.,Some (but not all) of the dates are worm/bug-infested.,پ ھتی خورمہ گوغینی بیتیَ شینی۔
+410,383.0,خوروݰی,annoyed,خوروݰی بیکو اچی خیݰیتام۔,"When s/he/they got annoyed, I pacified/mollified him/her/them.","When s/he/they got annoyed, I pacified/mollified him/her/them.",خوروݰیَ بیکوَ اچیَ خیݰیَتام۔
+411,384.0,خوش,"pleasing, liked, favorite, dear",ژوڑمہ خوش۔ پیشماکمہ دش۔,Lit. I like the kernels; I don't like the husks.,"Proverb. Lit. I like the kernels; I don't like the husks. (Sense: Everything has different aspects--some beneficial, some negative. The proverb criticizes a person who expects only the beneficial aspects of something and rejects the less helpful.)",ژوڑَمہ خوش۔ پیشماکَمہَ دش۔
+412,385.0,خوشان,happy,موشو دوروت خوشان بیتی بغائی۔,She went happily to her husband's house.,She went happily to her husband's house.,موشوَ دوروت خوشان بیتی بغائی۔
+413,386.0,خوشپ,dream,پ ھتی روئے خوشپو اڑوسپی نیزیک نو بونی۔,Some people are not able to remember a dream when they wake up.,Some people are not able to remember a dream when they wake up.,َپ ھتیَ روئے خوشپو اڑوسپیَ نیزیک نوَ بونی۔َ
+414,388.0,خمار,"strong enthusiasm, desire",ݰپیکوت کیہ خمار نوگویان۔,I don't feel any great desire to eat now.,I don't feel any great desire to eat now.,ݰپیکوت کیہ   خَمار نوََگویان۔
+415,389.0,خماری,habituation,خماری بیکو کا لاکویان؟,Who will let you become accustomed to this?,Who will let (you) become accustomed (to this)? (i.e. no one will),خَماریَ بیکو کاَ لاکویان؟
+416,390.0,خومیک,to descend,جہاز یو خومیتائی۔,The plane landed.,The plane landed.,۱(َ جہاز یوَ خومیتائی۔
+417,390.0,خومیک,to descend,ژیریا کیہ بو خومیتاوا؟,Did you have to spend much on the celebration?,Did you have to spend much on the celebration?,۲(ََژیریاَ کیہ بو خومیتاواَ؟
+418,391.0,خون,"blood, murder, injustice",خون کوریتائی۔,1 S/he murdered someone. 2 S/he did great injustice against someone weaker.,(1) S/he murdered (someone). (2) S/he did great injustice (against someone weaker).,خون کوریتائی۔
+419,392.0,خویان و,"stomach, innards (of animals",خویانان جم ن گی لچھاوے۔,Wash the stomach and intestines well and boil them.,Wash the stomach and intestines well and boil them.,خویانان جم ن گیَ لچھاوے۔
+420,393.0,خیر,bad smell,توقو خیرگویان۔,The mud stinks..,The mud stinks. (Lit. The bad smell of the mud is coming [to me]).,توقو خیرََگویان۔
+421,394.0,خیݰگ وم,carrot,خیݰگوم شخ اݰکاموتویز۔,Cooked carrots are good for the stomach.,Cooked carrots are good for the stomach.,خیݰگوم شخَ اݰکاموتَویز۔
+422,395.0,خیݰیئک,"to appease, mollify",خیݰیئکوبیاسونی۔,They have gone to appease him/her/them.,They have gone to appease (him/her/them).,خیݰیئکوخیݰیئکوَبیََاسونی۔
+423,396.0,څ څدار,"sheet, large doputtah or shawl",څدارو پور دئی بوغے۔,Wrap your shawl around you before you go.,Wrap your shawl around you before you go.,څدارو پور دئی بوغے۔
+424,397.0,څوپ,"heap, pile",زپان څوپ کوری کیانی کوسان؟,Why are you piling up the clothes in disorder.,Why are you piling up the clothes (in disorder).,زپان څوپ کوری کیانی کوسان؟
+425,398.0,څوپیک,to collect piece by piece,ݯھیتری سور څوپاؤاوشتام۔,I was collecting fallen ears in the field.,I was collecting (fallen) ears (of grain) in the field.,ݯھیتری سور څوپاؤݯھیتریَسورَڅوپاؤَاوشتَاوشتام۔
+426,399.0,څو غن,wood chisel,څو غن موٹ وہوئی۔,The chisel became dull/blunt.,The chisel became dull/blunt.,څو غنَ موٹ وَہوئی۔
+427,400.0,څوقیک,to gulp quickly,چایو څوقی اف ن سائی۔,S/he gulped his/her tea and left.,S/he gulped his/her tea and left.,چایو څوقی اف ن سائی۔َ
+428,401.0,څون,too short,شوقہ څون بی رو بیرائی۔,The shoqa has become too short just observed/learned now.,The shoqa has become too short (just observed/learned now).,شَوقہ څون بی رو بیرائی۔
+429,402.0,څہت,slit at sides of shirt,پیرانو څہت ز روٹھیشیر۔,The slit of the shirt is ripped.,The slit of the shirt is ripped.,۱(ََپیرانو څہتَ زَ روٹھیََشیر۔
+430,402.0,څہت,slit at sides of shirt,څہتہ پولوغ شیرائی۔,There is a thorn fence in the gap in the hedge.,There is a thorn fence in the gap in the hedge. (previously existing but just observed now),۲(ََڅہتہ پولوغ شیرائی۔َ
+431,403.0,څیق,small,څیقکیڑیران۔,The child is crying.,The child is crying.,څیقََکیڑیران۔
+432,404.0,څھ څھون ځر,awl,څھون ځروسورا بخ نیزے۔,Make a hole with the awl.,Make a hole with the awl.,څھون ځروَسورا بخ نیزے۔
+433,405.0,ځ ځاہ,"wet, moist",بوݰیکو مہ زپ ځاہہونی۔,When it rained my clothes got wet.,When it rained my clothes got wet.,۱(ََبوݰیکوَ مہَ زپ ځاہَہونی۔َ
+434,405.0,ځ ځاہ,"wet, moist",کیہ ځاہکوسان؟,What moist dish are you making?,What (moist) dish are you making?,۲(ََکیہ ځاہََکوسان؟
+435,406.0,ځوخ,thorn,ځوخمہ ݯونگ پرائی۔,A/the thorn pricked me.,A/the thorn pricked me.,ځوخَمہ   ݯَونگ پرائی۔
+436,407.0,د دار,wood,دارو قی مت ا سنی شیر۔,The price of wood has risen.,The price of wood has risen.,دارو قی مت ا سنیَ شیر۔
+437,408.0,دار بت,for a little while,دار بت ن شی بیسی۔,Let's sit for a little while and then go.,Let's sit for a little while and (then) go.,دار بت ن شیَ بیسی۔
+438,409.0,داریک,"to tolerate, withstand, endure",ای ان وسدی ݯ ھویوتداریکنو بیتام۔,I couldn't tolerate hunger for even one day.,I couldn't tolerate hunger for even one day.,۱(َ ای اَن وسَدی ݯ ھویوتَداریکَنوَ بیتام۔ (1)
+439,409.0,داریک,"to tolerate, withstand, endure",برانو داری جمتھولاوے۔,2 Fatten up the male sheep well for slaughter.,(2) Fatten up the (male) sheep well for slaughter.,۲َ(  برانو داریَ جمبرانوَداریَجمَتھولاوے۔َتھولاوے۔
+440,410.0,دا ڑم,pomegranate,دا ڑمشورو گور پ چور۔,Pomegranates ripen late in the fall.,Pomegranates ripen late in the fall.,دا ڑمَشورو   گور پ چَور۔
+441,411.0,داغ,hot oil poured on rice after it is cooked,پختیئو داغ نو کوری اسونی۔,They haven't put the hot oil on top of the rice.,They haven't put the hot oil on top of the rice.,۱(َ پختیئو داغ نوَ کوریَ اسونی۔َ
+442,411.0,داغ,hot oil poured on rice after it is cooked,اوا داغہوتام۔,I am devastated e.g. at someone's death.,I am devastated (e.g. at someone's death).,َاوا داغَہوتُام۔ََ)۲(
+443,412.0,دال,dal,چنا دال ݰاؤ نو لچ ھوران۔,Split chick peas do not cook quickly.,Split chick peas do not cook quickly.,۱(ََ چناَ دالَ ݰاؤ نو لچ ھَوران۔َ
+444,412.0,دال,dal,ژوؤ دال دیتیالائی۔,He got the grain ground coarsely and brought it.,He got the grain ground coarsely and brought it.,َژوؤ دال دیتیَژوؤَدالَدیتیَالائی۔َ)۲(
+445,413.0,داڑیئک,"to drive away, to exile",لیشان دودیریداڑیتائی۔,S/he released the cows for grazing far away.,S/he released the cows for grazing far away.,لیشانَ دودیریَداڑیتائی۔َ
+446,415.0,داہت,"dirty, polluted, nasty",داہت ا وغو موپیئے۔,Don't drink the dirty water.,Don't drink the dirty water.,داہت ا وغو موََپیئے۔
+447,416.0,دپھیئک,"to pound, to crush",مسالان دپھیئی جم پا لم کوؤ۔,Pound/crush the spices/ingredients and make them nice and fine.,Pound/crush the spices/ingredients (and make them) nice and fine.,۱(ََ مََسََالان دپھیئی جم پا لم کوؤ۔َ
+448,416.0,دپھیئک,"to pound, to crush",شلیو دپھیئی پازگاہ کورے۔,Pound the unhusked rice and clean it.,Pound the (unhusked) rice and clean it.,۲(ََ شَلیوَ دپھیئی پازگاہ کورے۔
+449,417.0,دچھار,face to face,تت ژاوو سوم دوچھارہوئی۔,The father embraced his son.,The father embraced his son.,۲(ََ تتَ ژاووَ سوم دوچھارَہوئی۔َ
+450,418.0,دراک,"trace, sign",شامہ پت موشو دراک نوہوئی۔,By evening there was no sign of the man/her husband.,By evening there was no sign of (the man/her husband).,۱(ََشامہ پتَ موشوَ دراک نوَہوئی۔
+451,418.0,دراک,"trace, sign",کیہ دراکہ نو پرائی۔,S/he didn't understand.,S/he didn't understand (i.e. grasp the point).,۲(َ کیہَ دراکہ نو پرائی۔
+452,419.0,د رخت,trees and bushes,درختان پھیرکی دارانواریر۔,He cut down trees and bushes and made a woodpile.,He cut down trees and bushes and made a woodpile.,درختان پھیرکیَ دارانودرختانَپھیرکیَدارانوَاریر۔
+453,420.0,د رخ توسار,having suffered troubles,درخ توسار بیتی سفاراراچیہائی۔,Having suffered troubles s/he returned from his/her travels.,Having suffered troubles s/he returned from (his/her) travels.,درخ توسارَ بیتیَ سفاَرارَاچیََہائی۔
+454,421.0,دروازہ,door,دور شیردروازہ نیکی۔ روئے اسونی ہوازہ نیکی۔,"Riddle: There is a house, but no door. There are people but no voices. Answer: A graveyard.","Riddle: There is a house, but no door. There are people but no voices. Answer: A graveyard.",َ دورَ شیرَدروازہ نیکی۔َروئے اسونیَ ہوازہونیَہوازہَ نیکی۔َ
+455,422.0,دروݯ,grapes,دروݯ ڑائی دیتیشیر۔,Grapes have begun to ripen.,Grapes have begun to ripen. (i.e. to turn color),دروݯ ڑائی دیتیََشیر۔
+456,423.0,دروخیک,to itch,دروخیئکو دوغور مولاوے۔,Curse: May you not have fingernails to scratch an itch.,Curse: May you not have fingernails to scratch an itch.,دروخیئکو دوغور مودروخیئکوَدوغورَموَلاوے۔َلاوے۔
+457,424.0,دردانہ,"pearl, gem",تہ ژاؤ فقط دوردانہبیرائی۔,Your son is turns out to be quite a gem.,Your son is (turns out to be) quite a gem.,تہ ژاؤ فقط دوردانہَتہَژاؤَفقطَدوردانہَبیرائی۔َبیرائی۔
+458,425.0,د ریان و,landslide,د ریانو چھیتیݯھی تر نس نس ہوئی۔,"When the landslide occurred, the field broke into pieces.","When the landslide occurred, the field broke into pieces.",د رَیانو چھیتیََݯھی تر نس نسَ ہوئی۔
+459,425.0,د ریان و,landslide,دریݱ ژویو غیری اوغ چھیردوبیرائی۔,When the scree slope slid down into the water channel the water was cut off.,When the scree slope slid down into the water channel the water was cut off.,دریݱ ژویوَ غیری اوغ چھیردوََبیرائی۔
+460,427.0,دریز. دش,"displeasing, disliked, not on speaking terms, out of order",باشیئکمہ دش۔,I don't like singing.,I don't like singing.,۱(َ باشیئکَمہَ دش۔
+461,427.0,دریز. دش,"displeasing, disliked, not on speaking terms, out of order",دش موش۔,He is a wonderful/very good man.,He is a wonderful/very good man.,۲(ََ دشَ موش۔َ
+462,427.0,دریز. دش,"displeasing, disliked, not on speaking terms, out of order",اوا تہ سو دش۔,I am angry with you.,I am angry with you.,۳(َ اوا تہَ سوَ   دش۔َ
+463,428.0,د شل,verbal abuse,د شل کوریک شومعادت۔,To verbally abuse is a bad habit.,To verbally abuse is a bad habit.,د شل کوریک   شَومَعادت۔
+464,429.0,دک,spinning weight,دک گیئکو نو بوم۔,I am not able to spin with a spinning weight.,I am not able to spin (with) a spinning weight.,دک گیئکو نو بوم۔
+465,430.0,دلاسہ,consolation,څیقو دلاسہ کورے۔,Console the child!,Console the child!,څیقوڅیقوَ دلاسہَ کورے۔
+466,431.0,دماغ,"brain, mind",دماغو خراب موکورے۔,Don't nag me.,Don't nag me. (Lit. Don't spoil my mind.),دماغو خراب موََکورے۔
+467,432.0,دمیک,to pull apart raw wool by hand,پوݰپ دمیکو غوش نو بویان۔,There is no time to hand-card wool.,There is no time to hand-card wool.,پوݰپَ دمیکوَ غوش نوَ بویان۔
+468,433.0,دنیچ,smooth and straight,ڈق کیہ جم دنیچ نوبیرائی۔,2 The boy turned out to be not very good-looking.,(2) The boy turned out to be not very good-looking.,۲(ََڈقَ کیہَ جمڈقَکیہَجمَ دنیچَ نوََبیرائی۔
+469,434.0,دنیک,to think,دنیکو یادی گوئی۔,"On thinking, it will come to mind/be remembered.","On thinking, it will come to mind/be remembered.",دنیکو یادی گوئی۔
+470,435.0,دواہت,door,دواہت ݯیقھیران۔,The door is creaking.,The door is creaking.,دواہت ݯیقھیران۔
+471,436.0,دودیری,"distant, far",دودیریار خیس مت بیتی ہائی۔,"S/he came from far away, tired out.","S/he came from far away, tired out.",دودیریار خیس مت بیتیَ ہائی۔
+472,437.0,دوڑ,"loud, strong, forceful",دوڑدیکو با زو ݯ ھمیتائی۔,From being hit hard my arm hurt me.,From being hit hard (my) arm hurt (me).,دوڑَدیکو با زو ݯ ھمیتائی۔
+473,438.0,دوڑیک,to shiver,انداؤ سورا دیکودوڑیتائی۔,"When s/he suffered an attack of fever, s/he began to shiver.","When s/he suffered an attack of fever, s/he began to shiver.",انداؤ سورا دیکوانداؤَسوراَدیکوَدوڑیتائی۔َدوڑیتائی۔
+474,439.0,دوسیک,"to hold, grasp, catch, grab",کہاک ا شٹ وریتائی۔ دوسیکو نوبیتبیتام۔,The hen escaped; I wasn't able to catch it.,The hen escaped; I wasn't able to catch it.,کہاک ا شٹ وریتائی۔ دوسیکوَ نوَوریتائی۔َدوسیکوَنوَبیتَبیتام۔
+475,440.0,دوشنبہ,Monday,چ ھوچی دوشنبہشیر۔,Tomorrow is Monday.,Tomorrow is Monday.,چ ھَوچیَ دَوشنبہَشیر۔
+476,441.0,دوݰ,yesterday,دوݰ مہ غوش نوہوئی۔,Yesterday I didn't have time.,Yesterday I didn't have time.,دوݰَ مہ غوش نوََہوئی۔
+477,442.0,دوغ,"milk, dairy product",دوغ کہ نو ہوئی تکلیفبوئی۔,"If there is no milk, there will be a problem.","If there is no milk, there will be a problem.",دوغ کہ نو ہوئیَ تکلیفدوغَکہَنوَہوئیَتکلیفَبوئی۔
+478,443.0,د غور,"fingernails, toenails",د غوران روئیکو مو لاکے۔,Don't let your fingernails grow long.,Don't let your fingernails grow (long).,۱(ََ دَ غُوران روئیکو مو لاکےَ۔َ
+479,443.0,د غور,"fingernails, toenails",د غور ن ݰپوڑی بغائی۔,His/her/my nail fell/came off.,His/her/my nail fell/came off.,۲(ََ دُ غَور ن ݰپوڑی بغائی۔َ
+480,444.0,دون,tooth,دون ݯھومیکوکیڑیران۔,S/he is crying from toothache.,S/he is crying from toothache.,دون ݯھومیکوََکیڑیران۔
+481,445.0,دوؤن,ghee,لوؤ لوٹ کوریکوسار دوؤنو لوٹ کوؤ۔,"Rather than talking a lot, make a lot of ghee.","Saying: Rather than talking a lot, make a lot of ghee. (i.e. Rather than talking about what you are going to do, show actual results.)",لوؤ لوٹ کوریکوَسارَ دوؤنو لوٹ کوؤ۔
+482,446.0,دونځیک,to cut into pieces,ٹھیشٹوان جمدونځے۔,Cut the onions nice and fine.,Cut the onions nice and fine.,ٹھیشٹوانَ جمَدونځے۔
+483,447.0,دونیک,milk pot,لی شودونیکہ ٹ پ ݯھیر پرائی۔,The cow gave enough milk to fill the milk pot.,The cow gave enough milk to fill the milk pot.,لی شوَدونیکہ ٹ پ ݯھیر پرائی۔
+484,448.0,دوو,torch made of single stick,دوو ݯکاوے مݰکیسی۔,Light a torch; we will look for it.,Light a torch; we will look for it.,۱(ََدوو   ݯکاوے مݰکیسی۔َ
+485,448.0,دوو,torch made of single stick,دوو کوسیکوپوشیتام۔,I saw an evil spirit walking about at night.,I saw an evil spirit walking about (at night).,۲(ََدوو کوسیکوَپوشیتُام۔َ
+486,449.0,دوہت,all,دوہتروے جمع بیتی دعا ارینی۔,All the people came together and said a prayer requesting something.,All the people came together and said a prayer (requesting something).,دوہتَروے جمع بیتیَ دعا ارینی۔
+487,450.0,دہار,mountain ridge,دہارا پھار ن سیکوسو تونیݰومہروی تو پرائی۔,As I crossed over the ridge I came upon an ibex.,As I crossed over the ridge I came upon an ibex.,َ دہارا پھار ن سیکوَسو تونیݰوَمہَروی توَ پرائی۔َ
+488,451.0,دی,"also, else",وادی کیہ لودیت۔,Say something more/else.,Say something more/else.,واَدی کیہ لوَدیت۔َ
+489,452.0,دیک,to beat,دیک تہخوشا؟,Would you like to be beaten?,Would you like to be beaten? (said to someone spoiling for a fight or misbehaving),۱(ََدیکَ تہَخوشا؟
+490,452.0,دیک,to beat,مݰکیکو سار دیک جم۔,It is better to give than to ask for things.,It is better to give than to ask for (things).,۲(ََ مݰکیکوَ سار دیک   جم۔
+491,452.0,دیک,to beat,ائیکون متے پرائی۔,S/he gave the egg to me.,S/he gave the egg to me.,۳(َ ائیکونَ متے پرائی۔
+492,453.0,دیئک,to run,څیق ڈقدیئدیئکک ژانیر۔ ا سنی دیک نو۔,"The little boy knows how to run, but he doesn't know how to fall and rise again.","Proverb. The little boy knows how to run, but he doesn't know how to (fall and) rise again. (i.e. He knows how to run, but doesn't understand the possible consequences, i.e. falling. Used about an inexperienced person who undertakes something without understanding the possible consequences.)",څیق ڈقڅیقَڈقَدیئدیئَکَکََ ژانیر۔ ا سنیَ   دُیک نوَ۔َ
+493,454.0,ڈ ڈازی,firing in the air,ڈازی کوراوا ت ھوئیک پھتہوئی۔,While someone was firing in the air his rifle burst.,While (someone) was firing in the air his rifle burst.,ڈازی کوراوا ت ھَوئیکَ پھتَہوئی۔
+494,455.0,ڈال,group,روئے ڈال باؤگونیان۔,The people are coming in groups.,The people are coming in groups.,روئے ڈالَ باؤَروئےَڈالَباؤَگونیان۔َگونیان۔
+495,456.0,ڈانگ,"cooking fireplace, hearth",ڈانگو تیل لچ ھوران۔,On the hearth oil is boiling.,Idiom. On the hearth oil is boiling. (expression used to characterize very rich people.),ڈانگوَ تیل لچ ھوران۔
+496,457.0,ڈپھیئک,to knock,چ ھویو کا دواہتہ ڈپھیتای۔,At night someone knocked at the door.,At night someone knocked at the door.,چ ھَویو کاَ دَواہتہَ ڈپھیتای۔
+497,458.0,ڈٹ,pit,ا وغ ڈٹہ ٹ پہوئی۔,The pit is full of water.,The pit is full of water.,ا وغَ ڈٹہ ٹ پَہوئی۔
+498,459.0,ڈخیئک,,بݯھوڑ ننو ڈخیران۔,The calf is nudging/prodding its mother to get more milk.,The calf is nudging/prodding its mother (to get more milk).,بݯھوڑ ننوَ ڈخیران۔
+499,460.0,ڈشٹ,handspan,ڈشٹ دیتی مہ پشاوے۔,Measure it in handspans and show me.,Measure it in handspans and show me.,ڈشٹ دیتیَ مہ پشاوے۔
+500,461.0,ڈف,tambourine,ڈق ڈفدونیان,The boys are playing the tambourine.,The boys are playing the tambourine.,ڈقَ ڈفَدونیان
+501,461.0,ڈف,tambourine,ڈق س بقار نوما گونی۔,The boys haven't come back from lessons/school yet.,The boys haven't come back from lessons/school yet.,ڈَقَ س بقار نوما گونی۔
+502,462.0,ڈک,a small swelling,کھانجہ بوہت ڈک بیتی ن ݰی ن سی شیر۔,A rock in the wall has come out and is projecting from the wall.,A rock in the wall has come out and is projecting (from the wall).,۱(َ کھانجہ بوہتَ ڈک بیتیَ ن ݰیَ ن سیَ شیر۔
+503,462.0,ڈک,a small swelling,کریمہ ڈکموش کا اوشوئی؟,Who was the hump-backed man?,Who was the hump-backed man?,۲(َ کریمہَ ڈکَموش کا اوشوئی؟َ
+504,463.0,ڈنڈیک,to fluff wool with a bow,واؤ پوݰپ ڈنڈیران۔,The old woman is fluffing wool with a bow.,The old woman is fluffing wool with a bow.,۱(ََواؤ پوݰپَ   ڈنڈیران۔
+505,463.0,ڈنڈیک,to fluff wool with a bow,ڈق سبقو ڈنڈی اوائی۔,The boy studied the lesson thoroughly.,The boy studied the lesson thoroughly.,۲(ََڈقَ سبقو   ڈنڈی اوائی۔َ
+506,464.0,ڈنگ,"hard, stiff",ڈنگ پلوگی مہدون نو ݯ کور۔,I can't bite hard apples.,I can't bite hard apples.,ڈَنگ پلوگیََ مہَدون نو   ݯ کور۔
+507,465.0,ڈنگ کوڑ,ankle,ڈنگ کوڑ بوہت تو دیتی جابجا ہوتام۔,My ankle hit a rock and I was unable to move.,My ankle hit a rock and I was unable to move.,ڈنگ کوڑ بوہت توَ دیتیَ جابجاَ ہوَتام۔
+508,465.0,ڈنگ کوڑ,ankle,حیوان گازو ژوتی ڈوخارینی۔,The animals ate the grass to the roots and left bare earth.,The animals ate the grass to the roots and left bare earth.,حیوان گازوَ ژَوتیَ ڈوخََارینی۔
+509,466.0,ڈور,hopper,ڈورار غیر خورا نوبوئی۔,A water mill cannot be without a hopper.,A water mill cannot be without a hopper.,۱(ََڈورار غیر خورا نوَبوئی۔
+510,466.0,ڈور,hopper,ہے دوری لوٹڈورواؤ اسور۔,In that house there is a huge old woman.,In that house there is a huge old woman.,۲(ََہے دوری لوٹَڈورَواؤ اسور۔َ
+511,467.0,ڈوری,large wooden spoon,ای ڈوریہ ځااہمت څت نوبوئی۔,I won't be satisfied with one spoonful of salin/curry.,I won't be satisfied with one spoonful of salin/curry.,ای ڈوریہ ځَایَڈوریہَځَاَاہَمت څتَ نوَبوئی۔
+512,468.0,ڈوغیئک,"to moo, low",لی شو ݯ ھوئی بیتی ڈوغیران۔,The cow is lowing from hunger.,The cow is lowing from hunger.,لی شَو ݯ ھَوئیَ بیتیَ ڈَوغیران۔
+513,469.0,ڈوؤک,"high ground, mound",ڈوکڈوک ژغا ختومانساؤزیران۔,He is making a house on high ground.,He is making a house on high ground.,َڈوکڈوکَ ژغاَ ختومانَسَاََؤزیران۔ )َ۱( (1)
+514,469.0,ڈوؤک,"high ground, mound",ڈوک ژغا گان بوکوئی,2 The wind blows a lot at elevated places.,(2) The wind blows a lot at elevated places.,۲(ََڈوکَ ژغاَ گان بوََکوئی
+515,469.0,ڈوؤک,"high ground, mound",ڈوم جونالیہباشینیان۔,The Doms are playing instruments in the pologround.,The Doms are playing (instruments) in the (polo)ground.,ڈوم جونالیہََباشینیان۔
+516,470.0,ڈوم,"pile, heap",بیرموغو ݯ ھنیکو یو غیری ڈومہوئی۔,"When the branches of the walnut tree were hit with a pole, a large quantity fell down.","When the branches of the walnut tree were hit with a pole, a large quantity (of walnuts) fell down.",بیرموغو ݯ ھنیکو یوَ غیریَ ڈومَہوئی۔
+517,471.0,ڈون گو,unripe,ژ وڑیڈونگو شینی۔,The apricots are unripe.,The apricots are unripe.,۱(ََژ وڑیَڈونگوَ شینی۔
+518,471.0,ڈون گو,unripe,ڈونگو موش لو غلط پرائی۔,"The insensitive, thick-witted man said something wrong.","The insensitive, thick-witted man said something wrong.",۲(ََڈونگوَ موش لوَ غلط پرائی۔َ
+519,472.0,ڈیم,"headless body, trunk",سورو لیتانی دیمو نو لیتانی۔,They found the head but didn't find the body.,They found the head (but) didn't find the body.,۱(ََسوروَ لیتانیَ دیمو نو لیتانی۔َ
+520,472.0,ڈیم,"headless body, trunk",لیشو ڈیمبیتی اوبریتائی۔,The cow died because of a swollen belly.,The cow died because of a swollen belly.,۲(ََلیشو ڈیمََبیتی اوبریتائی۔َ
+521,472.0,ڈیم,"headless body, trunk",ڈیم بڑاڅ دار انگیکووت ناواہڅیاریر۔,It was difficult to bring the round spherical piece of wood.,It was difficult to bring the round (spherical) piece of wood.,ڈیم بڑاڅ دارَ انگیکڈیمَبڑاڅَدارَانگیکَوَوَت ناَواہڅیََاریر۔
+522,473.0,ڈیک,leg,ڈیکڈیکݯھومیتایا؟,"Does your, his/her leg hurt?","Does (your, his/her) leg hurt?",ڈیکڈیکَݯھومیتایا؟
+523,474.0,ڈینځیئک,"alternate pronunciation of ḍindzóik, with the same meanings",ڈینځوئیک ڈینځیئی اف نیسیبغائی۔,S/he got angry and left.,S/he got angry and left.,ڈینځوئیک  ڈینځیئیَ افَ نیسیَبغائی۔
+524,475.0,ڈینځوئیک,to display anger and go away still angry,ڈینځوئی اف نیسی کوئیبغائی۔,S/he left in anger and went off somewhere.,S/he left in anger and went off somewhere.,ڈینځوئیَ افَ نیسی   کوئیََبغائی۔
+525,476.0,ڈیئک,"to make feel cold, chill",اوغ مہڈیتائی۔,The water chilled me.,The water chilled me.,اوغَ مہَڈیتائی۔
+526,477.0,ر راغیشٹی,early,راغیشٹی روپھیگیے۔,Get up early and come.,Get up early and come.,راغیشٹیَ روپھیَگیے۔
+527,478.0,راؤ,flock,اڑیو ای راؤ خورگوئی۔,Another flock of ducks will come.,Another flock of ducks will come.,اڑیو ای راؤ خورََگوئی۔
+528,479.0,رائے,thin mud,اوغرائے بیتی لشٹ گازہ ٹ پہوئی۔,Water has turned into thin mud and covered our lawn spoiling it.,Water has turned into thin mud and covered our lawn (spoiling it).,اوغَرائے بیتی لشٹ گازہ ٹ پَہوئی۔
+529,480.0,رائیک,to bark,رینیرائیران۔,The dog is barking.,The dog is barking.,رینیََرائیران۔
+530,481.0,رپھیک,"to stand, get up",بپ رپھیکو نو بویان۔,The old man can't get up from weakness.,The old man can't get up (from weakness).,۱(َ بپَ رپھیکوَ نو بویان۔
+531,481.0,رپھیک,"to stand, get up",اورارار رپھیکو نو بیتام۔,I wasn't able to wake up.,I wasn't able to wake up.,اورارارَ رپھیکوَ نوَ بیتام۔ََ)۲(
+532,481.0,رپھیک,"to stand, get up",کما ژنووٹہ رپھونیان؟,How many people are standing in the election.,How many people are standing in the election.,۳(َ کماَ ژنَووٹہَ رپھونیان؟َ
+533,482.0,رک ھوݰیک,"to crawl, drag oneself along the ground",کوسیکو نو بویان۔ رک ھوݰیران۔,S/he can't walk; s/he drags him/herself along the ground.,S/he can't walk; s/he drags (him/her)self along the ground.,کوسیکو نو بویان۔َ رک ھوݰیران۔
+534,483.0,رکھیݰیک,to drag along,رکھیݰی اتی ا وغودراوے۔,Drag it away and throw it into the water.,Drag it away and throw it into the water (i.e. the river).,رکھیݰی اتی ا وغوَدراوے۔
+535,484.0,رمبوغ,beans,رمبوغ جم کوش کوریشینی۔,The bean plants have produced good pods.,The bean plants have produced good pods.,رمبوغَ جم کوشَ کوریَشینی۔
+536,485.0,رنگ,color,ن گیکو زپان رنگ ن سیتائی۔,With washing the color of the clothes came out.,With washing the color of the clothes came out.,ن گیکوَ زپانَ رنگ ن َسَیتائی۔
+537,486.0,روخڅیک,to forget,روخڅیک مہ سو ݯوکیشیر۔,I have become forgetful begun to forget things.,I have become forgetful (begun to forget things).,روخڅیک مہروخڅیکَمہَ سَو ݯوکیََشیر۔
+538,487.0,روخنی,charcoal,موچی روخنیارغیر کو رم کوریکو نو بوئی۔,A blacksmith can't work without charcoal.,A blacksmith can't work without charcoal.,َموچیَ روخنیارَغیر کو رم کوریکو نوَ بوئی۔َ
+539,488.0,روژایو,daughter-in-law,تہ روژایو تعلیمیا۔ بیتعلیم؟,Is your daughter-in-law educated or uneducated?,Is your daughter-in-law educated or uneducated?,تہ روژایو تعلیمیا۔ََبیتعلیم؟
+540,489.0,روشت,"bright, light",روشت کوری لوڑے لیس۔,Light the place; you will find it.,Light (the place); you will find it.,۱(ََروشتَ کوری لوڑے لیسَ۔َ
+541,489.0,روشت,"bright, light",روشت دنیوساروفا نیکی۔,One cannot trust light/bright clouds because they can precede heavy rain.,Proverb. One cannot trust light/bright clouds (because they can precede heavy rain).,۲(ََروشتَ دنیوسارَوفا نیکی۔َ
+542,490.0,روݰ,"like that, in that way, such",روݰ جم کو رمہوئی۔,Such a good thing happened!,Such a good thing happened!,روݰ جم کو رمَہوئی۔
+543,491.0,روؤݰ,gray,روؤݰ پائے چھانیاریر۔,The gray goat gave birth to a kid.,The gray goat gave birth to a kid. (1),۱(ََروؤݰ پائے چھانیََاریر۔
+544,491.0,روؤݰ,gray,ای روؤݰ اڑی ماری الائی۔,2 He killed a female duck and brought it.,(2) He killed a female duck and brought it.,۲(ََای روؤݰَ اڑی ماری الائی۔َایَروؤݰَاڑیَماریَالائی۔َ
+545,492.0,روغ,crack,شیشہروغبغائی۔,The glass pane cracked.,The glass pane cracked.,۱(ََشیَشہَروغَبغائی۔
+546,492.0,روغ,crack,روغ دار قی مت بیتی شیر۔,Pine wood has become expensive.,Pine wood has become expensive.,۲(ََروغَ دار قی مت بیتیَ شیر۔َ
+547,493.0,روم,tail,رینیو روم کیہوت فروسک نو بوئی۔,A dog's tail never becomes straight.,Proverb. A dog's tail never becomes straight. (i.e. the basic character of a person cannot be changed),رینیورینیوَ روم کیہَوت فروسک نو بوئی۔
+548,494.0,رونڅی رو,male goat,گ جوررونڅیرو کوٹیتائی۔,The Gujur castrated the male goat.,The Gujur castrated the male goat.,گ جورَرونڅیرو کوٹیتائی۔
+549,495.0,رونځیک,"to tremble, shiver",پر دومو پوشی رونځیکمہسورا پرائی۔,When I saw the leopard I started trembling uncontrollably.,When I saw the leopard I started trembling uncontrollably.,پر دومو پوشیَ رونځیکَمہَسوَرا پرائی۔
+550,496.0,روئیک,to dye,شوت رروئیکورنگ گنیتام۔,I bought dye to dye thread.,I bought dye to dye thread.,شوت رَروئیکوَرنگ   گنیتُام۔
+551,497.0,روئیک,to grow,گاز روئیران۔,The grass is growing.,The grass is growing.,گازَ روئیران۔
+552,498.0,روئے,"person, people",روئےبازاروتبینیان۔,People are going toward the bazaar.,People are going toward the bazaar.,روئےََبَازاروتََبینیان۔
+553,499.0,ریشٹ,avalanche,ریشٹ گیتی سینوبوتیتائی۔,An avalanche came and blocked the river.,An avalanche came and blocked the river.,ریشٹ گیتیَ سینوَبوتیتائی۔
+554,500.0,ریݰو,"bull, ox",ریݰو ق ربانی اریر۔,He sacrificed a bull.,He sacrificed a bull.,۱(ََریݰو ق ربانَیََ اریر۔
+555,500.0,ریݰو,"bull, ox",فقط ریݰو تان بیرائی۔,S/he turned out to be a complete idiot.,S/he turned out to be a complete idiot.,۲(ََفقط ریݰو تان بیرائی۔َ
+556,501.0,رینی,dog,شاپیر مہ رینیواویوئی۔,A wolf ate my dog.,A wolf ate my dog.,شاپیرَ مہ رینیوََاویوئی۔
+557,502.0,ریئک,to say,توغوت ریکو دی کار نو اریر۔,Even when someone told him/her s/he did not listen.,Even when (someone) told (him/her) (s/he) did not listen.,۱(ََتوغوت ریکو دی کار نو اریرَ۔َ
+558,502.0,ریئک,to say,سبق ریکو بیاسور۔,S/he has gone to study.,S/he has gone to study (Lit. read a lesson).,۲(ََسبق ریکوَ بیَاسور۔
+559,503.0,ڑ ڑاغ,hornless,ڑاغ پائے شیتھانبوئی۔,A hornless goat is mischievous.,A hornless goat is mischievous.,۱(ََڑاغ پائے شیتھانَبوئی۔
+560,503.0,ڑ ڑاغ,hornless,ڑاغ کپالڈیئران۔,Someone's bald head is feeling cold painfully.,(Someone's) bald head is feeling cold painfully.,۲(ََڑاغ کپالََڈیئران۔
+561,504.0,ڑائے,"having a design, patterned, printed, colored",ڑائے زپ دکانہ نیکی۔,There are no patterned clothes in the shop.,There are no patterned clothes in the shop.,۱(ََڑائےَ زپ دکانہ نیکی۔
+562,505.0,۔ ڑڅ,riddle,ڑڅ دیک تہخوشا؟,Do you like to tell riddles?,Do you like to tell riddles?,ڑڅ دیک تہڅَدیکَتہَخوشا؟َخوشا؟
+563,506.0,ڑونگ,hornless,ڑونگریݰو شوم کݰیران۔,The hornless bull isn't plowing well.,The hornless bull isn't plowing well.,ڑونگَریݰوَ شوم   کݰیران۔
+564,507.0,ڑوو,fox,ڑوو کہاکواوائی۔,A fox took the hen away.,A fox took the hen away.,ڑووَ   کہاکوکہاکوَاوائی۔
+565,508.0,ڑوواکی,round,ڑوواکی دارا ݯھونیکو مہٹھوریتائی۔,"When I put my foot on the round log, it caused me to fall.","When I put my foot on the round log, it caused me to fall.",ڑوواکیَ دارا ݯھَونیکوَ مہَٹھوریتائی۔
+566,509.0,ڑویک,to howl,بیریشاپیر ڑویران۔,Outside a wolf is howling.,Outside a wolf is howling.,۱(ََبیریَشاپیرَ ڑویران۔
+567,509.0,ڑویک,to howl,گوردوغ ڑوئیران۔,The/a donkey is braying.,The/a donkey is braying.,۲(َ گوردوغَ ڑوئیران۔َ
+568,510.0,ڑیخ,curved blade-like implement for mixing flour and water,ڑیخو گوناوچھیتائی۔,The handle of the flour-mixing blade broke.,The handle of the flour-mixing blade broke.,ڑیخوَ گونَاوچھیتائی۔
+569,511.0,ڑینگیک,"to move, shake",گانگانکوریکو کانڑینگونیان۔,The trees are shaking from the wind blowing.,The trees are shaking from the wind blowing.,گانگانَکوریکوَ کانََڑینگونیان۔
+570,512.0,ز زاب,insistence,زاب کوریمہ گنی اوائی۔,S/he insisted and took me with her/him.,S/he insisted and took me with her/him.,زاب کوریَمہ   گنی اوائی۔
+571,513.0,زار,"gold, golden embroidered clothes",زارامڑاغ کوری ژوروویݰیتائی۔,S/he wrapped his/her daughter with golden embroidery and married her off.,S/he wrapped his/her daughter with golden embroidery and married her off.,زاراَمڑاغ کوریَ ژوروَویݰیتائی۔
+572,514.0,زا رو,"old, aged",نن تتزا روہونی۔,Someone's parents became old.,(Someone's) parents became old.,نن تتَزا روَہونی۔
+573,515.0,زاڑیئک,to shake,ژوڑیزاڑیئی متے الائی۔,S/he shook an apricot tree and brought the fruit to me.,S/he shook an apricot tree and brought (the fruit) to me.,۱(ََ ژوڑیَزاڑیئیَ متے الائی۔َ
+574,515.0,زاڑیئک,to shake,بولمو ژو دشزاڑیتائی۔,The earthquake shook us strongly.,The earthquake shook (us) strongly.,بولمو ژو دشَزاڑیتائی۔ََ)۲(
+575,516.0,زاغ,animal fat,زاغی مو دوسے۔,Don't touch the animal fat.,Don't touch the (animal) fat.,۲(ََزاغی موَ دوسےَ۔َ
+576,517.0,زان و,knee,زان و ݯ ھ موران۔,My knee is hurting.,(My) knee is hurting.,زان و ݯ ھ موران۔
+577,519.0,۔ زچ,lactating,زچ لی شو پہ تکوسار قی مت۔,A lactating cow is more expensive than a dry nonlactating one.,A lactating cow is more expensive than a dry (nonlactating) one.,زچ لی شو پہ تکوسار قی مت۔
+578,520.0,ز رنگیئک,"to produce a metallic sound , tinkle, clang, clash, clank",چومرانز رنگیئی چ ھویوبغانی۔,They caused the metallic things to clank/rattle and left in the dark/at night.,They caused the metallic things to clank/rattle and left in the dark/at night.,چومرانَز رنگیئی چ ھَویوَبغانَیَ۔
+579,521.0,ز روپ,very close to one another,اسمانی ا ستاریز روپ نا یونیان۔,The sky seems almost covered with stars.,The sky seems almost covered with stars.,اسمانیَ ا ستاریَز روپ نا یونیان۔
+580,522.0,زندگی,life,زندگیا ایوال و سو کوٹ ھودئیلیک۔,In life people should help one another.,In life (people) should help one another. (Lit. give a shoulder to each other),زندگیاَ ایوالَ ایوالوَ سو   کوٹ ھُوَدئیلیک۔
+581,523.0,زنگار,"rustiness, metallic taste",زنگار گنی ځاہو خل خور بیتی شیر۔,The taste of the salin/curry has changed and become metallic.,The taste of the salin/curry has changed and become metallic.,زنگار   گنیَ ځاہو   خل   خور بیتیَ شیر۔
+582,524.0,زوا لو,"tasty, sweet",دروݯ زوالو نو بیتی شینی۔,The grapes haven't gotten sweet.,The grapes haven't gotten sweet.,دروݯَ زوالو نوَ بیتیَ شینی۔
+583,525.0,زور,"force, strength",زورکوریمہ گنی کوئی الوسان؟,Where are you taking me insistently?,Where are you taking me insistently?,زورَکوریکوریَمہ گنی کوئی الوسان؟
+584,526.0,ځوغ,yak,زوغ ݯھیر نودویان۔,The yak is not giving milk.,The yak is not giving milk.,زوغ ݯھیر نوَدویان۔
+585,527.0,زوم,mountain,زومار اوڅ ن سی یو گونیان۔,Springs emerge in the mountains and flow downwards.,Springs emerge in the mountains and flow downwards.,زومار اوڅ ن سی یو گونیان۔
+586,528.0,زوما لو,"small hill, hillock",زومال و ن ݰ پوڑی راہو بانداریر۔,The hillock collapsed and blocked the road.,The hillock collapsed and blocked the road.,زومال وَ ن َݰ پُوُڑی راہو باندََاریر۔
+587,529.0,زوموئیک,to yawn,اورا رو گیتی زوموئیکہ پرائی۔,When s/he became sleepy s/he began to yawn.,When s/he became sleepy s/he began to yawn.,اورا رو گیتیَ زوموئیکہ پرائی۔
+588,530.0,زونیک,to beat soundly,جم زونیکو اچھو بچے تھوبہ اریر۔,When he was soundly beaten he repented for the future and swore never to repeat the action which had caused him to be beaten.,When he was soundly beaten he repented for the future (and swore never to repeat the action which had caused him to be beaten).,جمَ زَونیکو اچھو بچےَ تھوبہ اریر۔
+589,531.0,زوہچ,goat/yak/ibex hair,ہیہزمانا زوہچ شمینی کا نوکونیان۔,These days no one makes goat-hair ropes.,These days no one makes goat-hair ropes.,ہیہَزماناَ زوہچَ شَمینی کا نوََکونیان۔
+590,532.0,زوئیک,"to obey, acquiesce, agree to",تان بوغے۔ مہ لوا نوزوئیتائی۔,You go yourself; s/he didn't agree to what I have said.,You go yourself; s/he didn't agree to what I have said.,تان بوغے۔َ مہ لوا نوَزوئیتائی۔
+591,533.0,ځہچ,yellow,زہچرینی شاپیرو یار۔,A yellow dog is a friend of the wolf.,Proverb. A yellow dog is a friend of the wolf. (i.e. People of one status or social position support each other.),زہچَرینیَ شاپیرو یار۔
+592,534.0,زیپ,good form/shape/order/condition,مہ ا شناری کیہزیپہ نوشیرانی۔,My things turned out to be not in proper condition.,My things turned out to be not in proper condition.,مہ ا شناری کیہَزیپہ نوَشیرانی۔
+593,535.0,ژ ژان,life,ژان ځاہ نوہویا؟,Literally: Hasn't your life been moistened?,Literally: Hasn't your life been moistened? (Sense: Aren't you satisfied?),ژان ځاہ نوَہویا؟
+594,536.0,ژغہ,place,ژغہ بدیلی کوسیا؟,Shall we change places?,Shall we change places?,ژغہ بدیلی کوسیا؟
+595,537.0,ژنگ,war,ژنگ بی روا تباہی بیسیر۔,If war had begun there would have been destruction.,If war had begun there would have been destruction.,ژنگ بی روا تباہی بیسیر۔
+596,538.0,ژانوار,"animal, living creature",ژانواران موژی کیاغ پ ھوک کیاغلوٹ۔,"Among animals, some are small, some large.","Among animals, some are small, some large.",ژانوارانَ مَوژی کیاغ پ ھوک کیاغَلوٹ۔
+597,539.0,ژاؤ,son,ہیہ مہ ژاؤ۔,This is my son.,This is my son.,َہیہ مہ ژاؤَ۔ََ)۱( (1)
+598,539.0,ژاؤ,son,ژاؤ اژیکو ڈازیکونیان۔,2 When a son is born people fire in the air.,(2) When a son is born (people) fire in the air.,۲(ََژاؤ اژیکو ڈازیََکونیان۔
+599,540.0,ژو,grain,ژو قی متہوئی۔,Grain has become expensive.,Grain has become expensive.,ژو قی متَہوئی۔
+600,541.0,ژور,daughter,ژور چ موٹکیر کہ ہوئی مووشانتےدونی۔,"When a daughter reaches marriageable age, she is married her off.","When a daughter reaches marriageable age, she is married her off. (lit. 'They marry her off.')",ژور   چ موٹکیر کہ ہوئی مکہَہوئیَمَوَوَشانتےَدونی۔
+601,542.0,ژوڑ,nut kernel,ژوڑو تیلمہ ݯ ھمیتائی۔,The oil of nut kernels caused me stomach pain.,The oil of nut kernels caused me (stomach) pain.,ژوڑو تیلَمہ ݯ ھمیتائی۔
+602,543.0,ژوڑی,apricot,ژ وڑیپوچیرو پلوغگوغینی۔,Saying. The apricots are ripe; the apples are bug-infested.,Saying. The apricots are ripe; the apples are bug-infested. (Both are signs of approaching summer. Said to be the message of the oriole's call.),ژ وَڑیَپوچیرو پلوغََگوغینی۔
+603,544.0,ژون,"person, individual",چور ژون سیرا پھار ن سانی۔,Four persons crossed the bridge in the direction away from the speaker.,Four persons crossed the bridge (in the direction away from the speaker).,چور ژون سیَرا پھار ن سانی۔
+604,545.0,ژون و,alive,ژون و اسور۔ و ہممو بور۔,S/he is alive; don't worry.,S/he is alive; don't worry.,ژََوَن وَ اسور۔َ وَ ہمَموَ بور۔
+605,546.0,ژوئے,water channel,ژویہ بی ا وغ یو دیت۔,Go up to the water channel and let water flow down here.,Go (up) to the water channel and let water flow down here.,ژویہ بیَ ا وغ یو دیت۔
+606,547.0,ژیبیک,to eat,ݰپیک نوژیبویان۔,S/he isn't eating food/the meal.,S/he isn't eating (food/the meal).,ݰپیک نوَژیبویان۔
+607,548.0,ژیرغیئک,"to cry loudly, shriek, scream",چ موٹ پولوئیکوڈقژیرغیتائی۔,When his finger was burned the boy shrieked.,When his finger was burned the boy shrieked.,چ موٹ پولوئیکوَڈقَژیرغیتائی۔
+608,549.0,ژیریئک,"to tolerate, bear, suffer",ژیریئکو زار۔ نو ژیریئکوݱار۔,To be patient yields gold; not to be patient yields poison.,Proverb. To be patient yields gold; not to be patient yields poison.,ژیریئکو زار۔ نو ژیریئکوَݱار۔
+609,551.0,۔ ژیری,"festivities, celebration, feast",ژیری ژوتی ہاتام۔,I came after eating at a celebratory feast.,I came after eating at a celebratory feast.,ژیریژیریَ ژوتیَ ہاتام۔
+610,552.0,ژیل,blanket,ژیل پ ھوک بیرائی۔,The blanket turned out to be too small.,The blanket turned out to be (too) small.,ژیل پ ھوک بیرائی۔
+611,553.0,ژین,"charpai, cot",ژین ڈٹ بیرائی۔ اوریئکو نو بیتام۔,The charpai was loose; I couldn't sleep.,"The charpai was loose (i.e. sinking in the middle, learned after lying on it); I couldn't sleep.",ژینَ ڈٹ بیرائی۔ اوریئکو نو بیتام۔
+612,554.0,ݱ ݱار,poison,ݱار دیتی رینیومارتانی۔,They gave the dog poison and killed it.,They gave the dog poison and killed it.,۱(ََݱار دیتی رینیوَمارتانی۔
+613,554.0,ݱ ݱار,poison,ݱار بوس۔,Hurry up! Be quick!,Hurry up! Be quick!,۲(ََݱار بوسَ۔َ
+614,555.0,ݱق,"thick, viscous",جمجم ݱق څائےکورے۔,Make nice thick tea.,Make nice thick tea (i.e. in which there is plenty of milk).,جمجمَ ݱق څائےََکورے۔
+615,556.0,ݱنگ,high,ݱنگ ن سیکومہژانہ غیریہائی۔,"On climbing high, I felt dizzy.","On climbing high, I felt dizzy.",ݱنگ ن سیکوَمہَژانہ غیریَہائی۔
+616,557.0,ݱوت,early in the morning,چ ھوچی ݱوتروپھیلیک۔,One should get up very early in the morning.,One should get up very early in the morning.,۱(ََچ ھوچیَ ݱوتَروپھیلیک۔
+617,557.0,ݱوت,early in the morning,ݱوت زمانا ݯھیترارا کلاݰان حکومت اوشوئی۔,"In previous times, the Kalash ruled in Chitral.","In previous times, the Kalash ruled in Chitral.",۲(ََݱوت زمانا ݯھیتراَرا   کلاݰان   حکومتَ اوشوئی۔َ
+618,558.0,ݱوغ,thin,ݱوغ کیڑیو کتیرار کیہ شنگ۔,A thin sheep doesn't fear the knife.,Proverb. A thin sheep doesn't fear the knife. (i.e. When a person is desperate he doesn't fear anything.),۱(ََݱوغ کیڑیو   کتیرار کیہَ شنگ۔َ
+619,558.0,ݱوغ,thin,بو سون بیکو کیڑیݱوغ بونی۔,When spring comes sheep are thin.,When spring comes sheep are thin.,۲(ََبو سون بیکو کیڑیَݱوغ بونی۔
+620,559.0,ݱونگ,"tallish, longish, conical",ݱونگزومالہ کو ڑو ا سور۔,There is a partridge on the conical hill.,There is a partridge on the conical hill.,ݱونگَزومالہ کو ڑو ا سور۔
+621,560.0,ݱوؤنگ,"leaning over, with neck stretched out",ݱوؤنگ بیتی لوڑے پشیس۔,Lean over and look; you will see it.,Lean over and look; you will see (it).,ݱوَؤَنگ بیتی لوڑے پشیس۔
+622,561.0,ݱیقھیئک,"to creak, make a creaking sound",دواہتݱیقھیران۔,The door is creaking.,The door is creaking.,دواہتَݱیقھیران۔
+623,562.0,ݱینگیئک,to pull,ہیت ݱینگیئکو نوبیتانی۔,They were not able to pull well.,They were not able to pull (well).,ہیت ݱینگیئکوَ نوََبیتانی۔
+624,563.0,س سادہ,"simple, innocent",ق دیموروئے بو سادہ بیرانی۔,People in the old days were very simple.,People in the old days were very simple.,ق دیموَروئے بوَ سادہ بیرانی۔
+625,564.0,ساؤز,blue or green,ساؤز شوت رمہ سوم نیکی۔,I don't have any blue thread.,I don't have any blue thread.,َ)۱(َ ساََؤزَ شوت رَمہ سوم نیکی۔
+626,564.0,ساؤز,blue or green,ہے ڈق ساؤزہ پھونیکہجم۔,That boy is good at dancing to quick tunes.,That boy is good at dancing to quick tunes.,َ)۲(ََہے ڈقَ ساؤزہ پھونیکہََجم۔
+627,565.0,ساؤسان,iris,ساؤسان بو ہردی ݯوکونو گمبوری۔,The iris is a very attractive flower.,The iris is a very attractive flower.,ساؤسان بوَ ہردی ݯوکونو   گمبوری۔
+628,566.0,سایورج,falcon,سایورج کو ڑو دوسیکوبوئی۔,A falcon can catch partridges.,A falcon can catch partridges.,سایورج کوَ ڑو دوسیکووَدوسیکوَبوئی۔َبوئی۔
+629,567.0,ستھار,Chitrali sitar,ستھارو سم قی مت بیتی شینی۔,Sitar wires have become expensive.,Sitar wires have become expensive.,ستھاروَ سَم قی مت بیتیَ شینی۔
+630,568.0,سخ,pointed,سخ بوہتمہ پونگتو ا شٹوغہوئی۔,A pointed rock pierced my foot.,A pointed rock pierced my foot.,سخ بوہتَمہ پونگتو ا شٹوغَہوئی۔
+631,569.0,شخ,"pointed piece of metal, skewer",سپاہی سمانان سخ دیتیلوڑیتائی۔,The soldier looked at the cargo by piercing it with a pointed piece of metal.,The soldier looked at (i.e. checked) the cargo by piercing it with a pointed piece of metal.,سپاہیَ   سمانانَ سَخ دیتیََلوڑیتائی۔
+632,570.0,سخت,"severe, intense, adv very much",ہے ڈق سخت ݰئیلی ݰابوکبیتی اسور۔,That boy makes a very handsome bridegroom.,That boy makes a very handsome bridegroom.,۱(ََہے ڈق   سخت ݰئیلیَ ݰابوکََبیتیَ اسور۔
+633,570.0,سخت,"severe, intense, adv very much",شوؤسخت تو بنیلیک۔,The bolt of homespun cloth should be woven on a hand loom.,The bolt of homespun cloth should be woven on a hand loom.,۲(ََ شوَؤَسخت توَ بنیلیک۔
+634,571.0,سخی,generous,سخی روئے سفو خوش بوئی۔,Everyone likes a generous person.,Everyone likes a generous person.,سخیَ روئےَ سفو خوش بوئی۔
+635,572.0,س روز,juniper,س روزدار ݰاؤ پولی نو بوئی۔,Juniper wood doesn't decay quickly.,Juniper wood doesn't decay quickly.,س روزَدار ݰَاؤ پولی نو بوئی۔
+636,573.0,سسیری,bareheaded,سسیری بیتی یوریمو کوسے۔,Don't walk bareheaded in the sun.,Don't walk bareheaded in the sun.,سسیری بیتی یوریَمو کوسے۔
+637,574.0,سف,all,ہ نون سف انسانغم ژونی بیتیاسونی۔,Today all human beings are grieved.,Today all human beings are grieved.,ہ نونَ سف  انسانَغم ژونی بیتیَاسونی۔
+638,575.0,س گون,fenugreek,سگ ون شخ پ ھوک تروقبوئی۔,Cooked fenugreek leaves methi is slightly bitter.,Cooked fenugreek leaves (methi) is slightly bitter.,سگ ونَ شخ پ ھوکَ تروقَبوئی۔
+639,576.0,سم لت,mustache,ہے ڈقوسملت گیتیشینی۔,That boy's mustaches have appeared.,That boy's mustaches have appeared. (i.e. he is growing up),ہےَ ڈقوَسملت گیتیََشینی۔
+640,577.0,س مندار,ocean,دریا ایتودیتی سمندار غی رونیان۔,Rivers come together and become a sea.,Rivers come together and become a sea.,دریاَ ایتوَدیتیَ سمندار غی رونیان۔
+641,579.0,سن گوی,otter,سن گویسینوموژو ہل بوئی۔,Otters live in the river.,Otters live in the river.,سن گویَسینوَموژوَ ہل بوئی۔
+642,580.0,سوت,seven,سوت بس ہوئی۔ ای سبرا بݰیران تان۔,It's been seven days; it has been raining continuously.,It's been seven days; it has been raining continuously.,َسوت بسَ ہوئی۔  ایَ سبرَا بݰیران تان۔
+643,581.0,سور,head,ہیسمہ سورو ݯ ھمیتائی۔,"S/he, it gave me a headache.","(S/he, it) gave me a headache.",۱(ََہیسَمہ سورو ݯ ھمیتائی۔َ
+644,581.0,سور,head,غریب روئے سور څوپیداپھینیان۔,Poor people are picking up ears of grain and pounding them.,Poor people are picking up ears of grain and pounding them.,۲(ََغریب روئے سورَ څوپیغریبَروئےَسورَڅوپیَداپھینیان۔َداپھینیان۔
+645,582.0,سورار,cream,ݯھیرو سوری سورار نو شیرائ یی۔,There isn't any cream on the milk.,There isn't any cream on the milk. (observed just now),ݯھیرو سوری سورار نو شیرائݯھیروَسوریَسورارَنوَشیرائ َیَیَ۔
+646,583.0,سو رم,gold,ݯھیتراراسو رم بوشیر۔,There is a lot of gold in Chitral.,There is a lot of gold in Chitral.,ݯھیتراراَسو رم بوَشیر۔
+647,584.0,سوروغ,water rationing turn,سوروغو نسی نیزیتام۔,I completely utilized my turn for water.,I completely utilized my turn for water.,سوروغو نسیَ نیزیَتام۔
+648,585.0,سومیئک,"to decorate, adorn, dress up",کومورو بو ݰئیلیسومیئیاسور۔,The girl has been beautifully dressed up.,The girl has been beautifully dressed up.,کومورو بو ݰئیلیََسومیئیََاسور۔
+649,586.0,سوئیک,"to sew, stitch",ہیس زپسوئیک ݯیݯ ھوران۔,S/he is learning how to stitch clothes.,S/he is learning how to stitch clothes.,ہیسَ زپَسوئیک ݯیݯ ھََوَران۔
+650,587.0,سوئی,soot,ک ھو شون بیکین ختان سوئیݯوکیشیر۔,Because of smoke the room is all sooty.,Because of smoke the room is (all) sooty.,ک ھََوَ شَون بیکین ختان سوئیَونَبیکینَختانَسوئیَݯوکیََشیر۔
+651,588.0,سہشنبہ,Tuesday,پینگاہ سہشنبہبوئی۔,The day after tomorrow will be Tuesday.,The day after tomorrow will be Tuesday.,پینگاہ سہشنبہپینگاہَسہشنبہَبوئی۔
+652,589.0,سیر,bridge,چھاؤنیؤسیرا ٹ رک پھار ن سیران۔,A truck is crossing to the other side of the Cantonment Bridge.,A truck is crossing to the other side of the Cantonment Bridge.,چھاؤنیؤَسیرا ٹ رک پھار ن سیران۔
+653,590.0,شیر جو,lentils,سیرجو پختی بوزوالو ا شناری۔,Boiled lentils whole with skin are a very tasty thing.,Boiled lentils (whole with skin) are a very tasty thing (i.e. dish).,۱(ََسیرجوَ پختیَ بوَزوالو ا شناری۔
+654,590.0,شیر جو,lentils,سیرجو بو سنو وختہ کݰیلیک۔,Lentils should be sown in the spring.,Lentils should be sown in the spring.,۲(َ سیرجو بو سنوَ وختہ   کَݰیلیک۔َ
+655,590.0,شیر جو,lentils,سیرجو سر حد ژغا جم بوئی۔,Lentils grow well in the high mountain areas.,Lentils grow well in the high mountain areas.,۳(ََسیرجوَ سر حدَ ژغاَ جم بوئی۔َ
+656,591.0,سیری,barley,سیری کن دوریہسیر؟,How much does barley cost per seer?,How much does barley cost per seer?,سیری   کن دوریہَسیر؟
+657,592.0,سیریک,"to haul, to carry from one place to another continuously",پلیلی پھولوکسیرینیان۔,The ants are busy carrying grains.,The ants are busy carrying grains.,پلیلیَ پھولوکَسیرینیان۔َ
+658,593.0,سین,river,سین گ رݰپو بیکو بو زیاد بویان۔,The river rises when summer comes.,The river rises when summer comes.,سین گ رݰپو بیکو بوَ زیاد بویان۔
+659,594.0,ش شاپیر,wolf,شاپیر کیڑ یو ژوتی بوغ دو۔,A wolf ate the sheep and went away unobserved.,A wolf ate the sheep and went away (unobserved).,شاپیر کیڑ یوَ ژوتی بوغ دو۔
+660,595.0,شال,"cattle house, room for cattle",گوجوروشال دودیریشیر۔,The Gujur's cattle house is far away.,The Gujur's cattle house is far away.,گوجوروَشالَ دَودیریَشیر۔
+661,596.0,شام,"evening, dusk",شامو ݰپیکوتے بوؤترینی۔,The evening meal is called boót.,The evening meal is called boót. (i.e. supper/dinner),شاموَ ݰپیکوتے بوَؤَتََرینی۔
+662,597.0,شان,courtyard,شانہ ن شیسیا دوری ن شیسی؟,Shall we sit in the courtyard or in the house?,Shall we sit in the courtyard or in the house?,شانہ ن شیسیاَ دوری ن شیسی؟
+663,598.0,شت,,ہنیسےدروݯ شتشینی۔,Now the grapes are sour.,Now the grapes are sour.,ہنیسےَدروݯ   شُتَشینی۔
+664,599.0,شخ,vegetable,سوگون بو منشور شخ۔,Methi is a very well-known vegetable.,Methi is a very well-known vegetable.,سَوگون بوَ منشورَ شخ۔
+665,600.0,شخیئک,to pound,لینو شخیئی کچھایہدیکوویزی کوئی۔,"If one pounds hollyhock flowers and puts it on a boil, it cures the boil.","If one pounds hollyhock (flowers) and puts it on a boil, it cures (the boil).",لینوَ شخیئی   کچھایہَدیکوَویزی کوئی۔
+666,601.0,شڈال,unfinished,ہیس شڈال کھانجو مسری۔,He is a mason who makes uncut stone walls.,He is a mason who makes uncut stone walls.,۱(ََہیسَ شڈالَ کھانجوَ مسری۔
+667,601.0,شڈال,unfinished,ہیہسال ا ݰاکیئین شلی شڈال بغائی۔,This year because of cold weather the rice remained unripe.,This year because of cold weather the rice remained unripe.,۲(ََہیہَسال ا ݰاکیئینَ شلیَ   شڈالَ بغائی۔َ
+668,602.0,شراڑ,"stale, not fresh",شراڑ پختی ݯ ھمیر۔,Stale rice causes a stomach ache.,Stale rice causes a (stomach) ache.,شراڑ پختیَ ݯ ھمیر۔
+669,603.0,شران,alternate form for,شرانہ ݯھیروغوݯھارسورا پھور دو۔,In the courtyard there is a foaming waterfall; above there are trees.,In the courtyard there is a foaming waterfall; above there are trees. (line from a well-known love song),شرانہ ݯھیروَغوݯھارَسوَرا پھور دو۔
+670,604.0,شر بڑانگ,"species of mynah, which has beautiful head feathers",شربڑانگ بوݰئیلی چوڑیر۔,The mynah sings beautifully.,The mynah sings beautifully.,شربڑانگ بوَݰئیلیَ چوڑیر۔
+671,604.0,شر بڑانگ,"species of mynah, which has beautiful head feathers",انوازو ش رو گان بو مزااریر۔,The cool morning breeze was very pleasant.,The cool morning breeze was very pleasant.,انوازوَ ش رَو گانَ بوَ مزاََاریر۔
+672,605.0,شرہ,"markhor, deer",شرہ ݱنگ زومہہالبوئی۔,Markhor live in high mountains.,Markhor live in high mountains.,شرہَ ݱنگ زومہنگَزومہَہالََبوئی۔
+673,606.0,شریکی,starling,شریکی بو گوربوئی۔,Starlings are very alert.,Starlings are very alert.,شریکی بو گورَبوئی۔
+674,607.0,ش غور,sand,ش غور کہ الانی پ لستیر ش روغ کونی۔,When they bring sand they will start to plaster.,When they bring sand they will start to plaster.,ش غور کہ الانی پ لَسَتیرَ ش روغ کونی۔
+675,608.0,شک ھور,umbrella,بوݰیکو شک ھور درین بوئی۔,When it rains an umbrella is used.,When it rains an umbrella is used.,بوݰیکوبوݰیکوَ شک ھورَ درین بوئی۔
+676,609.0,شلاک,grasshopper,شلاک څروٹھیران۔,The grasshopper is jumping.,The grasshopper is jumping.,شلاک څروٹھیران۔
+677,610.0,شلی,"paddy, rice in field",سرحدین شلی نو بوئی۔,Rice doesn't grow in the high mountainous regions.,Rice doesn't grow in the high mountainous regions.,سرحدینَ شلی نو بوئی۔
+678,611.0,شمان,drawstring,پ ھروالی شمان ناوے۔,Put a drawstring in the shalwar.,Put a drawstring in the shalwar.,پ ھروالیَ   شمان ناوے۔
+679,612.0,شنبہ,Saturday,ہ نونشنبہساعتشیر۔,Today is Saturday.,Today is Saturday.,ہ نونَشنبہَساعتَشیر۔
+680,613.0,شن گور,intestines,ا ستورو شنگ ور د رونگبوئی۔,The intestines of a horse are long.,The intestines of a horse are long.,ا ستوروَ شنگ ور د رَونگَبوئی۔
+681,614.0,شو,handspun woolen cloth,شو تیار بیتی شیر۔ بہتینی ن ما۔,The handspun cloth is ready - they haven't yet kneaded it with their feet.,The handspun cloth is ready - they haven't yet kneaded it with their feet.,شو تیار بیتیَ شیر۔ بہتینی ن ما۔
+682,615.0,شو,porcupine,شومیوانژی بویان۔,The porcupine is eating fruit.,The porcupine is eating fruit.,شُوَمیوانَژی بویان۔
+683,616.0,شوبیناک,spider,شوبیناک ا سپرازگہ ماڑ دیتیاسور۔,A spider has built a web in the ceiling.,A spider has built a web in the ceiling.,شوبیناک ا سپرازگہ ماڑ دیتیََاسور۔
+684,617.0,شوپینگاہ,the third day after today,شوپینگاہمہ ا م تحانشیر۔,I have an examination three days from now.,I have an examination three days from now.,شوپینگاہَمہ ا م تحانَشیر۔
+685,618.0,شوت,oath,شوت چوئیک جمنو۔,It is not good to swear oaths.,It is not good to swear oaths.,شوت چوئیکَ جمَنو۔
+686,619.0,شوخڅیک,"to pass, to pass away",ل ہازشوخڅی رو بیرائی۔,I have just learned that the patient has died.,(I have just learned that) the patient has died.,ل ہازَشوخڅی رو بیرائی۔
+687,620.0,شوت ر,thread,شوترو شونجی پتین کورے۔,Put the thread in the needle.,Put the thread in the needle.,شوتروَ شونجیَ پتین کورے۔
+688,621.0,شور,a hundred,شورو اگیستار اچی شورو باؤ گوئی۔,"After August, autumn gradually comes.","After August, autumn gradually comes.",شورو )۱(ََاگیستار اچیَ شورو باؤ گوئی۔َ
+689,621.0,شور,a hundred,شورو کہہوئی ا ݰاکی تیزیر۔,When it has become autumn the cold increases.,When it has become autumn the cold increases.,۲(ََشورو کہَہوئی ا ݰاکیَ تیزیر۔َ
+690,622.0,شریئک,"to instigate, incite, egg on",شراوےمو۔ روئے ای غودونی۔,Don't incite the people; they may fight with each other.,Don't incite the people; they may fight with each other.,شراوےَمو۔َ روئے اَی غوََدونی۔
+691,623.0,شوڑ,reed,شوڑ قلم خوشخط ن ویشیران۔,A reed pen writes beautifully.,A reed pen writes beautifully.,شوڑ قلم خوشخط ن ویشیران۔
+692,624.0,شوقہ,Chitrali robe of handspun woolen cloth,شوقہ ݯھیترارو قومی انجا رم۔,The shoqa is a Chitrali national dress.,The shoqa is a Chitrali national dress.,شوقہ ݯھیترارو قومی انجا رم۔
+693,625.0,شوکھور,sugar,شوکھور قی مت بیتی شیر۔,Sugar has become expensive.,Sugar has become expensive.,شوکھور قی مت بیتیَ شیر۔
+694,626.0,شوم,,شومو داردونی۔,People keep wood in the lowest part of the house.,(People) keep wood in the lowest part of the house.,شومو دارَشوموَدارَدونی۔َدونی۔
+695,627.0,شوم,bad,شومژاووتے کیہیراغ۔,A bad/incompetent son is not worthy to have a weapon.,Proverb. A bad/incompetent son is not worthy to have a weapon.,شومَژاوَوَتے کیہَیراغ۔
+696,628.0,شومکھیک,"to smell, sniff",شومکھیکوت څتدی نو پرائی۔,S/he didn't give me enough even to sniff.,S/he didn't give (me) enough (even) to sniff. (i.e. gave only a very small amount),۱(ََ شومکھیکوت   څتَدی نوَ پرائی۔
+697,628.0,شومکھیک,"to smell, sniff",گمبوریشومکھی ا شتروخیتام۔,"Sniffing the flower, I sneezed.","Sniffing the flower, I sneezed.",۲(َ گمبوریَشومکھی ا شتروخیتام۔َ
+698,629.0,شومیک,"to hesitate, worry about",ا م تحانوموڑار اوا شومیمان۔,I am worried about the examination.,I am worried about the examination.,ا م تحانوَموڑار اواَ شومیمان۔
+699,630.0,شن,lips,تہ شنہ اوغ پیݯ نو بویان۔,Water doesn't stay warm on your lips.,Idiom. Water doesn't stay warm on your lips. (Sense: You can't keep a secret.),تہَ شنہ اوغ پیݯ نو بویان۔
+700,631.0,شونج,needle,شونجہرکوس حا جتہ گوئی۔,Everyone needs a needle.,Everyone needs a needle.,شونجَہرکوس حا جتہ گوئی۔
+701,632.0,شیپیک,to clean by pushing aside,روئے ای بیتی ژوئےشیپینیان۔,The people are cleaning the water channel together.,The people are cleaning the water channel together.,روئے ای بیتیَ ژوئےَشیپینیان۔
+702,633.0,شی تو,buttermilk,شی تو پیکومہ اورا روہائی۔,On drinking buttermilk I felt sleepy.,On drinking buttermilk I felt sleepy.,شی تو پیکوَمہ اورا رَوَہائی۔
+703,634.0,ݰ ݰا,black,کاغو رنک ݰا بوئی۔,1 Crows are black.,(1) Crows are black.,۱(ََکاغو رنک ݰا بوئی۔َ
+704,634.0,ݰ ݰا,black,تہ سار ݰا ہوتام۔,2 I'm tired of you due to some bad habit of yours.,(2) I'm tired of you (due to some bad habit of yours).,۲(ََتہ سارَ ݰاَ ہََوتُام۔َ
+705,635.0,ݰابوک,"bride, bridegroom",ݰابوکو چھوچیانگونیان۔,They are bringing the bride tomorrow.,They are bringing the bride tomorrow.,۱(ََݰابوکو چھوچیَانگونیان۔
+706,636.0,ݰا خر,ray,یوروݰا خرموخینی توریشیر۔,The rays of the sun have reached the veranda.,The rays of the sun have reached the veranda.,یوروَݰا خرَموخینیَ توریَشیر۔
+707,637.0,ݰا در,"servant, retainer",مہ تت متارو ݰادر اوشوئی۔,My father was a retainer servant of the Mehtar of Chitral.,My father was a retainer (servant) of the Mehtar of Chitral.,مہ تتَ متارو ݰادر اوشوئی۔
+708,638.0,ݰاؤ,quickly,ݰاؤ مہ پوشے۔,Meet with me soon.,Meet with me soon.,ݰاؤَ مہ پوشےَ۔َ
+709,639.0,ݰا ؤک,slipknot,ݰا ؤک لینو بچھیریک اسقان۔,It is easy to untie a slipknot.,It is easy to untie a slipknot.,۱(ََݰا ؤک لینو بچھیریک اسقان۔َ
+710,639.0,ݰا ؤک,slipknot,پھ وکو ژراپو جو بیشیرݰا ؤک بونی۔,There are 40 stitches in a child's sock.,There are 40 stitches in a child's sock.,۲(َ پھ وکوَ ژراپو   جو بیشیرَݰا ؤک بونی۔َ
+711,640.0,ݰایوز,glacier,ݰایوز یوغیریتائی۔,The glacier fell down.,The glacier fell down. (i.e. a piece broke off and fell),ݰایوز یوَغیریتائی۔
+712,641.0,ݰبڑ وکی,"clover, shamrock",ݰبڑوکیو گاز بوݰئیلی بیتی شیر۔,The clover field has become very beautiful.,The clover field has become very beautiful.,ݰبڑوکیو گاز بوَݰئیلی بیتیَ شیر۔
+713,642.0,ݰپیک,"bread, food, meal",ݰپیک تیار بیتیشیر۔,The food is ready.,The food is ready.,۱َ(  ݰپیک تیارَ بیتیََشیر۔
+714,642.0,ݰپیک,"bread, food, meal",مہ ژور ݰپیک کوریک بوئی۔,My daughter is able to make bread.,My daughter is able to make bread.,۲(ََمہ ژورَ ݰپیک کوریک بوئی۔َ
+715,643.0,ݰت,target,مہ ت ھوئیک ݰتی نوتوریتائی۔,I didn't hit the target with my rifle.,I didn't hit the target with my rifle. (Lit. my rifle didn't reach the target),مہ ت ھوئیکَ ݰَتی نوَتوریتائی۔
+716,644.0,ݰݯ,"clean, clear, transparent",ݰݯ ا وغ زپو جم صفا کوئی۔,Clear water cleans clothes well.,Clear water cleans clothes well.,ݰݯ ا وغَ زپو جم صفا کوئی۔
+717,645.0,ݰڑ مو,turnip,ݰڑمو سفانسار ارزان شخ۔,Turnips are the cheapest vegetable.,Turnips are the cheapest vegetable.,ݰڑمو   سفانَسار ارزانَ شخ۔
+718,646.0,ݰماغ,veil,کومو رو مخو ݰماغ درا اسور۔,The girl has covered her face with a veil.,The girl has covered her face with a veil.,کومو روَ مخوَ ݰَماغ دَرا اسور۔
+719,647.0,ݰمݰوئی,,گرینجو ݰمݰوئی کوریکو بوہتاچیاچی ن سانی۔,"When the rice is decanted in water, the rocks remain behind.","When the rice is decanted in water, the rocks remain behind.",َگرینجو ݰمݰوئی کوریکو بوہتَگرینجوَݰمݰوئیَکوریکوَبوہتَاچیَاچیَ ن سانی۔َ
+720,648.0,ݰو,"crooked, misaligned",مسریمہ ختانو ݰو کوری اسور۔,The mason has made my room crooked.,The mason has made my room crooked.,۱(ََ مسریَمہ   ختانو   ݰو کوری اسور۔
+721,648.0,ݰو,"crooked, misaligned",ہیہچلائیغار ݰو بیرائی۔,This cloth is woven crooked.,This cloth is (woven) crooked. (just noticed now),َہیہََچلائیغارَ ݰو بیرائی۔ََ)۲(
+722,649.0,ݰو دیک,to search,ݰودیتی ت ھوئیکو نیتانی۔,They searched and found the rifle.,They searched and found the rifle.,ݰوَدیتیَ ت ھوئیکو نیتانی۔
+723,650.0,ݰوائے,type of bead,څیڅیقان گوڑی ݰوائےنونیزیلیک۔,One should not put beads on children's necks.,One should not put beads on children's necks.,۱(ََڅیڅیقان گوڑیَ ݰوائےَنوََنیزیلیک۔
+724,650.0,ݰوائے,type of bead,کومو رو ݰوائے بوتی اسور۔,The girl is wearing beads.,The girl is wearing beads.,۲(َ کومو رَوَ ݰوائےَ بوتی اسور۔
+725,651.0,ݰوتار,stony ground in dry river bed,ݰوتاری کھیوتے کسیسان؟,Why are you walking around in the dry river bed?,Why are you walking around in the dry river bed?,ݰوتاری کھیوتےَ   کسیسان؟
+726,652.0,ݰوݯک,,څیڅیقݰوݯکوغوسورا ن ویشینیان۔,The children are writing with clay dissolved in water on slates blackened with soot or charcoal.,The children are writing with clay dissolved in water (on slates blackened with soot or charcoal).,څیڅیقَݰوݯکوغوَسورا ن ویشینیان۔
+727,653.0,ݰوخ,miserly,ت وسخت ݰوخموش۔,You are a very miserly man.,You are a very miserly man.,ت وَسخت ݰوخَموش۔َ
+728,654.0,ݰور,"salty, very salty, too salty",ځاہو ت روپݰوربیتیشیر۔,There is too much salt in the food/curry.,There is too much salt in the food/curry.,ځاہو ت روپَݰورَبیتیَشیر۔
+729,655.0,ݰوربہ,"gravy, liquid part of cooked dish, broth",اوا ݰوربہٹ ھوریمان۔,I am sipping gravy.,I am sipping gravy.,اوا ݰوربہاواَݰوربہَٹ ھَوریمان۔
+730,656.0,ݰورہ,"saltpeter , extracted and crystallized to make gunpowder",ݰورار ویز ساؤزین بوئی۔,Gunpowder can be made from saltpeter.,Gunpowder can be made from saltpeter.,ݰَورار ویز سَاََؤزین بوئی۔َ
+731,657.0,ݰوڑیݰپ,glue,ستھاروݰوڑیݰپدرے ا ی تو ݯکینیان۔,The parts of a sitar are joined together with glue.,(The parts of) a sitar are joined together with glue.,ستھاروَݰوڑیݰپَدرے ا ی تو   ݯَکینیان۔
+732,658.0,ݰوݰپ,,توخمیرانوتےݰوݰپ کو رور۔,Make Chitrali halwa for my in-law.,Make Chitrali halwa for (my) in-law.,توخمیرانوتےَݰوݰپ کو رور۔
+733,659.0,ݰوک,path made in snow by walking repeatedly over it,راؤلیئین ݰوک بیتیشیر۔,A path has been trodden into the snow at Lowari Top.,A path has been trodden into the snow at Lowari Top.,راؤلیئین ݰوک بیتیَراؤلیئینَݰوکَبیتیَشیر۔َشیر۔
+734,660.0,ݰوئی,near,مہ دورراہوتے ݰوئیشیر۔,My house is near the road.,My house is near the road.,مہَ دورَراہوتے ݰوئیَراہوتےَݰوئیَشیر۔َشیر۔
+735,661.0,ݰوئیئک,"to approach, come near",ایغوتے ݰوئیئین شور۔,Sit close to each other.,Sit close to each other.,ایغوتے ݰوئیئیایغوتےَݰوئیئیَن  شور۔
+736,662.0,ݰی غن,liver,لیشپائے کݰی ݰیغنوبوڑیتانی۔,They slaughtered an animal sheep or goat and roasted the liver.,They slaughtered an animal (sheep or goat) and roasted the liver.,لیشپائےَ   کݰیَ ݰیغنوَبوڑیتانی۔
+737,663.0,ݰیک,front skirt of shirt,مہ ݰیکو پلوغ شینی۔,I have apples wrapped in the front part of my shirt.,I have apples wrapped in the front part of my shirt.,۱(ََمہ ݰیکو پلوغَ شینی۔َ
+738,663.0,ݰیک,front skirt of shirt,پ ھوک ڈق مہݰیکہ ن شی اسور۔,The little boy is sitting on my lap.,The little boy is sitting on my lap.,۲(ََپ ھوکَ ڈقَ مہَݰیکہ ن شی اسور۔
+739,664.0,ݰئیلی,beautiful,ہ نون تو سخت ݰئیلی بیتی اسوس۔,Today you are looking very beautiful.,Today you are looking very beautiful.,۱(ََ ہ نون توَ سخت   ݰئیلی بیتی اسوس۔
+740,664.0,ݰئیلی,beautiful,ݰئیلی رویو لودی ݰئیلی بوئی۔,The words of a beautiful person are also beautiful.,The words of a beautiful person are also beautiful.,۲(ََ ݰئیلیَ رویو لوَدیَ ݰئیلی بوئی۔َ
+741,665.0,ص ص بر,patience,ص بر کوریک بو مش کل ا شناری۔,To be patient is a difficult thing.,To be patient is a difficult thing.,ص بر کوریک بوَ مش کل ا شناری۔
+742,666.0,صحیح,"correct, right",صحیح لو کیہوتدی تونج نو بوئی۔,Correct words are never lost.,Correct words are never lost.,۱(ََ صحیح لو کیہَوتَدی تونج نوَ بوئی۔َ (1)
+743,666.0,صحیح,"correct, right",سوالو صحیح جوابو نو پراؤ۔,2 You didn't give the correct answer to the question.,(2) You didn't give the correct answer to the question.,۲(ََسوالو صحیح جوابو نو پراؤَ۔َ
+744,667.0,صفا,clean,ہمیشہ صفا زپ انجیلیک۔,One should always wear clean clothes.,One should always wear clean clothes.,ہمیشہ صفاَ زپ انجیلیک۔
+745,668.0,ض ضائع,"wasted, damaged, lost",پائسان ضائع موکورے۔,Don't waste your money!,Don't waste (your) money!,۱(ََپائسان ضائع موَپائسانَضائعَموَکورے۔َکورے۔ (1)
+746,668.0,ض ضائع,"wasted, damaged, lost",ٹھور بیتی توغو با زو ضائع ہوئی۔,2 When he fell down his arm was injured.,(2) When he fell down his arm was injured.,۲(ََٹھور بیتی توغو با زَو ضائع ہوئی۔َوَضائعَہوئی۔َ
+747,669.0,ع عاشق,lover,عاشق دوستو بچے تنژانودیدوئی۔,A lover will give even his life for his beloved.,A lover will give even his life for his beloved.,عاشقَ دوستو بچے تنَژانوَدیَدوئی۔
+748,670.0,ع جز,"humble, meek",ہیس بوع جزڈق۔,He is a very meek boy.,He is a very meek boy.,ہیس بوہیسَبوَع جزَڈق۔َ
+749,671.0,ع زت,"honor, respect",مہ ژاؤ متے بوع زت کویان۔,My son shows me much respect.,My son shows me much respect.,مہ ژاؤ متے بوَع زت کویان۔
+750,672.0,عشق,"love, passion",عشقہر ا یوالو سمکورین نوبوئی۔,One cannot fall in love with everybody/just anybody.,One cannot fall in love with everybody/just anybody.,عشقَہر ا یوالوَ سمَکورین نوَبوئی۔
+751,673.0,عواض,"exchange, trade",اواہیہزمینو پائسو عواضہ گنی اسوم۔,I have bought this land in exchange for money.,I have bought this land in exchange for money.,َاواَہیہَزمینو پائسوَ عواضہ گنی اسوم۔ََ)۱(
+752,673.0,عواض,"exchange, trade",مہ توخمیران ری ݰوؤ عواضہ لیشومت پرائی۔,My in-law gave me a cow in exchange for a bull.,My in-law gave me a cow in exchange for a bull.,۲(ََمہ توخمیران ری ݰَوؤ عَواضہ لیشوَمتَ پرائی۔َ
+753,674.0,عو رت,woman,عو رت انسانوزندگیو بو لوٹ ملگیری۔,A woman is a great companion in a person's life.,A woman is a great companion in a person's life.,عو رت انسانوَزندگیو بو لوٹَ ملگیری۔
+754,675.0,غ غائبانہ,work shirker,ہے مزدور بو غائبانہ۔,That laborer is a great work shirker.,That laborer is a great work shirker.,ہےَ مزدور بوَ غائبانہ۔
+755,676.0,غار,cave,غارو بیکوبوسا؟,Can you go down into the cave?,Can you go down into the cave?,غاروَ بیکوَبوسا؟
+756,677.0,غاربیل,wide-meshed sieve for grain,غاربیلژوؤ صفاکویان۔,A sieve cleans grain.,A sieve cleans grain.,غاربیلغاربیلَژوؤ صفاَکویان۔
+757,678.0,غاری,high pastures,گریݰپوؤ وختہغاریتو ش روبوئی۔,In the summer it is cool in the high pastures.,In the summer it is cool in the high pastures.,گریݰپوؤ وختہگریݰپوؤَوختہَغاریتوَ ش رَوَبوئی۔
+758,679.0,غاڑ,game,ا سپہہر ان وس غاڑکوسیان۔,We play hockey/polo every day.,We play hockey/polo every day.,۱(ََا سپہَہر ان وس غاڑََکوسیان۔
+759,679.0,غاڑ,game,مہ ق لمو بل غاڑ بیتی شیر۔,The cap of my pen has become loose.,The cap of my pen has become loose.,َ)۲(َ مہ ق لمو بل غاڑ بیتیَ شیر۔َ
+760,680.0,غاڑو څن,polo stick,برار متےغاڑو څن انزیئی اسور۔,My brother has sent me a polo stick.,(My) brother has sent me a polo stick.,برارَ متےَغاڑو څن انزیئی اسور۔
+761,681.0,غاؤغاؤ,"verbal fight, noisy quarrel, wrangling",عورتان کھیوتے غاؤغاؤکونیان؟,Why are the women quarreling noisily?,Why are the women quarreling noisily?,عورتان کھیوتے غاؤغاؤَکونیان؟
+762,682.0,غروݱ,gravel,چ ھتوتے غروݱسیرینیان۔,They are carrying/hauling gravel to the pond for ducks.,They are carrying/hauling gravel to the pond (for ducks).,چ ھتوتےَ غروݱوتےَغروݱَسیرینیان۔َ
+763,683.0,غروسک,,لیشپائے غروسکاناویونی۔,The sheep and goats ate willow branches.,The sheep and goats ate willow branches.,لیشپائےَ غروسکانَاویونی۔
+764,684.0,غݱیئک,to crawl on the skin and cause itching,پلیلی مہ غݱیران۔,An ant is crawling on my skin and causing an itching sensation.,An ant is crawling on my skin and causing an itching sensation.,۱(َ پلیلیَ مہَ غݱیران۔
+765,684.0,غݱیئک,to crawl on the skin and cause itching,میتار تن ملکھو موژی غݱیران۔,The Mehtar is touring in his country.,The Mehtar is touring in his country.,۲(ََمیتار تنَ ملکھو موژیَ غݱیران۔
+766,685.0,غلا موس,"low-class person, uncultured person",غلا موسروئے کوسعزتوہوݰ نو کوئی۔,An uncultured person does not know how to respect anyone.,An uncultured person does not know how to respect anyone.,غلا موسَروئے کوسَعزتوَہوݰ نو کوئی۔
+767,686.0,غوٹ,"dumb , feeble- minded, mentally retarded",غوٹ رویو کارا نودوئی۔,A dumb person cannot hear.,A dumb person cannot hear.,غوٹ رویوَ کارا نوغوٹَرویوَکاراَنوَدوئی۔َدوئی۔
+768,687.0,غو چو,"patch of hide, leather",کون بخ بیکوغوچودراؤتانی۔,"When skin shoes got holes in them, they used to patch them with leather.","When skin shoes got holes in them, they used to patch them with leather (of large animals).",کون بخ بیکوَغوچوَدراؤتانی۔
+769,688.0,غوݯھار,waterfall,غوݯھاراہوست ن گیکو سخت مزاکویان۔,When one washes his hands in a waterfall it is very enjoyable.,When one washes his hands in a waterfall it is very enjoyable.,غوݯھاراَہوست ن گیکو سخت مزاَکویان۔
+770,689.0,غوڅیک,to clean grain,کیمیریان ژوؤغوڅینیان۔,The women are cleaning the grain.,The women are cleaning (the) grain.,کیمیریان ژوؤکیمیریانَژوؤَغوڅینیان۔َغوڅینیان۔
+771,690.0,غور دومیک,"to charge at someone in anger, ready to fight",د شول کوریکو سو تان اوا توؤتےغوردومیتام۔,"As soon as he abused me, I charged at him ready to fight.","As soon as he abused me, I charged at him ready to fight.",د شولَ کوریکوَ سوَ تان اوا توؤتےَغوردومیتُام۔
+772,691.0,غوردیئک,to move around,کہاک ائی کونان غوردیران۔,The hen is moving her eggs around.,The hen is moving her eggs around.,کہاک ائی کَونانَ غوردیران۔
+773,692.0,غورژیر,three years ago,ہون گیک غورژیراوشوئی۔,The flood was three years ago.,The flood was three years ago.,ہون گیک غورژیرَاوشوئی۔
+774,693.0,غوری,platter,پختیوغوریہدیت۔,Put the rice in the platter.,Put the rice in the platter.,پختیوَغوریہَدیت۔
+775,694.0,غوریر,"large earthen vessel, with round bottom and smaller neck",غوریروشی تو کونیان۔,They are making buttermilk in an earthen pot.,They are making buttermilk in an earthen pot.,غوریروَشی تو کونیان۔
+776,695.0,غوڑی,rabbit,غوڑیو پ روشٹیوڈیک ا س کوردی بونی۔,A rabbit's front legs are short..,A rabbit's front legs are short. (i.e. shorter than the back legs).,غوڑیو پ روشٹیوَڈیک ا س کوردی بونی۔
+777,696.0,غوز,"slow-moving, lazy",مہری ݰوسخت غوز۔,My bull is very slow-moving/lazy.,My bull is very slow-moving/lazy.,مہَری ݰوَسختَ   غوز۔
+778,697.0,غوزار,"step, pace",لش غوزار لکھے۔,Step slowly/softly.,Step slowly/softly.,لشَ غَوزار لکھے۔
+779,698.0,غوش,free time,مہ تہ سو لواݯوکیکو غوش نوبویان۔,I don't have time to chat with you.,I don't have time to chat with you.,مہ تہَ سو لواَݯوکیکوَ غوش نوَبویان۔
+780,699.0,غو لوٹ,"swallow, draught",ا ݰاک اوغ جو غولوٹ تان ا نسانوت څت بوئی۔,Two swallows of cold water are enough to satisfy a person.,Two swallows of cold water are enough to satisfy a person.,ا ݰاک اوغ   جوَ غولوٹ تان ا نسانوت   څتَ بوئی۔َ
+781,699.0,غو لوٹ,"swallow, draught",ژور تن ننوغون۔,The daughter is just like her mother.,The daughter is just like her mother.,ژور تن ننوَغون۔
+782,700.0,غیئا رم,cooking/eating vessels/utensils,غیئارمان ن گی ن گوغو اف ا لاوے۔,Wash the dishes and throw out the dishwater.,Wash the dishes and throw out the dishwater.,َ)۱(َ غیئارمان ن گیَ ن گوغو اف ا لاوے۔َ
+783,700.0,غیئا رم,cooking/eating vessels/utensils,دوروتغیئا رم کرینیمان۔,I am buying utensils for the house.,I am buying utensils for the house.,َ)۲(َ دوروتَغیئا رم کرینیمان۔َ
+784,701.0,غیچ,eye,غیچ بو نا زک ا شناری۔,The eye is a very delicate thing.,The eye is a very delicate thing.,غیچ بو نا زک ا شناری۔
+785,701.0,غیچ,eye,اوا تنژاوو گیکوتےغیچ کومان۔,I am waiting for my son's arrival.,I am waiting for my son's arrival.,اوا تنَژاوو گیکوتےَغیچ کومان۔
+786,702.0,غیچودیاک,dragonfly,غیچودیاکو چورورا زن بونی۔,A dragonfly has four wings.,A dragonfly has four wings.,غیچودیاکو چورَورا زن بونی۔
+787,703.0,غیردیک,"to move in a circular motion, revolve, rotate, turn",خوراغیر دوران۔,The water mill is turning.,The water mill is turning.,خوراَغیر دوران۔
+788,704.0,غیردیئک,to cause to move in a circular motion,ڈق کرامیک لیشانغیردیران۔,The boy is driving the threshing animals around in circles.,The boy is driving the threshing animals around in circles.,ڈق کَرامیک لیشانَغیردیران۔
+789,705.0,غیرغیر,walking around and around,مہ پ ھوکژاؤ ننوتےغیرغیر بیتی بیہچی اسور۔,My little son doesn't want to leave his mother.,My little son doesn't want to leave his mother.,۱(ََمہ پ ھَوکََژاؤ ننوتےَغیرغیر بیتیَ بیہچَیََ اسور۔
+790,705.0,غیرغیر,walking around and around,ژوؤغوڅی غیرغیران اف ا لاوے۔,Clean the grain and throw the remaining few grains and stones out.,Clean the grain and throw the remaining few grains and stones out.,۲(ََژوؤَغوڅیَ غیرغیران اف ا لاوے۔َ
+791,706.0,غیرنان و,whirlpool,صندوقغیرنانا غی ردوران۔,The box is revolving in the whirlpool.,The box is revolving in the whirlpool.,صندوقَغیرناناَ غی رَدوران۔
+792,707.0,غیرناغیر,"turning again and again, zigzag",راؤلیئتو پونغیرناغیر کوریشیر۔,On Lowari Pass the road has been made with many turns.,On Lowari Pass the road has been made with many turns.,راؤلیئتو پونَغیرناغیرَ کوریَشیر۔
+793,708.0,غیڑیئک,to curl hair,کومورو پ ھران غیڑیئی اشور۔,The girl has curled her hair.,The girl has curled her hair.,۱(َ کومورو پ ھرانَ غیڑیئیَ اشور۔َ
+794,708.0,غیڑیئک,to curl hair,تروپو چایوغیڑاوے۔,Swirl the salt in the tea.,Swirl the salt in the tea.,۲(ََتروپو چایوَغیڑاوے۔
+795,708.0,غیڑیئک,to curl hair,ہمی ق لمان موژی غیڑیئیگانے۔,Look over these pens and select one you like.,Look over these pens and select one you like.,۳(ََ ہمی ق لمان موژی غیڑیئیََگانے۔
+796,709.0,غیژی,alone,غیژی بیکوبوسا؟,Can you go alone?,Can you go alone?,غیژی بیکوَبوسا؟
+797,710.0,غیسار,,کچا کھانجو سوری غیسار غیریئک بو ضروری۔,It is very necessary to place a row of stones or planks on top of a mud wall.,It is very necessary to place a row of stones or planks on top of a mud wall.,َ کچاَ کھانجو سوری غیسارَ غیریئک بوکچاَکھانجوَسوریَغیسارَغیریئکَبوَ ضروری۔
+798,712.0,ف فان دیک,to deceive,ت و ا نگار چنگاؤمہ فاندوسان۔,You are just lying and deceiving me uselessly.,You are just lying and deceiving me (uselessly).,ت و ا نگار   چنگاؤَمہ فانَدوسان۔
+799,713.0,فائدہ,benefit,تعلیم سفانتے فائدہ تاریئی شیر۔,Education has benefited everyone.,Education has benefited everyone.,تعلیمتعلیمَ سفانتے فائدہ تاریئیَ شیر۔
+800,714.0,فراخ,"open, loose",فراخ پیران تہ سو جمنایوران۔,A loose shirt suits you.,A loose shirt suits you.,فَرَاخ پیران تہَ سو   جَمََنایوران۔
+801,715.0,ف رنگی,foreigner,عورتان فرنگی زپ انجونی۔,Women wear flowered/printed clothes.,Women wear flowered/printed clothes.,ََعورتان فرنگیَ زپَ انجونی۔َ
+802,716.0,ف رٹ,"brittle, not flexible",ف رٹدار کھیوتے گون نو بوئی۔,Brittle wood can't be used for the handle for anything.,Brittle wood can't be used for the handle for anything.,ف رٹَدار کھیوتے گون نو بوئی۔
+803,717.0,فروخ,"snout, muzzle",کرامیک بوتاوا لیشان فروخی بتینی۔,When harnessing animals for threshing they tie the cows by their muzzles.,When harnessing animals for threshing they tie the cows by their muzzles.,کَرامیک بوتاوا لیشان فروخی بتینی۔
+804,718.0,فروسک,"straight, true",فروسکدار ٹ ھون بوئی۔,A straight piece of wood can be made into a pillar.,A straight piece of wood can be (made into) a pillar.,فروسکَدار ٹ ھون بوئی۔
+805,719.0,فروسکیئک,to straighten,چومرو فروسکیئی حا جتہ انگین بوئی۔,Iron can be made usable after straightening.,Iron can be made usable after straightening.,۱(ََ چومرو فروسکیئی حا جتہ انگینَ بوئی۔َ (1)
+806,719.0,فروسکیئک,to straighten,بوژونیو فروسکیئی پیڅھیلاکھے۔,Clarify your property boundary line once and for all.,Clarify your property boundary line once and for all.,۲(ََبوژونیو فروسکیئی پیڅھیََلاکھے۔
+807,719.0,فروسکیئک,to straighten,فروسکیئکار پ روشٹی کوستے کیہ لولو نوریلیک۔,"Before determining the truth, one shouldn't say anything to anyone.","Before determining the truth, one shouldn't say anything to anyone.",۳(َ فروسکیئکار پ روشٹیَ کوستے کیہ لولوُ نوََریلیکَ۔
+808,719.0,فروسکیئک,to straighten,لہازشوخڅیکو توؤ برارتوؤ فروسکیتائی۔,"When the patient died, his brother arranged his body for burial straightened it.","When the patient died, his brother arranged his body for burial (straightened it).",۴(ََلہازَشوخڅیکو توؤ برارَتوؤَ فروسکیتائی۔َ
+809,720.0,فروݰیئک,to breathe heavily/noisily through the mouth or nostrils,اوریئی اسیکہ ہر کافروݰیر۔,During sleep everyone breathes heavily through the mouth.,During sleep everyone breathes heavily through the mouth.,اوریئیَ اسیکہ ہر کااوریئیَاسیکہَہرَکاَفروݰیر۔َفروݰیر۔
+810,721.0,ف ڑق,"suddenly, at once",ت ھویکان تیاراوے فڑق ژنگوتے مݰکینی۔,Get your rifles ready; they may call us to war suddenly.,Get your rifles ready; they may call us to war suddenly.,ت ھویکان تیاراوے فڑقُ ژنگوتےَ مݰکینی۔
+811,722.0,فسادی,quarrel,عورتان کھوستو لوؤ سورا فسادیکونیان,Women quarrel over minor things in the house.,Women quarrel over minor things in the house.,عورتان کھوستو لوؤ سوراَ فسادیَعورتانَکھوستوَلوؤَسوراَفسادیَکونیانَکونیان
+812,723.0,ف سل,crop,ہیہسال وے ا وغیئین ف سلپولوئیتانی۔,This year because of drought the crops have dried up.,This year because of drought the crops have dried up.,ہیہَسالَ وے ا وغیئین ف سَلَپولوئیتانی۔
+813,724.0,ف قط,exactly,مہژاؤ فقطہے ڈقوغون تان۔,My son is exactly like that boy.,My son is exactly like that boy.,مہَژاؤ فقطَہےَ ڈقوَغون تان۔
+814,725.0,فلاؤسی,"mischief, malicious gossip, backbiting",فلاؤسی کوریک بو لوٹ گناہ۔,To spread malicious gossip is a great sin.,To spread malicious gossip is a great sin.,فلاؤسی کوریک بو لوٹ   گناہ۔
+815,726.0,فہمار بیک,"to become confused, upset",موش فہمار بی اسقانسوالو تان نو بیتائی۔,The man became confused and wasn't able to answer even a simple question.,The man became confused and wasn't able to answer even a simple question.,۱(ََمَوش فہمار بی اسقانَسوالو تان نوَ بیتائی۔َ
+816,726.0,فہمار بیک,"to become confused, upset",ہیہ زمانا روئے پائسہ پوشی فہمار بینیان۔,These days people are losing their senses over money.,These days people are losing their senses over money (i.e. have lost their sense of values and discrimination).,۲(ََہیہ زمانا روئے پائسہ پوشی فہمارہیہَزماناَروئےَپائسہَپوشیَفہمارَ بینیان۔َ
+817,727.0,فیل,elephant,فیل سفوسار لوٹژانوار۔,The elephant is the largest animal of all.,The elephant is the largest animal of all.,فیل سفوسار لوٹفیلَسفوسارَلوٹَژانوار۔َ
+818,728.0,ق قاچی,scissors,قاچیوسورامہ زپان پھیرکے۔,Cut out my clothes with scissors.,Cut out my clothes with scissors.,قاچیوَسوراَمہَ زپان پھیرکے۔
+819,729.0,قاق,"completely dry, desiccated, dehydrated, thirsty",بو مودا نو بوݰیکینزمین قاق بیتی بیشیر۔,Because of having no rain for a long time the ground is completely dried out.,Because of having no rain for a long time the ground is completely dried out.,۱(ََبو   مودا نو بوݰیکینَزمین قاق بیتیَ بیََشیر۔
+820,729.0,قاق,"completely dry, desiccated, dehydrated, thirsty",اوا اوغ پیارین قاق بیتیاسوم۔,I am completely dried out from thirst.,I am completely dried out from thirst.,۲(ََاوا اوغَ پیارین قاقَ بیتیََاسوم۔
+821,730.0,قائی,heavy,بار مٹ قائی بیتی شیر۔,The load has become heavy for me.,The load has become heavy for me.,۱(ََبارَ مٹ قائیَ بیتیَ شیر۔
+822,730.0,قائی,heavy,مہ سو لو نو دوسان۔ قائی بیتی اسوس۔,You don't want to talk to me; you have become proud.,You don't want to talk to me; you have become proud.,۲(ََمہ سو لو نو دوسان۔ قائی بیتیَ اسوس۔
+823,731.0,ق بر,"grave, tomb",ق بر پݰیک اولاتگریو کو رم۔,To dig a grave is a social/joint work.,To dig a grave is a social/joint work.,ق  بر پݰیک اولاتگریو کو رم۔
+824,732.0,ق ریئک,to snore,پ ھتی روئے اوریئکو سو تان ق رینی۔,Some people snore as soon as they go to sleep.,Some people snore as soon as they go to sleep.,پ ھتیَ روئے اوریئکوَ سو تان ق رینی۔
+825,733.0,ق ڑوچ کوریک,to swallow,بک ݯھومیکین اوغو قڑوچ کوریکو نو بومان۔,Because my throat is hurting I cannot swallow water.,Because my throat is hurting I cannot swallow water.,َ بک ݯھومیکین اوغو قڑوچ کوریکو نوَ بومان۔َ
+826,734.0,قڑینگ بچیئک,"to annoy greatly, to give someone a bad time",ہ نون ٹیکہدار مزدورانان قڑینگ پچیتائی۔,Today the contractor gave the workers a bad time.,Today the contractor gave the workers a bad time.,ہ نون ٹیکہُدارَ مزدورانان قڑینگ پچیتائی۔
+827,735.0,ق صاب,butcher,ق صاب کیاغ کݰیاسورا؟,Has the butcher slaughtered anything?,Has the butcher slaughtered anything?,ق صاب کیاغ   کَݰیََاسورا؟
+828,736.0,ق لانگ,quantity,ݰپیکہمیشہ ای قلانگہ ژیبیلیک۔,Food should always be eaten in the same fixed quantity.,Food should always be eaten in the same (fixed) quantity.,۱(ََ ݰپیکَہمیشہ ای قلانگہ ژیبیلیک۔
+829,736.0,ق لانگ,quantity,گ جورانمیتاروتے قلانگ دونیان۔,The Gujurs give a fixed grazing land tax to the Mehtar in cash or in kind.,The Gujurs give a fixed grazing land tax to the Mehtar (in cash or in kind).,۲(َ گ جورانَمیتاروتے قلانگ دونیان۔
+830,737.0,ق ند,mine,ݯھیترارا چومرو قند بوشینی۔,There are many iron mines in Chitral.,There are many iron mines in Chitral.,ݯھیترارا   چومرو قند بوَشینی۔
+831,738.0,ق ورامہ,"strange, unique",اوا ہنونق ورامہ کو رم پوشی اسوم۔,Today I have seen a strange thing/event.,Today I have seen a strange thing/event.,اوا ہنوناواَہنونَق ورامہ کو رم پوشی اسوم۔
+832,739.0,ق وروت,dehydrated buttermilk,ق و روتوہرعورتساؤزیئکو نو بوئی۔,Not every woman can make dehydrated buttermilk.,Not every woman can make dehydrated buttermilk.,۱(َ ق و روتوَہرَعورتَساؤزیئکو نو بوئی۔
+833,740.0,ق وژد,"scream, screech, call, loud voice, shout",بیری کا ق وژد کونیان؟,Who are shouting outside?,Who are shouting (i.e. making noise) outside?,بیریَ کا ق وژد کونیان؟
+834,741.0,قون,burning coals,جواریسوران قونہ پچیتانی۔,They roasted ears of corn on burning coals.,They roasted ears of corn on burning coals.,جواریَسوران قونہ پچیتانی۔
+835,742.0,قوہتکوریک,to swallow up,نہانگموشو قوہت اریر۔,The dragon swallowed up the man.,The dragon swallowed up the man.,نہانگَموشو قوہت اریر۔
+836,743.0,قویئک,"to call, summon",بیری ن سے۔ کا ق ویران۔,Come/go out; someone is calling you.,Come/go out; someone is calling (you).,بیری ن سےَ۔ کا ق وَیران۔
+837,744.0,ق ہرین,angry,ا م تحانا فیلبیکو تت متے ق ہرین اسور۔,"On my failing in the examination, my father is angry at me.","On (my) failing in the examination, (my) father is angry at me.",ا م تحانا فیلحاناَفیلَبیکو تتَ متے ق ہرین اسور۔
+838,745.0,ق ہر,anger,مہ تتے ق ہر گویان۔,I am feeling angry at you.,I am feeling angry at you.,مہ تتے ق  ہر گویان۔
+839,746.0,قیر,type of very strong glue made by boiling leather,چلائیغاردارتو گنی قیردرےلاکی شیر۔,Cloth has been glued onto the wood.,Cloth has been glued onto the wood.,چلائیغارَدارتو   گنی قیرَدرےَلاکیَ شیر۔
+840,747.0,ک کا,who,کا تہ مݰکی اسور؟,Who has called you?,Who has called you?,۱(َ کا تہَ مݰکی اسور؟
+841,747.0,ک کا,who,ا سپہ موژی کا جم۔,Who among us is good?,Who among us is good? (implies that no one is),۲(َ ا سپہَ موژی کا   جم۔
+842,747.0,ک کا,who,کا مہ پائسان ال دو۔,Someone has taken my money unobserved.,Someone has taken my money (unobserved).,۳(َ کاَ مہ پائسان ال دو۔
+843,748.0,کار,ear,مہژاوو کار ݯ ھموران۔,My son's ear is hurting.,My son's ear is hurting.,۱(ََمہَژاوو کار ݯ ھموران۔
+844,748.0,کار,ear,گوردوغو کارد رونگ بونی۔,A donkey's ears are long.,A donkey's ears are long.,۲(َ گوردوغو کارَد رونگ بونی۔
+845,749.0,کا روٹ و,deaf,مہمہا ستاد کاروٹو بیتی اسور۔,My teacher has become deaf.,My teacher has become deaf.,مہمہَا ستاد کاروٹو بیتیَ اسور۔
+846,751.0,کان,tree,کان شانہ چھاغکونیان۔,Trees provide shade in the courtyard.,Trees provide shade in the courtyard.,کان شانہ چھاغََکونیان۔
+847,752.0,کان و,"blind, blind person",کان و کیہ مݰکیر۔ غیچ۔,What does a blind man want? Eyes.,Idiom. What does a blind man want? Eyes. (Used when a person is asked whether he needs the very thing that he most needs.),کان و کیہَ مݰکیر۔َغیچ۔َ
+848,753.0,کائے,elder sister,مہ کائے مہ مݰکی اسور۔,My elder sister has called me.,My elder sister has called me.,مہ کائے مہمہَکائےَمہَ مَݰکی اسور۔
+849,754.0,کپھینی,"wooden spoon, with handle on side",ہنیسےپ رشٹیوغون کپھینیو رواج نیکی۔,Now the custom of using wooden spoons as in the old days no longer exists.,Now the custom of using wooden spoons as in the old days no longer exists.,ہنیسےََپ رَشٹیوَغون   کپھینیوَ رواج نیکی۔
+850,755.0,کٹوری,dried mulberries,م رݯھان ی کٹوریدراوے۔,Shake the mulberry trees and put the mulberries out to dry.,Shake the mulberry trees and put the mulberries out to dry.,م رݯھان ݯھانی   کٹوریَدراوے۔
+851,756.0,کٹ ھوک,stone/pit of fruit,ڈق کٹھوکان ڈخینیان۔,The boys are cracking fruit pits.,The boys are cracking fruit pits. (mostly apricot),ڈق   کٹھوکانَ ڈخینیان۔
+852,757.0,کرامیک,to thresh,کرامیکمیک شروغہوئی۔,Threshing has begun.,Threshing has begun.,کَرَامیکمیکَ شَروغَہوئی۔
+853,758.0,کروپھیک,to crow,نار کو کو کروپھیکو ہوازگویان۔,I can hear a cock crowing.,I can hear a cock crowing. (lit. The sound of a cock crowing is coming.),نار کو کوَ کروپھیکو ہوازکوَکروپھیکوَہوازَگویان۔َگویان۔
+854,759.0,کروٹ,"big, thick irregularly shaped piece of wood",سین کروٹانگوئی، بو غوزو ا ستانیر۔,The river brings a big piece of wood; the frog boasts.,Proverb. The river brings a big piece of wood; the frog boasts. (Sense: One person does the work; another claims the credit.),سین کروٹسینَکروٹَانگوئی، بو غوزو ا ستانیر۔
+855,760.0,ک روݯ,"burned up, consumed",پروانہ انگاروغیری ک روݯہوئی۔,The moth flew into the flame and was burned to ashes.,The moth flew into the flame and was burned to ashes.,۱(ََ پروانہ انگاروَغیری ک روݯَہوئی۔َ
+856,760.0,ک روݯ,"burned up, consumed",ڈق کوموروعشقہ ک روݯہوئی۔,The boy was consumed with passion for the girl.,The boy was consumed with passion for the girl.,۲(ََ ڈق   کوموروَعشقہ ک روݯَہوئی۔َ
+857,761.0,ک روئیک,to be temporarily annoyed or estranged from someone,تن پیݯ دوستوسوم ݯتہݯتہ کروئینبوئی۔,One can become annoyed with one's close friend quickly and then reconcile.,One can become annoyed with one's close friend quickly (and then reconcile).,تن پیݯَ دوستوَسوم ݯتہَݯتہ کروئینَبوئی۔
+858,762.0,ک روئی,red,پھارہیرا ک روئی پلوغشیر۔,There is a red apple over there.,There is a red apple over there.,۱(ََپھارَہیرا ک روئی پلوغَشیر۔
+859,762.0,ک روئی,red,تہغیچ ک روئی بیتی شینی۔,Your eyes have become red.,Your eyes have become red.,۲(ََتہَغیچ ک روئی بیتیَ شینی۔َ
+860,763.0,کریم,upper back,تتےکریم اریتاما؟,Did I turn my back on you?,"Did I turn my back on you? (i.e. You aren't angry with me, are you?)",تتےکریم اریتُاما؟
+861,765.0,کڑام,species of turnip,کڑامژوڑو سوژ یبیکو بو جم بوئی۔,It is good to eat turnips with nuts.,It is good to eat turnips with nuts.,کڑامَژوڑوَ سوَژ   یبیکو بو   جم بوئی۔
+862,766.0,ک ڑوچی,"chick, young chicken",کڑوچی تن ننو گونہ اسونی۔,The chicks are with their mother.,The chicks are with their mother.,کڑوچیَ تن ننو گونہ اسونی۔
+863,767.0,ک ڑوم,deep,مڅھی کڑوم چ ھتو ہل بونی۔,Fish live in deep ponds.,Fish live in deep ponds.,۱(ََ مڅھی   کڑوم چ ھتوَ ہل بونی۔
+864,767.0,ک ڑوم,deep,بو کڑوم لوانتو ہوݰ نو کوس۔,You don't understand very deep words.,You don't understand very deep words.,۲(ََبوَ   کڑوم لوانَتو ہوݰ نوَ کوس۔َ
+865,768.0,ک شون,~,ہیہدیہا جوش ک شونشینی۔,There are ten households in this village.,There are ten households in this village.,ہیہَدیہا جوش   ک شونَشینی۔
+866,769.0,کݰیپی,magpie,کݰیپی جواریسورو اوائی۔,The magpie took away an ear of corn.,The magpie took away an ear of corn.,کݰیپی جواریَسورو اوائی۔
+867,770.0,کݰیک,to slaughter,متے کہاک کݰور۔,Slaughter a hen for me.,Slaughter a hen for me.,۱(ََ متے کہاک   کݰور۔
+868,770.0,کݰیک,to slaughter,ہیس تن پایو کݰیتائی۔,He slaughtered his own goat.,He slaughtered his (own) goat.,۲(ََہیس تن پایو   کݰیتائی۔َ
+869,771.0,کݰیک,to plow,زمینداران کݰیک ش روغ ارینی۔,The farmers have begun to plow.,The farmers have begun to plow.,زمینداران   کݰیکَ ش روغ ارینی۔
+870,772.0,کݰینی,plow,پران وزمانا جم جم کݰینی ساؤزیئاؤ تانی۔,In the old days they used to have good plows made.,In the old days they used to have good plows made.,َ پران وَزمانا جم جم   کݰینیَ ساؤزیئاؤَ تانی۔َ
+871,773.0,کلکور,dove,کلکور بیرموغہ ن شیاسور۔,The dove is sitting on the walnut tree.,The dove is sitting on the walnut tree.,کلکور بیرموغہ ن شیَاسور۔
+872,774.0,کلیر,"dead body, carcass",رینیو کلیر پونہ پیڅھیشیر۔,The dead body of a dog is left lying in the road.,The dead body of a dog is left lying in the road.,رینیوَ   کلیر پونہَ پیڅھیََشیر۔
+873,775.0,کما,how many,تہ کما ژیژاؤاسونی؟,How many sons do you have?,How many sons do you have?,تہَ   کماَ ژیژاؤََاسونی؟
+874,776.0,کمیری,woman,ای کمیری پونین پھار بغائی۔,One/a woman went past along the road.,One/a woman went past along the road.,ای   کمیری پونین پھار بغائی۔
+875,777.0,کن دوری,"how much , how many",ہیہ سال تہ کندوری ژوہونی؟,This year how much was your grain crop?,This year how much was your grain crop?,ہیہ سالَ تہَ   کندوری ژوَہونی؟
+876,778.0,کو,why?,پین سلین کو ن ویشیسان؟,Why are you writing with a pencil?,Why are you writing with a pencil?,پین سَلین کو ن ویشیسان؟
+877,779.0,کوتیر,knife,کوتیرو سورا پلوغانچھینے۔,Cut the apples with a knife.,Cut the apples with a knife.,کََوَتیرو سوراتیروَسوراَ پلوغانََچھینے۔
+878,780.0,کوٹ ھو,shoulder,ہیس کوٹ ھوا لکھی الائی۔,S/he put it on her/his shoulder and brought it. S/he brought it carrying it on his/her shoulder.,S/he put it on her/his shoulder and brought it. S/he brought it carrying it on his/her shoulder.,ہیس   کوٹ ھوا لکھیَ الائی۔
+879,781.0,کوݯ ھون,cover term for round-shaped legumes,کوݯ ھون کوش بوتی شیر۔,The beans/legumes have formed pods.,The beans/legumes have formed pods.,کوݯ ھون کوش بوتیَ شیر۔
+880,782.0,کوݯ ھونیبوݰیک,to hail,کوݯھونی بوݰی ژوڑیسپروان یو غیریتائی۔,It hailed and caused the apricot blossoms to fall.,It hailed and caused the apricot blossoms to fall.,کوݯھونیَ بوݰیَ ژوڑیسپروان یوَ غیریتائی۔َ
+881,783.0,کورا,where?,ہمو کورا لیتاؤ؟,Where did you find this?,Where did you find this?,ہمو   کورا لیتاؤ؟
+882,784.0,کور کون,elbow,بوہتتت ودیتی مہ کور کون ݯ ھمیئی شیر۔,"Having struck a rock, my elbow hurts.","Having struck a rock, my elbow hurts.",بوََہتتَت وَدیتیَ مہ   کور کون ݯ ھمیئیَ شیر۔
+883,785.0,کوریک,to do,کیہ کوریک اسقان، کیہ ژیبیک زور۔,It is easy to work; it is difficult to eat.,It is easy to work; it is difficult to eat (i.e. to properly enjoy the fruits of one's labor).,کیہ کوریک اسقان، کیہَ ژَیبیک زورَ۔َ
+884,786.0,کوؤڑ,bone,رینی کوڑو ݯاچھیران۔,The dog is gnawing a bone.,The dog is gnawing a bone.,رینیَ کوڑو ݯَاچھیران۔
+885,787.0,کوسیک,to walk,موشو ڈیک چھیتی کوسیک نوبویان۔,The man cannot walk because his leg is broken.,The man cannot walk because his leg is broken.,موشو ڈیکَ چھیتیَ کوسیک نوَبویان۔
+886,788.0,کوش,pod,بو کوسی مہ پونگ کوش ہونی۔,From walking a lot my feet became blistered.,From walking a lot my feet became blistered.,۱(ََبو کوسی مہ پونگَ کوش ہونی۔َبوَکوسیَمہَپونگَکوشَہونی۔َ (1)
+887,788.0,کوش,pod,شیرجو کوش بوتیشیر۔,2 The lentils have formed pods.,(2) The lentils have formed pods.,۲(ََشیرجوَ کوش بوتیََشیر۔
+888,789.0,کومورو,girl,کومورو ہے ڈقو سار عمرالوٹ۔,The girl is older than that boy.,The girl is older than that boy.,کومورو ہے ڈقو سار عمراکوموروَہےَڈقوَسارَعمراَلوٹ۔َلوٹ۔
+889,790.0,کووور,pigeon,کووور ݯھیتری ژیبونیان۔,Pigeons are eating grains in the field.,Pigeons are eating (grains) in the field.,کووور ݯھیتری ژیبونیان۔َ
+890,791.0,کوئی,where,کوئی بیسان؟,Where are you going?,Where are you going?,۱(َ کوئی بیسان؟َ
+891,791.0,کوئی,where,کوئی بیاستاؤ؟,Where did you go?,Where did you go? (i.e. Where have you been?),َ کوئیَ بیََاستاؤ؟َ)۲(
+892,792.0,کوئیت,fig,کوئیتو ا سپ روؤ پوشین نو بوئی۔,Fig blossoms cannot be seen.,Fig blossoms cannot be seen.,کوئیتو ا سپ روؤ پوشین نو بوئی۔
+893,793.0,کہاک,hen,بیشیر کہاکان کݰیتانی۔,They killed/slaughtered twenty hens.,They killed/slaughtered twenty hens.,َ)۱(ََبیشیر کہاکانبیشیرَکہاکانَ کݰیتانی۔
+894,793.0,کہاک,hen,کہاکائیکون نودرینیان۔,The hens aren't laying eggs.,The hens aren't laying eggs.,َ)۲(ََ کہاکََائیکون نوَدرینیان۔
+895,794.0,کی,"which one, adv where",مہ حصہ کی؟,Which one is my share? if referents present. Where is my share?,Which one (of these) is my share? (if referents present). Where is my share? (if referents not present).,مہ   حصّہ کی؟
+896,795.0,کیاغ,what?,کیاغ مݰکیسان؟,What do you want?,What do you want?,کیاغَ مݰکیسان؟
+897,796.0,کیانی,how,ہیت کیانیبونیان؟,What are they doing?,What are they doing? (i.e. why are they behaving like that; what is their purpose?),۱)  ہیت کیانیَبونیان؟
+898,796.0,کیانی,how,کیانی، کیچہ اسوس؟,"How goes it, how are you?","How goes it, how are you?",۲)  کیانی، کیچہَ اسَوَس؟
+899,797.0,کیڑی,sheep,کیڑیو قی مت پایوسار کم بوئی۔,The price of a sheep is less than that of a goat.,The price of a sheep is less than that of a goat.,کیڑیو قی مت پایوَسار   کم بوئی۔
+900,798.0,کیڑیک,"to cry, weep",کیڑی ہوروغیچ کوش بی رو۔,From weeping continuously his/her eyes swelled up.,From weeping continuously his/her eyes swelled up.,کیڑی کیڑیَہوروَغیچ کوش بی رو۔
+901,799.0,کیہ وت,when,ت و کیہوت بیسان؟,When are you going?,When are you going?,ت و کیہَوت بیسان؟
+902,799.0,کیہ وت,when,ق لمانموژی کیوالی کہ تہ خوش کنے۔,Take whichever of the pens you like.,Take whichever of the pens you like.,ق لمانَموژی کیوالی کہ تہ خوش   کنے۔
+903,801.0,کھانج,wall,مہ ختانو کھانج ا لوئی شیر۔,The wall of my room has fallen down.,The wall of my room has fallen down.,َمہ ختانو کھانج ا  لوئیَ شیر۔ََ)۱(
+904,801.0,کھانج,wall,مہ ختانو کھانجبیشیر۔,The wall of my house has fallen down and is ruined.,The wall of my house (has fallen down and) is ruined.,۲(ََمہ   ختانو کھانجَبیََشیر۔
+905,802.0,کھانیس,moong beans,کھانیسمہ ݯ ھمیران۔,The moong beans are giving me a stomach ache.,The moong beans are giving me a stomach ache.,کھانیسَمہ ݯ ھمیران۔
+906,803.0,ک ھشتی,boat,اوا نوشہرا بی ک ھشتیہ ن شیتام۔,I went to Nowshera and sat in a boat.,I went to Nowshera and sat in a boat.,َاوا نوشہرا بیَ ک ھشتیہ ن شیتام۔ََ)۱(
+907,803.0,ک ھشتی,boat,فقیرو گوڑوک ھشتی شیر۔,The mendicant has a begging bowl around his neck.,The mendicant has a begging bowl around his neck.,۲(ََفقیروَ گوڑوََک ھشتی شیر۔َ
+908,805.0,ک ھݰیئک,to wet/dip bread in moist dish,ݰپیکو شخہ ک ھݰاوے۔,Dip your bread in the cooked vegetable.,Dip your bread in the cooked vegetable.,ݰپیکوَ شخہ ک ھݰاوے۔
+909,806.0,ک ھل,finished,ژوڑی ک ھلہونی۔,The apricots are finished.,The apricots are finished.,ژوڑی ک ھلَہونی۔
+910,807.0,کھوٹ,cloud,اسمانی کھوٹ گنی شیر۔,The sky has clouded over.,The sky has clouded over.,اسمانی کھوٹ   گنیَ شیر۔
+911,808.0,کھوٹ بیک,to scold,تت تنژاووسوم بو کھوٹوٹہوئی۔,The father scolded his son severely.,The father scolded his son severely.,تت تنَژاووَسوم بوَ کھوٹوٹَہوئی۔
+912,809.0,ک ھوٹیک,to limp,موش ک ھوٹی پھار بیران۔,"Limping, the man is going over there away from speaker.","Limping, the man is going over there (away from speaker).",موش ک ھوٹی پھار بیران۔
+913,810.0,ک ھور,"weak, dim",پورار یی مہغیچ ک ھور بیتی شینی۔,My eyesight has become weak since last year.,My eyesight has become weak since last year.,پورار ییَ مہَغیچ ک ھور بیتیَ شینی۔
+914,811.0,کھوڑی,"left, left-handed",کھوڑیہوستین ژیبیک گناہشیر۔,To eat with the left hand is a sin.,To eat with the left hand is a sin.,۱(َ کھوڑیَہوستینَ ژیبیک   گناہَشیر۔َ
+915,811.0,کھوڑی,"left, left-handed",ہے ڈق کھوڑی اسور۔,That boy is left-handed.,That boy is left-handed.,۲(ََہے ڈق کھوڑی اسور۔
+916,812.0,کھوشت,hidden,مہ ژاؤ کورا بی کھوشت بیتیاسور۔,My son has gone somewhere and hidden.,My son has gone somewhere and hidden.,مہ ژاؤمہَژاؤَ کوراَ بیَ کھَوَشت بیتیَاسور۔
+917,813.0,ک ھو شون,smoke,ک ھوشونمہغیچھان ݯ ھمیئی شیر۔,The smoke has hurt my eyes.,The smoke has hurt my eyes.,ک ھوشونَمہَغیچھان ݯ ھمیئیَ شیر۔
+918,814.0,کھول,threshing floor,پ ھتی روئے ہنیسےدی کھولا کرامینیان۔,Some people even today thresh on a threshing floor.,Some people even today thresh on a threshing floor.,پ ھتیَ روئےَ ہنیسےَدی کھولاَ کرامینیان۔
+919,815.0,کھوئی,round cap,پ روسٹی عورتان کھوئی سورودیاؤتانی۔,Previously women used to wear caps.,Previously women used to wear caps.,پ رََوَسٹیَ عورتان کھوئیَ سوروَدیاؤتانی۔
+920,816.0,کھین,pick-axe,کھینزمینداریا بو حا جتہ گویان۔,A pick-axe is very necessary in agriculture.,A pick-axe is very necessary in agriculture.,کھینَزمینداریاَ بو حا جتہ گویان۔
+921,817.0,گ گاربین,pregnant,مہ لیشو گاربین بیتیاسور۔,My cow is pregnant.,My cow is pregnant.,مہ لیشوَ گاربینَ بیتیَاسور۔
+922,818.0,گاڑی,vehicle,گاڑی پشاوروتبیران۔,The vehicle is going to Peshawar.,The vehicle is going to Peshawar.,گاڑیَ پشاوروتََبیران۔
+923,819.0,گاز,"lawn, grass",تہ شانہ ݰئیلی گازشیر۔,There is a nice lawn in your courtyard.,There is a nice lawn in your courtyard.,۱(ََتہ شانہ ݰئیلیَ گازَشیر۔
+924,819.0,گاز,"lawn, grass",لیشو گازان ژی بویان۔,The cow is eating grass.,The cow is eating grass.,۲(َ لیشوَ گازان ژَی بویان۔
+925,821.0,گݯ,,کھانجو گچہ څیق ن شیاسور۔,There is a little child sitting at the foot of the wall.,There is a little child sitting at the foot of the wall.,کھانجو   گچہ څیق ن َشَیََاسور۔
+926,822.0,گدیری,"crazy, mad",گدیریمہدویان۔,The mad person is hitting me.,The mad person is hitting me.,گدیریَمہَدویان۔
+927,823.0,گراس,millet,گراس ای فصلونام۔,Millet is the name of a crop.,Millet is the name of a crop.,گراس ای فصلوََنام۔
+928,824.0,گرامبی ݰو,neighbor,مہ گرامبی ݰو بو جمموش۔,My neighbor is a very good man.,My neighbor is a very good man.,مہ گرامبی ݰو بو جمَموش۔
+929,825.0,گرانیش,noon time,لچپی لچ گرانیش یورامو رپھے۔,Don't stand in the sun at high noon.,Don't stand in the sun at high noon.,لچپی لچ گرانیش یوراَموَ رَپھے۔
+930,826.0,گراہ,snapping turtle,ا سناکو سو ا وغو موژی گراہ ݯوکیتائی۔,A snapping turtle grabbed the swimmer in the water.,A snapping turtle grabbed the swimmer in the water.,۱(ََا سناکوَ سوَ ا وغو   موژی گراہَ ݯوکیتائی۔َ
+931,826.0,گراہ,snapping turtle,یورا گراہݯوکیتائی۔,A solar eclipse began.,A solar eclipse began.,۲(ََیورا گراہَݯوکیتائی۔
+932,827.0,گ رݰپو,summer,گ رݰپوؤوختہ اشپیرو زپ انجیلیک۔,In summertime one should wear white clothes.,In summertime one should wear white clothes.,گ رݰپوؤَوختہ  اشپیروَ زپ انجیلیک۔
+933,828.0,گروان,top part of front of shirt,مہ گروان تو صدفشینی۔,There are buttons on the front of my shirt.,There are buttons on the front of my shirt.,مہ   گروان تو صدفَشینی۔
+934,829.0,گ روڑی,goiter,ہورو بکہ لوٹ گ روڑیشیر۔,S/he has a big goiter in her/his neck.,S/he has a big goiter in her/his neck.,ہورو بکہ لوٹ   گ روڑیَشیر۔
+935,830.0,گرواڑوغ,peach,گرواڑوغ پوچی شینی۔,The peaches are ripe.,The peaches are ripe.,گرواڑوغ پوچیَ شینی۔
+936,831.0,گرینج,"hulled, uncooked rice",باس متی گرینج سفانسار اصلی۔,Basmati rice is the best of all.,Basmati rice is the best of all.,باس متی گرینجَ سفانَسار اصلی۔
+937,832.0,گڑی,"watch, timepiece",گڑیا کیہ ٹیمہوئی۔,What time is it on the/your watch/clock?,What time is it on (the/your) watch/clock?,گڑیا کیہ ٹیمَہوئی۔
+938,833.0,گلاس,indigenous cherry,گلاس ݯھیترارامئی مسی پچوران۔,Cherries ripen in May in Chitral.,Cherries ripen in May in Chitral.,گلاس ݯھیتراراَمئیَ مسی پچوران۔
+939,834.0,گم بوری,flower,تہہوستہ گمبوریو کا تتدیتی اسور؟,Who has given you the flower in your hand.,Who has given you the flower in your hand.,۱(ََتہَہوستہ   گمبوریو کاَ تتَدیتی اسور؟َ
+940,834.0,گم بوری,flower,څیڅیقان سو گمبوری ن سی شینی۔,Pox have come out on the children.,Pox have come out on the children. (i.e. The children have been afflicted with pox.),۲(ََڅیڅیقانَ سو   گمبوری ن سیَ شینی۔َ
+941,835.0,گمیݰ,buffalo,گمیݰ لیشوسار بو ݯھیردوئی۔,A buffalo gives more milk than a cow.,A buffalo gives more milk than a cow.,گمیݰ لیشوَسار بو ݯھیرَدوئی۔
+942,836.0,گوخ,hollow in a tree trunk,کانو گوخو مݯھی ماڑیشیر۔,There is a beehive in the hollow of the tree.,There is a beehive in the hollow of the tree.,کانو گوخوَ مݯھیَ ماڑیَشیر۔
+943,837.0,گور,witch,ہے ختانی گوراسور۔,There is a witch in that room/house.,There is a witch in that room/house.,۱(ََہےَ ختانیَ گورََاسور۔
+944,837.0,گور,witch,بیر دو ہنون گور بس بغائی۔,Today the dead person has gone to spend his first night in the grave.,Today the dead person has gone to spend his first night in the grave.,۲(ََبیر دوَ ہنون گور بس بغائی۔
+945,838.0,گور,late,ت و س کولوتے گور کو گوسان؟,Why are you coming to school late?,Why are you coming to school late?,ت وَ س کولوتے   گور کو گوسان؟
+946,839.0,گوردوغ,"donkey, ass",گوردوغو سوری بار بوشینی۔,There is a lot of load on the donkey.,There is a lot of load on the donkey.,َگوردوغو سوری بار بوگوردوغوَسوریَبارَبوَشینَیَ۔َ)۱( (1)
+947,839.0,گوردوغ,"donkey, ass",گوردوغ ڑوئیران۔,The/a donkey is braying.,The/a donkey is braying.,۲(َ گوردوغ ڑوئیرانَ۔َ
+948,839.0,گوردوغ,"donkey, ass",گوردوغ ڑوئی بارا۔,When the donkey brayed he got himself a burden.,Proverb. When the donkey brayed he got (himself) a burden. (i.e. The donkey has brought trouble upon himself. Applied to a person who brings trouble on himself.),۳(َ گوردوغَ ڑوئی بارا۔
+949,839.0,گوردوغ,"donkey, ass",گوردوغ بیرائی۔ مہ لوؤ کیہپتہ نوہنو پرائی۔,He proved to be a very stupid person; he couldn't grasp what I said.,He proved to be a very stupid person; he couldn't grasp what I said.,َ)۴(ََگوردوغَ بیرائی۔َ مہ لوؤَ کیہََپتہ نوہَنوَ پرائی۔َ
+950,840.0,گوڑ,"throat, neck",پ ھوکژاؤ تتو گوڑی ݯوکی اشور۔,The little son is clinging to his father.,The little son is clinging to his father.,پ ھوکَژاؤ تتو گوڑی ݯوکی اشور۔
+951,841.0,گوؤڑ,"ravine, gully",ہیہ گوڑو مہ بوژونی شیر۔,In this gully is my property boundary line.,In this gully is my property boundary line.,ہیہَ گوڑوَ مہ بوژونی شیر۔َ
+952,842.0,گو سن,"trash, rubbish",گوسنان ماژی صفاکورے۔,Sweep up the trash and clean the place.,Sweep up the trash and clean (the place).,گوسنان ماژی صفاََکورے۔
+953,843.0,گوݰ,dough,ݰپیکوتے گوݰ کونیان۔,They are making dough for bread.,They are making dough for bread.,ݰپیکوتے گوݰ کونیان۔
+954,844.0,گوݰینی,,گوݰینیوسورا ݰپیکو اویہتے۔,Turn over the bread with the dough-turning spatula.,Turn over the bread with the dough-turning spatula.,گوݰینیوَسوراَ ݰپیکو اویہتے۔
+955,845.0,گوغ,"bug, insect, worm",مہمہکھاران گوغ دیتیاسور۔,Bugs have infested my kitchen garden.,Bugs have infested my kitchen garden.,مہمہَکھاران گوغ دیتیَاسور۔
+956,846.0,گول,side valley having a stream with water,گولو سوری سیر نیئیاسونی۔,They have built a bridge over the stream.,They have built a bridge over the stream. (A bridge has been built over the stream.),گولو سوری سیر نیئیَگولوَسوریَسیرَنیئیَاسونی۔َاسونی۔
+957,847.0,گوم,wheat,گوم کݰیکو گوم۔ سری کݰیکو سری۔,When you sow wheat you get wheat; when you sow barley you get barley.,"Proverb. When you sow wheat you get wheat; when you sow barley you get barley. (Compare the English saying: ""As you sow, so shall you reap."")",گوم   کݰیکو گوم۔َ سری   کݰیکوَ سری۔
+958,848.0,گومیت,brother-in-law,مہ گومیت گیتی ا سور۔,My brother-in-law has come.,My brother-in-law has come.,مہ گومیت گیتی ا سور۔
+959,849.0,گون,handle,بیل تو گوندیتی شیرا، نو؟,Has a handle been put on the spade or not?,Has a handle been put on the spade or not?,۱(ََبیل تو گونَدیتی شیرا، نو؟َ
+960,849.0,گون,handle,مہ گوناگیے۔,Come near me.,Come near me.,۲(ََمہ گوناَگیے۔
+961,850.0,گونج,"store-room in house, pantry",پیݰیرو گونجی لکھی شیر۔,The flour has been put in the store-room.,The flour has been put in the store-room.,پیݰیرو گونجی لکھیَ شیر۔
+962,851.0,گیر,saw,ترکاندارو گیر دویان۔,The carpenter is sawing wood.,The carpenter is sawing wood.,۱(َ ترکانَدارو گیر دویان۔
+963,851.0,گیر,saw,گیر چھویو لاٹینار غیر کوسیننو بوئی۔,One can't walk on a dark night without a lantern.,One can't walk on a dark night without a lantern.,۲(ََگیر چھویو لاٹینار غیرَ کوسینَنوَ بوئی۔َ
+964,852.0,گیک,to come,اوا دوݰ پشاورار ہااتام۔,I came from Peshawar yesterday.,I came from Peshawar yesterday.,اوا دوݰ پشاورار ہاواَدوݰَپشاورارَہَاَاتام۔
+965,853.0,گیردان,back of neck,ہیس تن بارومہ گیردانی پرائی۔,S/he put her/his burden on my neck.,S/he put her/his burden on my neck.,ہیس تن باروَمہ گیردانیَ پرائی۔
+966,854.0,گیہت,dust,گان ن سیکو گیہت ٹ ونگ ٹانگ بیتی شیر۔,"Because of the wind blowing, thick clouds of dust have arisen.","Because of the wind blowing, thick clouds of dust have arisen.",گان ن سیکو گیہت ٹ ونگ ٹانگ بیتیَ شیر۔
+967,856.0,لا غل,"very good, excellent, beautiful",زپان ن گی لا غل اریر۔,S/he washed the clothes and got them beautifully clean.,S/he washed the clothes and got them beautifully clean.,۱َ(   زپان ن گیَ لا غل اریر۔
+968,856.0,لا غل,"very good, excellent, beautiful",بوہتوموژا ایدانہلا غل لیتتام۔,Inside the rock I found a spinel crystal.,Inside the rock I found a spinel crystal.,بوہتوَموژا ایَدانہَلا غل لیتتام۔ )َ)۲َ
+969,857.0,لاکیک,to divorce,ہیس تن بوکو لاکیتائی۔,He divorced his wife.,He divorced his wife.,۱(ََہیس تن بوکو لاکیتائی۔َ
+970,857.0,لاکیک,to divorce,اوا پشاوروتے بیکو چقمگم تتمہ نولاکویان۔,I am eager to go to Peshawar but my father isn't allowing me.,I am eager to go to Peshawar but my father isn't allowing me.,۲(ََاوا پشاوروتے بیکو چقَمگمَ تتَمہَ نوَلاکویانَ۔َ
+971,858.0,لاؤ,fruit,پلوغانلاؤ بو شیر۔,There is a lot of fruit on the apple trees.,There is a lot of fruit on the apple trees.,پلوغانَلاؤ بوَ شیر۔
+972,859.0,لب ل بو,beet,لب ل بو بوزوالو ا شناری۔,The beet is a very tasty thing.,The beet is a very tasty thing.,لب ل بو بوَزوالو ا شناری۔
+973,860.0,لچھیئک,to boil,پ شوران جم لچھاوے۔,Boil the pieces of meat well.,Boil the (pieces of) meat well.,پ شَوران   جم لچھاوے۔
+974,862.0,لش,"quietly, slowly, gently",مہڈیک ݯھومیکین لش غوزار لکھومان۔,"Because my leg hurts, I am stepping slowly.","Because my leg hurts, I am stepping slowly.",مہَڈیک ݯھومیکین لشَ غوزار لکھومان۔
+975,863.0,لشٹ,"plain, flat",لشٹ ژغا خ تومان کوریک اسقان۔,It is easy to make a house in a flat place.,It is easy to make a house in a flat place.,لشٹَ ژغا   خ تومان کوریک اسقان۔
+976,864.0,لکھیک,"to place, put",کتابومیزہ لکھی اسوم۔,I have put the book on the table.,I have put the book on the table.,۱(َ کتابوَمیزہ لکھی اسوم۔
+977,864.0,لکھیک,"to place, put",کہ جم بیرائی تن دستہ لکھوم۔,"If it proves good, I will keep it with me.","If it proves good, I will keep it with me (Lit. in my own hands).",۲(َ کہ جم بیرائیَ تنَ دستہ لکھوم۔
+978,865.0,لو دیک,"to speak, talk",اوا تتے لودیکو نو پ توسان۔,"When I speak to you, you are not convinced/don't agree.","When I speak to you, you are not convinced/don't agree.",اوا تتے لوَدیکو نو پ توسان۔
+979,866.0,لوٹ,"big, large, great",خدائے سفو سار لوٹاسور۔,God is the greatest of everything.,God is the greatest of everything.,خدائےَ سَفو سار لوٹََاسور۔
+980,867.0,لوڅ,light,لوڅ اشناریو ا سنیئک اسقان۔,It is easy to lift a light object.,It is easy to lift a light object.,لوڅ اشناریو ا سنیئک اسقان۔
+981,868.0,لوڑیک,"to look at, watch",ڈق جہازو لڑینیان۔,The boys are watching/looking at the plane.,The boys are watching/looking at the plane.,ڈق جہازو لڑینیان۔
+982,869.0,لوس نوک,"morsel, bite",لوس نوکو پ ھوک کوریلیک۔,You should make your morsel/bite smaller.,(You) should make (your) morsel/bite smaller.,لوس نوکو پ ھوک کوریلیک۔
+983,870.0,لوسیک,to eat a morsel/bite,می نو پختی ل سونیان۔,The guests are eating morsels of rice.,The guests are eating morsels of rice.,می نو پختی ل سونیان۔
+984,871.0,لوݰیک,to singe the feathers of a bird or the hair of an animal,پایوسور پونگان لݰینیان۔,They are singeing the hair of the goat's head and feet.,They are singeing the hair of the goat's head and feet.,پایوَسور پونگان لݰینیان۔
+985,872.0,لوہ,red-hot,موچی چمرو لوہ کوری دپھیران۔,"Having heated the iron red-hot, the blacksmith is pounding it.","Having heated the iron red-hot, the blacksmith is pounding it.",موچیَ   چمرو لوہ کوریَ دپھیران۔
+986,873.0,لوہتیک,to roll on the ground,ڈقزخمی بیتی ݯھوتیئی لہ توران۔,"The boy, having been wounded, is rolling on the ground.","The boy, having been wounded, is rolling on the ground.",ڈقَزخمی بیتی ݯھوتیئی لہ توران۔
+987,874.0,لہاز,ill,لہازو اسپتالہ الانی۔,They took the patient to the hospital.,They took the patient to the hospital.,لہازو اسپتالہ الانی۔
+988,875.0,لیئک,to lick,رینی خڅمو پونگتو لیران۔,The dog is licking its master's feet.,The dog is licking its master's feet.,۱(ََرینیَ   خڅمو پونگتو لیران۔َ
+989,875.0,لیئک,to lick,ہر چ ھوچی ݯ موٹہ کوراؤ مݯھی لیمان۔,"Every morning, putting honey on my finger I lick it.","Every morning, putting honey on my finger I lick it.",۲(ََہر چ ھوچیَ   ݯ مَوٹہَ کوََراؤ مݯھیَ لیمان۔
+990,876.0,ل گینی,tongue,ہوؤ ل گینی نوتھی ئوران۔,His/her tongue is never still.,His/her tongue is never still. (i.e. S/he is always talking.),ہوؤ ل گینیَ نوَتھی ئوران۔
+991,877.0,لیپیئک,to plaster,مزدوران کھانجان لیپینیان۔,The laborers are plastering the walls.,The laborers are plastering the walls.,مزدوران کھانجان لیپینیان۔
+992,878.0,لیݯھیک,"to trample, step on something",څیڅیق کھارانلیݯھینیان۔,The children are trampling the beds of the kitchen garden.,The children are trampling the beds of the kitchen garden.,څیڅیقَ کھارانََلیݯھینیان۔
+993,879.0,لیئک,to find,پائسہ لیئک غریبو بچے گران۔,It is hard for a poor man to find money.,It is hard for a poor man to find money.,۱(ََپائسہ لیئکَ غریبو بچے   گران۔َ
+994,879.0,لیئک,to find,گوم لیئک کیہ گران ا شناری۔,To harvest wheat is not a difficult thing!,To harvest wheat is not a difficult thing!,۲(َ گوم لیئک کیہ   گران ا شناری۔
+995,880.0,لین ݮو,bark,پھوردوؤ لین ݮو کا نیزیتائی۔,Who took the bark off the sapling?,Who took the bark off the sapling?,پھوردوؤ لین ݮو کاَ نیزیتائی۔
+996,881.0,لیئی,blood,لیئی نیئی کیہ ا شٹوک۔,A game in which blood is spilled is no proper game.,A game in which blood is spilled is no (proper) game.,لیئی نیئی کیہ ا شٹوک۔
+997,882.0,م ماریک,to kill,ژینگوغو ماریکوبوسا؟,Can you kill the scorpion?,Can you kill the scorpion?,ژینگوغو ماریکوَبوسا؟
+998,883.0,ماڑ,"nest, den",کہاکماڑ مݰکیران۔,The hen is looking for a nest/place to lay an egg.,The hen is looking for a nest/place to lay an egg.,۱(َ کہاکَماڑَ مݰکیران۔
+999,883.0,ماڑ,"nest, den",مایون کانہماڑدیتی ا سور۔,The oriole has made a nest in a tree.,The oriole has made a nest in a tree.,۲(ََمایون کانہَماڑَدیتی ا سور۔
+1000,884.0,ماݰ,thin husk on grain,ماݰان پھوئی پازگاہکوؤ۔,Blow away the husks and clean the grain.,Blow away the husks and clean (the grain).,ماݰان پھوئیَ پازگاہََکوؤ۔
+1001,885.0,متار,ruler of Chitral,متار خوشان بیتی مہربانی کوراؤتائی۔,"When the Mehtar was pleased, he would bestow favors on the person he was pleased with.","When the Mehtar was pleased, he would bestow favors (on the person he was pleased with).",متار خوشان بیتیَ مہربانی کوراؤتائی۔
+1002,886.0,متال,proverb,ہسے کھوارو متال متے بیان اریر۔,S/he told me a Khowar proverb.,S/he told me a Khowar proverb.,ہسے کھواروَ متالَ متے بیان اریر۔
+1003,887.0,مخ,"face, cheek",ڈق تن مخو نو ن گی اسور۔,The boy has not washed his face.,The boy has not washed his face.,ڈق تنَ مخوَ نو ن گی اسور۔
+1004,888.0,مخین,verandah,اوا نوغ مخین کوری اسوم۔,I have built a new verandah.,I have built a new verandah.,اوا نوغَ مخین کوری اسوم۔
+1005,889.0,مݯھی,honey,مݯھی بوویز ا شناری۔,Honey is a thing of great medicinal value.,Honey is a thing of great medicinal value.,مݯھی بوَویز ا شناری۔
+1006,890.0,مڅھی,fish,مڅھیو پشور سفوسار قی مت بوئی۔,Fish meat is the most expensive of all.,Fish meat is the most expensive of all.,مڅھیو پشورَ سفوَسار قی مت بوئی۔
+1007,891.0,م رݯ,mulberry,م رݯ ݯ ھ نور کی۔,Knock down some mulberries with a long stick!,Knock down some mulberries (with a long stick)!,م رݯ ݯ ھ نور کی۔
+1008,892.0,مرکھان,fog,مرکھانا ہیش کھیو نوپوشیتام۔ م۔,In the fog I couldn't see anything.,In the fog I couldn't see anything.,ُ مرکھاناَ ہیش کھیو نوَپوشیتام۔م۔َ
+1009,893.0,مڑاغ,"tied, wrapped in a cloth",پیشیرو جم مڑاغکورے۔,Tie up the flour in a cloth well.,Tie up the flour in a cloth well.,پیشیرو   جمَ مَڑاغََکورے۔
+1010,894.0,مژیک,to sweep,کمرو مژی اسوسا؟,Have you swept the room?,Have you swept the room?,کمروَ مژی اسوسا؟
+1011,895.0,مس,moon,مس پنجراݰ بیتیشیر۔,The moon is full.,The moon is full.,۱(ََ مس پنجراݰَ بیتیََشیر۔
+1012,895.0,مس,moon,مس چٹی گیتی ا سوم۔,I have come on a month's leave.,I have come on a month's leave.,۲(ََ مس   چٹیَ گیتیَ ا سوم۔
+1013,896.0,مسری,mason,مسری کھانجدویان۔,The mason is building a wall.,The mason is building a wall.,مسری کھانجَدویان۔
+1014,897.0,مسکہ,butter,ترینو مودیکو مسکہ ن سیر۔,"When curdled milk is shaken/churned, butter emerges.","When curdled milk is shaken/churned, butter emerges.",ترینوَ مََوَدیکوَ مسکہ ن سیر۔
+1015,898.0,مݰکیک,"to ask for, to look for, to beg, to summon/call",اوا کیاغ نو مݰکیمان۔,I am not asking for anything.,I am not asking for anything.,اوا کیُاغ نوَ مݰکیمَان۔
+1016,899.0,مکافت,"sudden/unexpected problem, calamity",کیہدی مکا فتروئیتودونیان۔,One encounters so many calamities.,One encounters so many calamities.,کیہَدیَ مکا فتَروئیتوَدونیان۔
+1017,900.0,مگاس,housefly,مگاس گریݰپو ٹ پبونی۔,There are a lot of flies in summer.,There are a lot of flies in summer.,مگاس گریݰپو ٹ پَبونی۔
+1018,900.0,مگاس,housefly,ہےموش تھے جم م گم غریب۔,"That man is good, but he is poor.","That man is good, but (he is) poor.",ہےَموش تھے   جم م گم   غریب۔
+1019,901.0,ملکھون,violet,ملکھون بو سون رغیشٹی بوݯھوݰینی۔,Violets bloom early in the spring.,Violets bloom early in the spring.,ملکھون بو سونَ رغیشٹیَ بوݯھوݰینی۔
+1020,902.0,ملگیری,companion,ملگیری کہ نو استائی غیژیسفارکوریک مش کل۔,"If one doesn't have a companion, it is difficult to travel alone.","If one doesn't have a companion, it is difficult to travel alone.",َ ملگیری کہ نو استائیَ غیژیَسفارَکوریکَ مش کل۔
+1021,903.0,منیک,to accept,مہ لوؤ نو منیتائی۔,S/he didn't accept what I said.,S/he didn't accept what I said.,۱(ََمہ لوؤ نوَ منیتائی۔
+1022,903.0,منیک,to accept,کمروؤ نو منیتائی۔,S/he didn't plaster the room.,S/he didn't plaster the room.,۲(َ کمروؤ نوَ منیتائی۔
+1023,904.0,موٹ و,"dull, blunt",موٹو کتیر کہاکو نو کݰیتائی۔,The dull knife wasn't able to slaughter the hen.,The dull knife wasn't able to slaughter the hen. (Lit. 'did not'),مَوٹوَ   کتیرَ کہاکو نو   کَݰیتائی۔
+1024,905.0,موچی,blacksmith,موچیواژو پاغیاسور۔,The blacksmith has sharpened the adze.,The blacksmith has sharpened the adze.,موچیََواژو پاغیَاسور۔
+1025,907.0,۔ موڑ,lower part,موڑ نو جمیئی شینی۔,The bedding hasn't been spread.,The bedding hasn't been spread.,موڑ نو   جمیئیَ شینی۔
+1026,908.0,موڑی,"down, below",موڑی ن سی ول گنے۔,Go down and keep watch.,Go down and keep watch. (e.g. that no animal runs away; that no stones fall down),موڑی ن سیَ ول   گنے۔
+1027,909.0,موژ,center,ت ݯھو موژ ٹ پبیرائی۔,The bones of the male goat turned out to be full of marrow.,The (bones of the) (male) goat turned out to be full of marrow.,ت ݯھوَ مَوژَ ٹ پََبیرائی۔
+1028,910.0,موژہ,in the middle,موژہ ن شی کیانی بوسان؟,Why are you sitting in the center?,Why are you sitting in the center?,۱(ََ موژہ ن شیَ کیانی بوسان؟
+1029,910.0,موژہ,in the middle,موژہ ا شناریو بوژی گ نور۔,Divide the shared thing among yourselves and take your shares.,Divide the (shared) thing among yourselves and take (your shares).,۲(ََ موژہ ا شناریو بوژی   گ نور۔
+1030,911.0,موش,"man, adult male, husband",جمموش نو چنگیر۔,A good man doesn't tell lies.,A good man doesn't tell lies.,جمَموش نو   چنگیر۔
+1031,913.0,مہمیزیئک,to jump,ہیسمہمیزیئی ژویا پھار ن سائی۔,S/he jumped over the water channel in direction away from speaker.,S/he jumped over the water channel (in direction away from speaker).,ہیسَمہمیزیئیَ ژویا پھار ن سائی۔
+1032,914.0,مخ,nail,مخدارو نوݯوکیتائی۔,The nail did not penetrate the wood.,The nail did not penetrate the wood.,مُخَداروَ نوََݯوکیتائی۔
+1033,915.0,میکی,uncle,مہمیکی مت ژان پالیران۔,My uncle feels much love and sympathy for me.,My uncle feels much love and sympathy for me.,مہَمیکیَ متَ ژان پالیران۔
+1034,916.0,می نو,guest,می نوشانا ن شی اسونی۔,The guests are sitting in the courtyard.,The guests are sitting in the courtyard.,می نوَشاناَ ن شیَ اسونی۔
+1035,917.0,میوہ,fruit,کیہ میوہ دی پوچیشینیا؟,Are any fruits or anything ripe?,Are any fruits or anything ripe?,کیہ میوہ دی پوچیَشینیا؟
+1036,918.0,میہ,"lower back, waist",ہیس میہ ݯھومی کھونگ بیتی کسیران۔,S/he is walking bent over because of a back ache.,S/he is walking bent over because of a back ache.,ہیس میہ ݯھومیَ کھونگَ بیتی   کسیران۔
+1037,919.0,ن نا,mill race,خوروؤ نا ن ݰ پوڑیشیر۔,The mill race is dislodged out of position.,The mill race is dislodged (out of position).,خوروؤ نا ن ݰ پوڑیَشیر۔
+1038,920.0,نابیہیل,disowned,تت تنژاوو نابیہیل اریر۔,The father disowned his son.,The father disowned his son.,تت تنَژاوو نابیہیل اریر۔
+1039,921.0,ناغزی,dirty,زپ ناغزیہونی۔ ݰاؤ ن گ ور۔,The/your clothes have become dirty; wash them quickly.,(The/your) clothes have become dirty; wash them quickly.,زپ ناغزیَہونی۔َݰاؤ ن گ ور۔
+1040,922.0,ناگاہ,"suddenly, unexpectedly",تیزاوے۔ ناگاہ کا گونی۔,Hurry up - someone might come suddenly.,Hurry up - someone might come suddenly.,تیزاوے۔َ ناگاہَ کا گونی۔َ
+1041,923.0,نالائق,incompetent,نالائق روئے تیار کورموتونجیر۔,An incompetent person ruins even a completed piece of work.,An incompetent person ruins (even) a completed piece of work.,نالائق روئے تیارَ کورموَتونجیر۔
+1042,924.0,ناواہڅ,"difficult, inconvenient, dangerous",ناواہڅ ژغائی مو کوسے۔ ٹھور بوس۔,Don't walk in a dangerous place; you will fall down.,Don't walk in a dangerous place; you will fall down.,ناواہڅَ ژغائیَ مو کوسے۔ ٹھور بوس۔
+1043,925.0,نخ,sleeping nook/alcove,یو مونو نخی پارینی۔,In the winter people sleep in the sleeping alcove.,In the winter (people) sleep in the sleeping alcove.,۱(َ یو مونو نخی پارینی۔
+1044,925.0,نخ,sleeping nook/alcove,متار نخہ ن شیاسور۔,The Mehtar is sitting in the bāradarī.,The Mehtar is sitting in the bāradarī.,۲(ََ متار نخہ ن َشَیَاسور۔
+1045,926.0,نخوئے,"chick pea, garbanzo bean",نخوئےدال لیئو ٹ پیر۔,Chick peas increase a person's blood.,Chick peas increase a person's blood.,نخوئےَدال لیئو ٹ پیر۔
+1046,927.0,نرکوکو,"cock, rooster",نرکوکو جم ک رپھیران۔,The cock is crowing lustily.,The cock is crowing lustily.,نرکوکو جم ک رپھیران۔
+1047,928.0,نس,"segment, piece, edge, close vicinity",ویت ھوک چ ھتی نسمہہوستہہوئی۔,The stick broke and a piece came off in my hand.,The stick broke and a piece came off in my hand.,ویت ھوک چ ھتی نسَمہَہوستہَہوئیَ۔
+1048,929.0,نست,previous times,رینی سفو سار نستراہی اریر۔,The dog set off ahead of everyone.,The dog set off ahead of everyone.,۱(ََرینیَ   سفوَ سار نستَراہی اریر۔َ
+1049,929.0,نست,previous times,نستوروئے دی ت ھراراوشونی۔,People of past times too were very shrewd.,People of past times too were very shrewd.,۲(ََ نستوَروئے دی ت ھرارَاوشونی۔
+1050,930.0,ن سیک,"to come out, to leave, go off",تھوئیک ن سیکو ٹ کزرانہوتام۔,"When the gun went off, I was severely startled.","When the gun went off, I was severely startled.",تھوئیک ن سیکو ٹ کَزرانَہوتُام۔
+1051,931.0,ن شیک,to sit,پھیک بیتی ن شیکمہ دش۔,I don't like to sit quietly without speaking.,I don't like to sit quietly (without speaking).,پھیک بیتیَ ن شیکَمہَ دش۔
+1052,932.0,ن ݰ پوڑیک,"to be uprooted, break off",چنار ن ݰپوڑیشیر۔,The chinar has been/is uprooted.,The chinar has been/is uprooted.,۱(َ چنار ن ݰپوڑیَشیر۔
+1053,932.0,ن ݰ پوڑیک,"to be uprooted, break off",دوڑ گانا چنار ن ݰپوڑیتائی۔,In the strong wind the chinar tree was uprooted.,In the strong wind the chinar tree was uprooted.,۲(ََدوڑ گانا   چنار ن ݰپوڑیتائی۔َ
+1054,933.0,ن ݰپیڑیک,"to uproot, pull out",جواریو موژی جوشان ن ݰپیڑے۔,Pull the weeds from the maize field.,Pull the weeds from the maize field.,جواریوَ موژی جوشان ن ݰپیڑے۔
+1055,934.0,نݰک,"beak, bill",کاغ بوغوزو نݰکہ کوریاوائی۔,A crow carried the frog away in its beak.,A crow carried the frog away in its beak.,کاغ بوغوزوَ نݰکہ کوریکاغَبوغوزوَنݰکہَکوریَاوائی۔
+1056,935.0,ن ݰی,"out, outside",ن ݰی ن سے۔ تہ پاشیم۔,"Come out, I will show you.","Come out, I will show you.",ن ݰی ن سے۔ تہ پاشیم۔
+1057,936.0,نغڑا چو,rolling pin,نغڑاچو کورا لکھی اسوس؟,Where have you left/put the rolling pin?,Where have you left/put the rolling pin?,نغڑاچو کورا لکھی اسوس؟
+1058,937.0,نف,navel,نف ݯھومیکوتے کیاغویزی کوئی۔,What acts as a remedy for a painful/protruding navel?,What acts as a remedy for a painful/protruding navel?,نف ݯھومیکوتے کیاغَویزی کوئی۔
+1059,938.0,نفری,"person, individual",پسہ دوری کمانفری۔,How many persons are there in your household?,How many persons are there in your household? (i.e. How many family members do you have?),پَسَہ دوریہَدوریَ کماَنفری۔
+1060,939.0,ن قل,"proverb, saying",کھوارو ن قلدی بو ک ڑوم۔,Khowar proverbs also have very deep meaning.,Khowar proverbs also have very deep meaning.,کھوارو ن قلَدی بو   ک ڑوم۔
+1061,940.0,ن گیک,to wash,زپ ن گیک کیہ گیران۔,It isn't difficult to wash clothes.,It isn't difficult to wash clothes.,زپ ن گیک کیہ گیران۔
+1062,941.0,ن موتی,barefoot,نموتی کوسیکو پونگو ځوخدوئی۔,"If you walk barefoot, thorns will prick your feet.","If (you) walk barefoot, thorns will prick (your) feet.",نموتیَ کوسیکو پونگو ځوخَدوئی۔
+1063,942.0,ن میژ,prayer,ن میژووختݰوئی بیتی شیر۔,The time for prayers is near.,The time for prayers is near.,ن میژوَوختَݰوئی بیتیَ شیر۔
+1064,943.0,نن,mother,نن تن اژیلیوتژان پلیر۔,A mother shows great love and kindness for her children.,A mother shows great love and kindness for her children. (Lit. 'burns her own life'),نن تن اژیلیوتَژان پلیر۔َ
+1065,943.0,نن,mother,نوہ، اوا نو گنی اسوم۔,"No, I haven't bought/taken it.","No, I haven't bought/taken it.",نَوہ، اوا نو   گنی اسوم۔
+1066,944.0,ن و روغی,"in reversed order (backwards, inside-out",چپڑیان ن و روغی موانجے۔,Don't put your shoes on the wrong feet.,Don't put your shoes on the wrong feet.,چپڑیان ن و رَوغیَ موََانجے۔
+1067,945.0,ن وریک,to separate into groups,ن ری کا نو اسونی۔,No one has separated.,No one has separated. (of brothers from a shared paternal home),ن ری کا نو اسونی۔
+1068,946.0,ن وژان,"strange, unknown, unfamiliar",ن وژان موش مہ شاناہائی۔,A strange unknown man came to my courtyard.,A strange (unknown) man came to my courtyard.,ن وژان موشَ مہ شاناََہائی۔
+1069,947.0,نوغ,new,نوغ کا گیتیاسونیا؟,Has anyone new come?,Has anyone new come?,نوغَ کاَ گیتیََاسونیا؟
+1070,948.0,نوغور,fort,نوغور پیڅھونو بیتیشینی۔,The forts have been abandoned.,The forts have been abandoned.,نوغورَ پیڅھونوَ بیتیََشینی۔
+1071,949.0,نوکھی,"small wooden water conduit, drain",نوکھی ساؤزیئی تیاراوے، وناگاہ دوڑ بݰیر۔,"Fix the drain and make it ready, it might suddenly rain hard.","Fix the drain and make it ready, it might suddenly rain hard.",َنوکھیَ ساؤزیئی تیاراوے،َ وناگاہ دوڑَ بݰَیر۔َ
+1072,950.0,ن وما,"later, after some time",ہتیت نوما گونیان۔,They haven't come yet.,They haven't come yet.,۱(ََ ہتیت نوماَ گونیان۔
+1073,950.0,ن وما,"later, after some time",نوما، دار بت درے۔,Not yet - wait for a little while.,Not yet - wait for a little while.,۲(َ نوما،َدار بتَ درے۔
+1074,952.0,نوئیک,"to appear, be visible",نوغ نونوئیتائی۔,The new moon did not appear/has not appeared.,The new moon did not appear/has not appeared.,نوغ نوَنوئیتائی۔
+1075,953.0,ن ویریک,to sort,پولی ائی کونان ن ویریتام۔,I separated out the rotten eggs.,I separated out the rotten eggs.,پولی ائی کََوَنان ن ویریَتُام۔
+1076,954.0,ن ویشیک,to write,ن ویشیک تیز نو بوئی۔,Writing cannot be done quickly.,Writing cannot be done quickly.,ن ویشیک تیز نو بوئی۔
+1077,955.0,نیزیک,to take out,چاقوؤ یینیزیتائی۔,S/he took out the knife.,S/he took out the knife.,چاقوؤ ییََنیزیتائی۔
+1078,956.0,نیوہ,nine,نیوہ ژون اشٹوک کونیان۔,Nine people are playing/dancing.,Nine people are playing/dancing.,نیوہَ ژون اشٹوک کونیان۔َ
+1079,957.0,نیئک,alternate form of,نیزیک تن ہردیو لوؤمہ گونا یی نیتائی۔,S/he disclosed to me what was in her/his heart.,S/he disclosed to me what was in her/his heart.,نیزیک)   تنَ ہردیو لوؤَمہ گوناَ یی نیتائی۔
+1080,958.0,و واژ,adze,واژ موٹو بیتی شیر۔ پاغی انگیے۔,The adze has become dull - go sharpen it.,The adze has become dull - go sharpen it.,واژَ موٹو بیتیَ شیر۔ پاغی انگیے۔
+1081,959.0,واغ,"price, rate",ہیہ کتابو واغکندوری؟,What is the price of this book?,What is the price of this book?,ہیہ کتابو واغَکندوری؟
+1082,960.0,واؤ,"old woman, grandmother",واؤ ݰپیک ژیبیکونوبویان۔,The old woman can't eat because of having no teeth.,The old woman can't eat (because of having no teeth).,واؤَ ݰپیکَ ژیبیکوبیکوَنوَبویان۔
+1083,961.0,ورا زن,wing,بوئیکوورا زن چھیتی شیر۔,The bird's wing is broken.,The bird's wing is broken.,بوئیکوَورا زن چھیتیَ شیر۔
+1084,962.0,ورازنی,pillow,ورازنی پستی اریر۔,The pillow was too low.,The pillow was too low (i.e. thin).,ورازنیَ پستیَ اریر۔
+1085,963.0,ورانگ,,پژالو کریم تو ورانگشیر۔,The shepherd has a skin cloak on his back.,The shepherd has a skin cloak on his back.,پژالو کریم توَ ورانگَشیر۔
+1086,964.0,وریݱن و,garlic,وریݱنو صحتو بچے جم بیرائی۔,They say garlic is good for the health.,(They say) garlic is good for the health.,وریݱنوَ صحتوَ بچے   جم بیرائی۔
+1087,965.0,ورینځ,"sharp, piercing pain in chest or back",ورینځ ݯوکیشیر۔,I have a sharp pain in my chest.,I have a sharp pain in my chest.,َورینځ ݯوکیََشیر۔
+1088,966.0,وقھیک,to bark,رینی وقھیران۔,The dog is barking.,The dog is barking.,رینیَ وقھیران۔
+1089,968.0,ووری,fragrance,گمبوریوووری کھوٹ اریر۔,The fragrance of the flowers intoxicated someone.,The fragrance of the flowers intoxicated (someone).,گمبوریوَووری کھوٹ اریر۔
+1090,969.0,وو شن,broom made of twigs,وو شن کوئی بغائی۔,The broom is lost somewhere.,The broom is lost somewhere.,۱(ََوو شن   کوئی بغائی۔
+1091,969.0,وو شن,broom made of twigs,وو شون کوئی بغائی؟,Where did the broom go?,Where did the broom go? (i.e. What happened to the broom?),۲(ََوو شون   کوئی بغائی؟َ
+1092,969.0,وو شن,broom made of twigs,وولٹی دوروووݰکیبیمان۔,I am going toward my home.,I am going toward (my) home.,وولٹَیَ)   دوروَووݰکیََبیمان۔
+1093,969.0,وو شن,broom made of twigs,سوݰکی کی وولٹی راہی ا رو؟,In which direction have you set out?,In which direction have you set out? (i.e. in which direction are you going?),سوݰکَیَ    کیَ وولٹیَ راہی ا رو؟
+1094,972.0,ویرک ھو,lamb homesi,ہورو ہردی پ ھت بیکو دورو ت کیڑی جمیژی ویرکھواریر۔,On feeling homesick s/he went home. The sheep/ewe gave birth to twin lambs.,On feeling homesick s/he went home. The sheep/ewe gave birth to twin lambs.,ہوروَ ہردی پ ھت بیکوَ دورو ت  کیڑی جمیژی ویرکھوَاریر۔
+1095,974.0,ویز,gunpowder,ہتے ژغا بغاوا؟ ویزمہ سومشیر، موکہ نیکی۔,"Did you go to that place? I have gunpowder, but no shot.","Did you go to that place? I have gunpowder, but no shot.",َ ہتےَ ژغاَ بغاوا؟َ)۱( َویزَمہ سومَشیر،َ موکہ نیکی۔َ)۱(   (1)
+1096,974.0,ویز,gunpowder,ہتےموش کیہ لو پرائی؟,2 What did that man say?,(2) What did that man say?,َ ہتےَموش کیہ لوَ پرائی؟َ)۲(
+1097,974.0,ویز,gunpowder,ہےموش تن دݰ منوتےویز پرائی۔,That man gave poison to his enemy.,That man gave poison to his enemy.,۲(ََہےَموش تنَ دَُݰُ منوتےَویز پرائی۔
+1098,979.0,ژورو کیہ وتویݰیسان؟ ہسے,,ہسےمہ کیہ نو بوئی۔,S/he is no relation to me.,S/he is no relation to me.,ہسےَمہ کیہ نو بوئی۔
+1099,980.0,ہش,"awareness, consciousness",زا روؤ ہش نو تروران۔,The old person's mind/memory is not working well.,The old person's mind/memory is not working well.,زا روؤَ ہش نو تروران۔
+1100,981.0,ہݰ,"like that, such, in that way",ہݰ لومو دیت۔,Don't say such things.,Don't say such things.,ہݰ لوَموَ دیت۔َ
+1101,982.0,ہلبیک,"to stay, live",اوا پشاورا ہل بومان۔,I live in Peshawar.,I live in Peshawar.,اوا پشاوراَ ہل بومان۔
+1102,983.0,ہل مست,lightning strike/bolt,ہل مستزوما خومیتائی۔,Lightning struck on the mountain.,Lightning struck on the mountain.,ہل مستَزوما خومیتائی۔
+1103,984.0,ہمال,equinox,بو سونو ہمال اکیسمارچہ ت رور۔,The spring equinox comes on March 21.,The spring equinox comes on March 21.,بو سونوَ ہمالَ اکیسَمارچہ ت رور۔
+1104,985.0,ہموݰ,"like this, in this way",ہموݰ لو کا نو دیتی اسور۔,No one has said anything like this.,No one has said anything like this.,۱(ََ ہموݰ لو کاَ نو دیتیَ اسور۔
+1105,985.0,ہموݰ,"like this, in this way",ہموݰ کوری ضائعمو کو۔,Don't waste it like this!,Don't waste it like this!,۲(ََ ہموݰ کوری ضائعَمو کوَ۔َ
+1106,986.0,ہمونی,"this much , by now",ہمونی پائسہ مت څت نو بونی۔,This much money will not be enough for me.,This much money will not be enough for me. (quantity),۱(ََ ہمونی پائسہَ مت   څت نوَ بونی۔
+1107,986.0,ہمونی,"this much , by now",ہسے ہمونی تندورا توریتائی۔,By now s/he has reached his/her home.,By now s/he has reached his/her home. (time),۲(ََ ہسےَ ہمونی تنَدورا توریتائی۔
+1108,987.0,ہمی,these,ہمی روئے کیانی بونیان؟,What are these people doing!?,What are these people doing!? (i.e. How are they behaving?),۱(ََ ہمیَ روئے کیانیََ بونیان؟َ
+1109,987.0,ہمی,these,ہمی لوان خور کورا بی مودیت۔,Don't go and say these things anywhere else.,Don't go and say these things anywhere else.,۲(ََ ہمیَ لوان   خور کورا بیَ موَدیت۔َ
+1110,988.0,ہمیت,these,ہمیت نو ن شینیان۔,They these people are not going to sit.,They (these people) are not going to sit. (i.e. they don't want to stay; they want to leave),۱(ََ ہمیت نوَ ن شینیان۔
+1111,988.0,ہمیت,these,ہمیتمہ کورما نوہانی۔,"These things weren't useful for me for example, if I want to return them to a shop.","These (things) weren't useful for me (for example, if I want to return them to a shop).",۲(ََ ہمیتَمہَ کورما نوَہانی۔َ
+1112,989.0,ہمیش,always,ہیس ہمیش چنگیر۔,S/he always tells lies.,S/he always tells lies.,ہیسَ ہمیش   چنگیر۔
+1113,990.0,ہ نون,today,ہنونمینو کا نیکی۔,There are no guests today.,There are no guests today.,ہنونَمینو کاَ نیکی۔
+1114,991.0,ہواز,"voice, sound",ہوازمہ کارا نو پرائی۔,I didn't hear the sound/voice.,I didn't hear the sound/voice.,ہوازَمہ کارا نو پرائی۔
+1115,992.0,ہوریک,to open,اوا دواہتو ہوریتام۔,I opened the door.,I opened the door.,اواَ دواہتوَ ہوریتُام۔
+1116,993.0,ہوست,hand,ہوستو پونج چموٹ بونی۔,A hand has five fingers.,A hand has five fingers. (There are five fingers on a hand.),ہوستو پونج   چموٹ بونی۔
+1117,994.0,ہوݰ کوریک,"to recognize, understand",اوا مینوؤ ہوݰ نواریتام۔,I didn't recognize the guest.,I didn't recognize the guest.,اواَ مینوؤ ہوݰ نوَاواَمینوؤَہوݰَنوَاریتَاریتام۔
+1118,995.0,ہون,flood,ہون گیتی سینوبوتیتائی۔,A flood came and blocked the river.,A flood came and blocked the river.,ہونَ گیتی سینوہونَگیتیَسینوَبوتیتائی۔َ
+1119,996.0,ہیم,snow,ݯھیترارا یومونو ہیمکوئی۔,In Chitral it snows in winter.,In Chitral it snows in winter.,ݯھیترارا یومونو ہیمݯھیتراراَیومونوَہیمَکوئی۔
+1120,997.0,ہیہ,this,ہیہ ریڈیو جازیر بیتیشیر۔,This radio is out of order/not working/broken.,This radio is out of order/not working/broken.,ہیہ ریڈیو جازیرَ بیتیَشیر۔
+1121,998.0,ہے,that,تہ کارا پرایا، ہےہےلو؟ لو؟,Have you heard about it - that matter?,Have you heard about it - that matter?,تہَ کارا پرایاَ ، ہےَہےَلو؟َلو؟
+1122,999.0,ہیس,"he, she, it",ہیس تہخوشا؟,Do you like him/her/it?,Do you like him/her/it?,ہیس تہَخوشا؟
+1123,1000.0,ی یار,"friend, comrade, companion, helper, mate, wife",یار جم کہ اوشوئی زندگیومزا بوئی۔,"If one has a good companion/wife, life is enjoyable.","If one has a good companion/wife, life is enjoyable.",یار   جم کہ اوشوئیَ   زندگیوَمزا بوئی۔
+1124,1001.0,یکشنبہ,Sunday,یکشنبینسرکاری چٹی بوئی۔,There is a government holiday on Sunday.,There is a government holiday on Sunday.,یکشنبینَسرکاری   چٹیَ بوئی۔
+1125,1002.0,یو,down here,یو گیے۔,Come down here.,Come down here.,یو گیے۔
+1126,1003.0,یو دور,clear sky,سوت بس بوݰی تھے یو دورہوئی۔,"After raining for seven days, then the sky cleared.","After raining for seven days, then the sky cleared.",سوت بس بوݰی تھےَ یو دََوَرَہوئی۔
+1127,1004.0,یور,sun,یور کھوٹی بغائی۔,The sun went into the clouds.,The sun went into the clouds.,یور کھوٹیَ بغائی۔
+1128,1006.0,یو مون,winter,یومونوت امبوہدار حا جت۔ مہسار پائسہوام گنی ای یورانہوئی۔,It has been a year since you/someone took the loan from A lot of wood is needed for winter. me.,It has been a year since you/someone took the loan from A lot of wood is needed for winter. me.,یومونوت امبوہَدار حا جت۔    مہَسار پائسہَوام   گنی ای یورانَہوئی۔
+1129,1008.0,یو رو,blood vessel,ییگیے۔ یو روہوستوسورتو نایونیان۔,Come up here toward speaker. Blood vessels are visible on the top of the hand.,Come up here (toward speaker). Blood vessels are visible on the top of the hand.,ییََگیے۔  یو روَہوستوَسورتو نُایونیان۔
+1130,1009.0,یوز,ice,یوزہ ا و شوپیتام۔,I slipped on the ice.,I slipped on the ice.,یوزہ ا و شوپیَتام۔

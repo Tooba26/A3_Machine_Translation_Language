@@ -1,0 +1,17 @@
+2026-11-29 23:48:07.308871: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-11-29 23:48:15.584329: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\acer\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\models\m2m_100\modeling_m2m_100.py:551: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at ..\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:263.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+zero-shot  valid loss 7.228 chrF++ 8.15 BLEU 0.06
+C:\Users\acer\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\modeling_utils.py:2810: UserWarning: Moving the following attributes in the config to the generation config: {'max_length': 200}. You are seeing this warning because you've set generation parameters in the model config, as opposed to in the generation config.
+  warnings.warn(
+epoch  1 | train 4.082 | valid loss 3.755 (ppl 42.7) chrF++ 10.63 BLEU 0.52 *
+epoch  2 | train 3.045 | valid loss 3.323 (ppl 27.7) chrF++ 14.33 BLEU 0.55 *
+epoch  3 | train 2.345 | valid loss 3.069 (ppl 21.5) chrF++ 17.53 BLEU 0.91 *
+epoch  4 | train 1.783 | valid loss 3.031 (ppl 20.7) chrF++ 18.32 BLEU 1.68 *
+epoch  5 | train 1.327 | valid loss 2.934 (ppl 18.8) chrF++ 20.22 BLEU 2.44 *
+epoch  6 | train 0.983 | valid loss 2.945 (ppl 19.0) chrF++ 20.43 BLEU 1.46 *
+epoch  7 | train 0.694 | valid loss 2.944 (ppl 19.0) chrF++ 19.24 BLEU 2.25
+epoch  8 | train 0.495 | valid loss 2.999 (ppl 20.1) chrF++ 21.48 BLEU 2.79 *
+epoch  9 | train 0.354 | valid loss 3.059 (ppl 21.3) chrF++ 22.72 BLEU 2.45 *
+epoch 10 | train 0.262 | valid loss 3.090 (ppl 22.0) chrF++ 23.11 BLEU 2.76 *

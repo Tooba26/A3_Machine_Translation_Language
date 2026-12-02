@@ -1,0 +1,69 @@
+{
+  "source": "A_Digital_Khowar-English_Dictionary_with_Audio-first_edition.docx",
+  "lexicon_entries": 1009,
+  "lexicon_with_pos": 1007,
+  "pos_distribution": {
+    "n": 578,
+    "adj": 162,
+    "vt": 114,
+    "vi": 78,
+    "adv": 34,
+    "adj, n": 11,
+    "pron": 9,
+    "adj, adv": 4,
+    "adv, adj": 4,
+    "adv, n": 3,
+    "n, adj": 3,
+    "adj, pron": 2,
+    "conj": 2,
+    "n, adv": 2,
+    "unknown": 2,
+    "pron, adj": 1
+  },
+  "example_sentences_parsed": 1263,
+  "example_sentences_kept": 1130,
+  "example_sentences_dropped_by_filters": 133,
+  "parallel_pairs_total": 2294,
+  "parallel_pairs_by_type": {
+    "lexicon": 1165,
+    "sentence": 1129
+  },
+  "split_sizes": {
+    "train": 2059,
+    "valid": 128,
+    "test": 107
+  },
+  "sentence_split_sizes": {
+    "train": 894,
+    "valid": 128,
+    "test": 107
+  },
+  "sentence_length_tokens": {
+    "khowar": {
+      "mean": 4.32,
+      "median": 4.0,
+      "max": 13
+    },
+    "english": {
+      "mean": 7.49,
+      "median": 7.0,
+      "max": 24
+    }
+  },
+  "vocabulary_size_words": {
+    "khowar": 3034,
+    "english": 3458
+  },
+  "khowar_diacritic_noise_ratio": 0.0,
+  "has_romanization": true,
+  "has_pos": true,
+  "v1": {
+    "rows": 1485,
+    "rows_with_missing_value": 8,
+    "duplicate_rows": 0,
+    "english_truncated_sentences": 463,
+    "khowar_diacritic_noise_ratio": 0.1169,
+    "has_romanization": false,
+    "has_pos": false
+  }
+}

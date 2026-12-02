@@ -1,0 +1,79 @@
+{
+  "test_sentences": 107,
+  "models": {
+    "general": {
+      "params_m": 5.52,
+      "best_epoch": 14,
+      "epochs_run": 29,
+      "train_time_s": 184.4,
+      "s_per_epoch": 6.33,
+      "train_loss": 1.386,
+      "train_ppl": 4.0,
+      "valid_loss": 5.252,
+      "valid_ppl": 190.97,
+      "greedy": {
+        "bleu": 0.58,
+        "chrf++": 9.67,
+        "ms_per_sentence": 111.6
+      },
+      "beam": {
+        "bleu": 0.6,
+        "chrf++": 9.13,
+        "ms_per_sentence": 159.0
+      }
+    },
+    "multiplicative": {
+      "params_m": 5.56,
+      "best_epoch": 15,
+      "epochs_run": 30,
+      "train_time_s": 213.4,
+      "s_per_epoch": 7.08,
+      "train_loss": 1.217,
+      "train_ppl": 3.38,
+      "valid_loss": 5.199,
+      "valid_ppl": 181.07,
+      "greedy": {
+        "bleu": 0.68,
+        "chrf++": 10.06,
+        "ms_per_sentence": 134.5
+      },
+      "beam": {
+        "bleu": 0.7,
+        "chrf++": 9.16,
+        "ms_per_sentence": 188.3
+      }
+    },
+    "additive": {
+      "params_m": 5.59,
+      "best_epoch": 13,
+      "epochs_run": 28,
+      "train_time_s": 216.5,
+      "s_per_epoch": 7.7,
+      "train_loss": 1.481,
+      "train_ppl": 4.4,
+      "valid_loss": 5.191,
+      "valid_ppl": 179.65,
+      "greedy": {
+        "bleu": 0.48,
+        "chrf++": 8.93,
+        "ms_per_sentence": 151.1
+      },
+      "beam": {
+        "bleu": 0.56,
+        "chrf++": 8.32,
+        "ms_per_sentence": 180.1
+      }
+    }
+  },
+  "baselines": {
+    "retrieval": {
+      "bleu": 0.96,
+      "chrf++": 13.73
+    },
+    "lexicon": {
+      "bleu": 1.95,
+      "chrf++": 15.01
+    }
+  },
+  "attention_example": "The boys are swimming in the pond."
+}

@@ -1,0 +1,342 @@
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 5.061 (ppl  157.82) | valid 5.267 (ppl  193.78) *
+epoch   2 | train 4.646 (ppl  104.12) | valid 5.058 (ppl  157.20) *
+epoch   3 | train 4.173 (ppl   64.92) | valid 4.876 (ppl  131.06) *
+epoch   4 | train 3.762 (ppl   43.02) | valid 4.792 (ppl  120.53) *
+epoch   5 | train 3.393 (ppl   29.74) | valid 4.675 (ppl  107.28) *
+epoch   6 | train 3.026 (ppl   20.62) | valid 4.632 (ppl  102.70) *
+epoch   7 | train 2.677 (ppl   14.54) | valid 4.562 (ppl   95.74) *
+epoch   9 | train 2.046 (ppl    7.74) | valid 4.517 (ppl   91.60) *
+epoch  10 | train 1.752 (ppl    5.77) | valid 4.507 (ppl   90.64) *
+epoch  11 | train 1.501 (ppl    4.49) | valid 4.490 (ppl   89.15) *
+epoch  15 | train 0.685 (ppl    1.98) | valid 4.510 (ppl   90.95)
+epoch  20 | train 0.238 (ppl    1.27) | valid 4.614 (ppl  100.89)
+epoch  25 | train 0.118 (ppl    1.12) | valid 4.652 (ppl  104.83)
+early stop at epoch 26
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.1, 'lr': 0.0003, 'valid_ppl': 89.15, 'valid_chrf++': 10.02, 'best_epoch': 11}
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 5.030 (ppl  152.87) | valid 5.248 (ppl  190.25) *
+epoch   2 | train 4.671 (ppl  106.77) | valid 5.050 (ppl  155.98) *
+epoch   3 | train 4.068 (ppl   58.42) | valid 4.757 (ppl  116.39) *
+epoch   4 | train 3.541 (ppl   34.49) | valid 4.712 (ppl  111.31) *
+epoch   5 | train 2.999 (ppl   20.06) | valid 4.604 (ppl   99.83) *
+epoch  10 | train 1.043 (ppl    2.84) | valid 5.073 (ppl  159.59)
+epoch  15 | train 0.252 (ppl    1.29) | valid 5.397 (ppl  220.65)
+epoch  20 | train 0.098 (ppl    1.10) | valid 5.511 (ppl  247.37)
+early stop at epoch 20
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.1, 'lr': 0.001, 'valid_ppl': 99.83, 'valid_chrf++': 7.15, 'best_epoch': 5}
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 5.416 (ppl  224.90) | valid 5.515 (ppl  248.33) *
+epoch   2 | train 5.033 (ppl  153.35) | valid 5.255 (ppl  191.50) *
+epoch   3 | train 4.860 (ppl  129.02) | valid 5.160 (ppl  174.09) *
+epoch   4 | train 4.720 (ppl  112.15) | valid 5.096 (ppl  163.35) *
+epoch   5 | train 4.564 (ppl   95.94) | valid 5.000 (ppl  148.41) *
+epoch   6 | train 4.429 (ppl   83.83) | valid 4.973 (ppl  144.39) *
+epoch   7 | train 4.264 (ppl   71.07) | valid 4.886 (ppl  132.42) *
+epoch   8 | train 4.124 (ppl   61.81) | valid 4.885 (ppl  132.35) *
+epoch   9 | train 3.939 (ppl   51.35) | valid 4.796 (ppl  120.97) *
+epoch  10 | train 3.813 (ppl   45.28) | valid 4.778 (ppl  118.88) *
+epoch  11 | train 3.646 (ppl   38.33) | valid 4.724 (ppl  112.60) *
+epoch  12 | train 3.504 (ppl   33.24) | valid 4.716 (ppl  111.72) *
+epoch  13 | train 3.352 (ppl   28.57) | valid 4.680 (ppl  107.73) *
+epoch  14 | train 3.221 (ppl   25.07) | valid 4.644 (ppl  104.00) *
+epoch  15 | train 3.089 (ppl   21.96) | valid 4.646 (ppl  104.17)
+epoch  16 | train 2.946 (ppl   19.03) | valid 4.574 (ppl   96.93) *
+epoch  19 | train 2.521 (ppl   12.44) | valid 4.562 (ppl   95.73) *
+epoch  20 | train 2.405 (ppl   11.07) | valid 4.623 (ppl  101.80)
+epoch  21 | train 2.247 (ppl    9.46) | valid 4.526 (ppl   92.43) *
+epoch  25 | train 1.770 (ppl    5.87) | valid 4.562 (ppl   95.80)
+epoch  30 | train 1.344 (ppl    3.83) | valid 4.622 (ppl  101.65)
+epoch  35 | train 1.125 (ppl    3.08) | valid 4.668 (ppl  106.52)
+early stop at epoch 36
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.3, 'lr': 0.0003, 'valid_ppl': 92.43, 'valid_chrf++': 8.49, 'best_epoch': 21}
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 5.225 (ppl  185.95) | valid 5.475 (ppl  238.75) *
+epoch   2 | train 4.984 (ppl  146.08) | valid 5.184 (ppl  178.48) *
+epoch   3 | train 4.854 (ppl  128.20) | valid 5.172 (ppl  176.28) *
+epoch   5 | train 4.743 (ppl  114.76) | valid 5.084 (ppl  161.42) *
+epoch   6 | train 4.688 (ppl  108.65) | valid 5.054 (ppl  156.65) *
+epoch   7 | train 4.623 (ppl  101.81) | valid 4.995 (ppl  147.69) *
+epoch   8 | train 4.546 (ppl   94.30) | valid 4.927 (ppl  138.00) *
+epoch  10 | train 4.420 (ppl   83.11) | valid 4.897 (ppl  133.83) *
+epoch  12 | train 4.261 (ppl   70.90) | valid 4.848 (ppl  127.48) *
+epoch  13 | train 4.219 (ppl   67.99) | valid 4.814 (ppl  123.17) *
+epoch  14 | train 4.172 (ppl   64.81) | valid 4.811 (ppl  122.85) *
+epoch  15 | train 4.099 (ppl   60.28) | valid 4.800 (ppl  121.51) *
+epoch  16 | train 4.054 (ppl   57.64) | valid 4.735 (ppl  113.87) *
+epoch  20 | train 3.865 (ppl   47.70) | valid 4.829 (ppl  125.12)
+epoch  25 | train 3.606 (ppl   36.81) | valid 4.832 (ppl  125.50)
+epoch  30 | train 3.420 (ppl   30.56) | valid 4.843 (ppl  126.85)
+early stop at epoch 31
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.3, 'lr': 0.001, 'valid_ppl': 113.87, 'valid_chrf++': 6.7, 'best_epoch': 16}
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 5.031 (ppl  153.06) | valid 5.275 (ppl  195.39) *
+epoch   2 | train 4.580 (ppl   97.55) | valid 5.039 (ppl  154.31) *
+epoch   3 | train 4.124 (ppl   61.79) | valid 4.886 (ppl  132.43) *
+epoch   4 | train 3.729 (ppl   41.63) | valid 4.756 (ppl  116.28) *
+epoch   5 | train 3.334 (ppl   28.04) | valid 4.666 (ppl  106.28) *
+epoch   6 | train 2.963 (ppl   19.35) | valid 4.600 (ppl   99.48) *
+epoch   7 | train 2.604 (ppl   13.51) | valid 4.596 (ppl   99.08) *
+epoch   8 | train 2.270 (ppl    9.68) | valid 4.532 (ppl   92.92) *
+epoch   9 | train 1.972 (ppl    7.18) | valid 4.478 (ppl   88.07) *
+epoch  10 | train 1.675 (ppl    5.34) | valid 4.473 (ppl   87.59) *
+epoch  11 | train 1.410 (ppl    4.10) | valid 4.463 (ppl   86.77) *
+epoch  15 | train 0.607 (ppl    1.84) | valid 4.529 (ppl   92.64)
+epoch  20 | train 0.196 (ppl    1.22) | valid 4.648 (ppl  104.34)
+epoch  25 | train 0.096 (ppl    1.10) | valid 4.703 (ppl  110.29)
+early stop at epoch 26
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.1, 'lr': 0.0003, 'valid_ppl': 86.77, 'valid_chrf++': 10.27, 'best_epoch': 11}
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 4.978 (ppl  145.15) | valid 5.207 (ppl  182.51) *
+epoch   2 | train 4.711 (ppl  111.14) | valid 5.065 (ppl  158.32) *
+epoch   3 | train 4.195 (ppl   66.32) | valid 4.779 (ppl  119.02) *
+epoch   4 | train 3.669 (ppl   39.23) | valid 4.704 (ppl  110.40) *
+epoch   5 | train 3.117 (ppl   22.58) | valid 4.595 (ppl   99.01) *
+epoch   6 | train 2.583 (ppl   13.24) | valid 4.528 (ppl   92.57) *
+epoch  10 | train 0.907 (ppl    2.48) | valid 4.914 (ppl  136.14)
+epoch  15 | train 0.153 (ppl    1.16) | valid 5.235 (ppl  187.70)
+epoch  20 | train 0.067 (ppl    1.07) | valid 5.336 (ppl  207.72)
+early stop at epoch 21
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.1, 'lr': 0.001, 'valid_ppl': 92.57, 'valid_chrf++': 7.66, 'best_epoch': 6}
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 5.414 (ppl  224.44) | valid 5.518 (ppl  249.08) *
+epoch   2 | train 5.085 (ppl  161.59) | valid 5.261 (ppl  192.61) *
+epoch   3 | train 4.857 (ppl  128.63) | valid 5.163 (ppl  174.66) *
+epoch   4 | train 4.705 (ppl  110.45) | valid 5.049 (ppl  155.93) *
+epoch   5 | train 4.556 (ppl   95.24) | valid 5.011 (ppl  150.12) *
+epoch   6 | train 4.407 (ppl   82.04) | valid 4.972 (ppl  144.27) *
+epoch   7 | train 4.224 (ppl   68.30) | valid 4.900 (ppl  134.29) *
+epoch   8 | train 4.082 (ppl   59.28) | valid 4.854 (ppl  128.28) *
+epoch   9 | train 3.906 (ppl   49.71) | valid 4.804 (ppl  121.98) *
+epoch  10 | train 3.748 (ppl   42.43) | valid 4.759 (ppl  116.61) *
+epoch  11 | train 3.621 (ppl   37.36) | valid 4.742 (ppl  114.68) *
+epoch  12 | train 3.486 (ppl   32.66) | valid 4.709 (ppl  110.99) *
+epoch  13 | train 3.318 (ppl   27.62) | valid 4.638 (ppl  103.34) *
+epoch  15 | train 3.004 (ppl   20.17) | valid 4.576 (ppl   97.13) *
+epoch  19 | train 2.469 (ppl   11.81) | valid 4.567 (ppl   96.21) *
+epoch  20 | train 2.341 (ppl   10.39) | valid 4.594 (ppl   98.86)
+epoch  21 | train 2.218 (ppl    9.19) | valid 4.549 (ppl   94.53) *
+epoch  25 | train 1.725 (ppl    5.61) | valid 4.578 (ppl   97.30)
+epoch  30 | train 1.294 (ppl    3.65) | valid 4.605 (ppl  100.03)
+epoch  35 | train 1.078 (ppl    2.94) | valid 4.660 (ppl  105.67)
+early stop at epoch 36
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.3, 'lr': 0.0003, 'valid_ppl': 94.53, 'valid_chrf++': 9.35, 'best_epoch': 21}
+
+=== general attention | 3.47M parameters ===
+epoch   1 | train 5.262 (ppl  192.85) | valid 5.486 (ppl  241.17) *
+epoch   2 | train 4.943 (ppl  140.19) | valid 5.165 (ppl  175.12) *
+epoch   4 | train 4.750 (ppl  115.56) | valid 5.078 (ppl  160.39) *
+epoch   5 | train 4.696 (ppl  109.54) | valid 5.074 (ppl  159.82) *
+epoch   6 | train 4.652 (ppl  104.80) | valid 5.035 (ppl  153.70) *
+epoch   7 | train 4.607 (ppl  100.22) | valid 4.994 (ppl  147.55) *
+epoch   8 | train 4.523 (ppl   92.12) | valid 4.964 (ppl  143.10) *
+epoch   9 | train 4.451 (ppl   85.72) | valid 4.956 (ppl  142.07) *
+epoch  10 | train 4.406 (ppl   81.98) | valid 4.944 (ppl  140.34) *
+epoch  11 | train 4.328 (ppl   75.78) | valid 4.879 (ppl  131.45) *
+epoch  13 | train 4.222 (ppl   68.16) | valid 4.862 (ppl  129.29) *
+epoch  15 | train 4.107 (ppl   60.74) | valid 4.910 (ppl  135.59)
+epoch  19 | train 3.851 (ppl   47.06) | valid 4.835 (ppl  125.87) *
+epoch  20 | train 3.806 (ppl   44.98) | valid 4.950 (ppl  141.22)
+epoch  25 | train 3.542 (ppl   34.55) | valid 4.959 (ppl  142.46)
+epoch  30 | train 3.281 (ppl   26.59) | valid 5.016 (ppl  150.84)
+early stop at epoch 34
+SWEEP {'layers': 2, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.3, 'lr': 0.001, 'valid_ppl': 125.87, 'valid_chrf++': 6.98, 'best_epoch': 19}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.166 (ppl  175.21) | valid 5.433 (ppl  228.90) *
+epoch   2 | train 4.850 (ppl  127.79) | valid 5.148 (ppl  172.03) *
+epoch   3 | train 4.583 (ppl   97.82) | valid 5.021 (ppl  151.50) *
+epoch   4 | train 4.286 (ppl   72.69) | valid 4.952 (ppl  141.47) *
+epoch   5 | train 3.944 (ppl   51.63) | valid 4.831 (ppl  125.30) *
+epoch   6 | train 3.620 (ppl   37.35) | valid 4.689 (ppl  108.75) *
+epoch   7 | train 3.300 (ppl   27.11) | valid 4.636 (ppl  103.09) *
+epoch   8 | train 2.987 (ppl   19.83) | valid 4.596 (ppl   99.09) *
+epoch   9 | train 2.731 (ppl   15.34) | valid 4.539 (ppl   93.64) *
+epoch  10 | train 2.439 (ppl   11.47) | valid 4.507 (ppl   90.64) *
+epoch  13 | train 1.707 (ppl    5.51) | valid 4.489 (ppl   89.03) *
+epoch  15 | train 1.277 (ppl    3.59) | valid 4.584 (ppl   97.93)
+epoch  20 | train 0.501 (ppl    1.65) | valid 4.647 (ppl  104.23)
+epoch  25 | train 0.246 (ppl    1.28) | valid 4.699 (ppl  109.78)
+early stop at epoch 28
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.1, 'lr': 0.0003, 'valid_ppl': 89.03, 'valid_chrf++': 10.96, 'best_epoch': 13}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.376 (ppl  216.11) | valid 5.545 (ppl  255.96) *
+epoch   2 | train 5.337 (ppl  207.99) | valid 5.542 (ppl  255.22) *
+epoch   3 | train 5.328 (ppl  205.98) | valid 5.514 (ppl  248.08) *
+epoch   4 | train 5.263 (ppl  193.15) | valid 5.480 (ppl  239.87) *
+epoch   5 | train 5.319 (ppl  204.23) | valid 5.528 (ppl  251.54)
+epoch  10 | train 5.308 (ppl  201.95) | valid 5.526 (ppl  251.17)
+epoch  15 | train 5.667 (ppl  289.08) | valid 5.988 (ppl  398.53)
+early stop at epoch 19
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.1, 'lr': 0.001, 'valid_ppl': 239.87, 'valid_chrf++': 0.0, 'best_epoch': 4}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.422 (ppl  226.27) | valid 5.561 (ppl  260.16) *
+epoch   2 | train 5.342 (ppl  209.01) | valid 5.509 (ppl  246.82) *
+epoch   3 | train 5.050 (ppl  156.08) | valid 5.269 (ppl  194.14) *
+epoch   4 | train 5.004 (ppl  148.97) | valid 5.204 (ppl  181.93) *
+epoch   5 | train 4.872 (ppl  130.56) | valid 5.167 (ppl  175.45) *
+epoch   6 | train 4.786 (ppl  119.77) | valid 5.140 (ppl  170.69) *
+epoch   7 | train 4.672 (ppl  106.95) | valid 5.068 (ppl  158.79) *
+epoch   8 | train 4.599 (ppl   99.41) | valid 5.030 (ppl  152.98) *
+epoch   9 | train 4.525 (ppl   92.30) | valid 5.016 (ppl  150.75) *
+epoch  10 | train 4.443 (ppl   85.07) | valid 5.007 (ppl  149.44) *
+epoch  11 | train 4.361 (ppl   78.32) | valid 4.992 (ppl  147.23) *
+epoch  12 | train 4.270 (ppl   71.53) | valid 4.961 (ppl  142.70) *
+epoch  13 | train 4.169 (ppl   64.68) | valid 4.904 (ppl  134.87) *
+epoch  15 | train 4.003 (ppl   54.75) | valid 4.920 (ppl  137.03)
+epoch  16 | train 3.903 (ppl   49.56) | valid 4.889 (ppl  132.88) *
+epoch  17 | train 3.801 (ppl   44.77) | valid 4.874 (ppl  130.82) *
+epoch  18 | train 3.717 (ppl   41.13) | valid 4.870 (ppl  130.38) *
+epoch  19 | train 3.618 (ppl   37.27) | valid 4.855 (ppl  128.42) *
+epoch  20 | train 3.525 (ppl   33.95) | valid 4.811 (ppl  122.83) *
+epoch  22 | train 3.328 (ppl   27.87) | valid 4.788 (ppl  120.12) *
+epoch  25 | train 3.080 (ppl   21.75) | valid 4.842 (ppl  126.70)
+epoch  27 | train 2.909 (ppl   18.34) | valid 4.779 (ppl  119.02) *
+epoch  30 | train 2.643 (ppl   14.06) | valid 4.853 (ppl  128.13)
+epoch  35 | train 2.232 (ppl    9.32) | valid 4.853 (ppl  128.14)
+epoch  40 | train 2.000 (ppl    7.39) | valid 4.884 (ppl  132.15)
+early stop at epoch 42
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.3, 'lr': 0.0003, 'valid_ppl': 119.02, 'valid_chrf++': 8.24, 'best_epoch': 27}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.494 (ppl  243.12) | valid 5.647 (ppl  283.57) *
+epoch   2 | train 5.383 (ppl  217.71) | valid 5.544 (ppl  255.69) *
+epoch   3 | train 5.352 (ppl  210.97) | valid 5.521 (ppl  249.93) *
+epoch   4 | train 5.370 (ppl  214.88) | valid 5.494 (ppl  243.29) *
+epoch   5 | train 5.327 (ppl  205.74) | valid 5.518 (ppl  249.14)
+epoch   8 | train 5.222 (ppl  185.27) | valid 5.449 (ppl  232.55) *
+epoch  10 | train 5.195 (ppl  180.37) | valid 5.422 (ppl  226.30) *
+epoch  13 | train 5.118 (ppl  166.94) | valid 5.388 (ppl  218.84) *
+epoch  14 | train 5.135 (ppl  169.84) | valid 5.374 (ppl  215.69) *
+epoch  15 | train 5.282 (ppl  196.86) | valid 5.636 (ppl  280.28)
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.422 (ppl  226.27) | valid 5.561 (ppl  260.16) *
+epoch   2 | train 5.342 (ppl  209.01) | valid 5.509 (ppl  246.82) *
+epoch   3 | train 5.050 (ppl  156.08) | valid 5.269 (ppl  194.14) *
+epoch   4 | train 5.004 (ppl  148.97) | valid 5.204 (ppl  181.93) *
+epoch   5 | train 4.872 (ppl  130.56) | valid 5.167 (ppl  175.45) *
+epoch   6 | train 4.786 (ppl  119.77) | valid 5.140 (ppl  170.69) *
+epoch   7 | train 4.672 (ppl  106.95) | valid 5.068 (ppl  158.79) *
+epoch   8 | train 4.599 (ppl   99.41) | valid 5.030 (ppl  152.98) *
+epoch   9 | train 4.525 (ppl   92.30) | valid 5.016 (ppl  150.75) *
+epoch  10 | train 4.443 (ppl   85.07) | valid 5.007 (ppl  149.44) *
+epoch  11 | train 4.361 (ppl   78.32) | valid 4.992 (ppl  147.23) *
+epoch  12 | train 4.270 (ppl   71.53) | valid 4.961 (ppl  142.70) *
+epoch  13 | train 4.169 (ppl   64.68) | valid 4.904 (ppl  134.87) *
+epoch  15 | train 4.003 (ppl   54.75) | valid 4.920 (ppl  137.03)
+epoch  16 | train 3.903 (ppl   49.56) | valid 4.889 (ppl  132.88) *
+epoch  17 | train 3.801 (ppl   44.77) | valid 4.874 (ppl  130.82) *
+epoch  18 | train 3.717 (ppl   41.13) | valid 4.870 (ppl  130.38) *
+epoch  19 | train 3.618 (ppl   37.27) | valid 4.855 (ppl  128.42) *
+epoch  20 | train 3.525 (ppl   33.95) | valid 4.811 (ppl  122.83) *
+epoch  22 | train 3.328 (ppl   27.87) | valid 4.788 (ppl  120.12) *
+epoch  25 | train 3.080 (ppl   21.75) | valid 4.842 (ppl  126.70)
+epoch  27 | train 2.909 (ppl   18.34) | valid 4.779 (ppl  119.02) *
+epoch  30 | train 2.643 (ppl   14.06) | valid 4.853 (ppl  128.13)
+epoch  35 | train 2.232 (ppl    9.32) | valid 4.853 (ppl  128.14)
+epoch  40 | train 2.000 (ppl    7.39) | valid 4.884 (ppl  132.15)
+early stop at epoch 42
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.3, 'lr': 0.0003, 'valid_ppl': 119.02, 'valid_chrf++': 8.24, 'best_epoch': 27}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.494 (ppl  243.12) | valid 5.647 (ppl  283.57) *
+epoch   2 | train 5.383 (ppl  217.71) | valid 5.544 (ppl  255.69) *
+epoch   3 | train 5.352 (ppl  210.97) | valid 5.521 (ppl  249.93) *
+epoch   4 | train 5.370 (ppl  214.88) | valid 5.494 (ppl  243.29) *
+epoch   5 | train 5.327 (ppl  205.74) | valid 5.518 (ppl  249.14)
+epoch   8 | train 5.222 (ppl  185.27) | valid 5.449 (ppl  232.55) *
+epoch  10 | train 5.195 (ppl  180.37) | valid 5.422 (ppl  226.30) *
+epoch  13 | train 5.118 (ppl  166.94) | valid 5.388 (ppl  218.84) *
+epoch  14 | train 5.135 (ppl  169.84) | valid 5.374 (ppl  215.69) *
+epoch  15 | train 5.282 (ppl  196.86) | valid 5.636 (ppl  280.28)
+epoch  20 | train 5.728 (ppl  307.30) | valid 6.016 (ppl  409.80)
+epoch  25 | train 5.912 (ppl  369.55) | valid 6.350 (ppl  572.31)
+early stop at epoch 29
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.3, 'lr': 0.001, 'valid_ppl': 215.69, 'valid_chrf++': 2.39, 'best_epoch': 14}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.201 (ppl  181.42) | valid 5.462 (ppl  235.66) *
+epoch   2 | train 4.899 (ppl  134.22) | valid 5.201 (ppl  181.44) *
+epoch   3 | train 4.591 (ppl   98.60) | valid 5.035 (ppl  153.68) *
+epoch   4 | train 4.303 (ppl   73.92) | valid 4.914 (ppl  136.13) *
+epoch   5 | train 3.915 (ppl   50.14) | valid 4.813 (ppl  123.07) *
+epoch   6 | train 3.620 (ppl   37.34) | valid 4.727 (ppl  112.96) *
+epoch   7 | train 3.261 (ppl   26.08) | valid 4.632 (ppl  102.69) *
+epoch   9 | train 2.677 (ppl   14.55) | valid 4.574 (ppl   96.96) *
+epoch  10 | train 2.397 (ppl   10.99) | valid 4.563 (ppl   95.86) *
+epoch  11 | train 2.114 (ppl    8.28) | valid 4.541 (ppl   93.74) *
+epoch  12 | train 1.879 (ppl    6.54) | valid 4.523 (ppl   92.15) *
+epoch  15 | train 1.224 (ppl    3.40) | valid 4.559 (ppl   95.47)
+epoch  20 | train 0.497 (ppl    1.64) | valid 4.658 (ppl  105.39)
+epoch  25 | train 0.246 (ppl    1.28) | valid 4.731 (ppl  113.42)
+early stop at epoch 27
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.1, 'lr': 0.0003, 'valid_ppl': 92.15, 'valid_chrf++': 10.39, 'best_epoch': 12}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.387 (ppl  218.44) | valid 5.560 (ppl  259.94) *
+epoch   2 | train 5.220 (ppl  184.91) | valid 5.434 (ppl  229.01) *
+epoch   3 | train 5.140 (ppl  170.77) | valid 5.356 (ppl  211.77) *
+epoch   4 | train 5.029 (ppl  152.84) | valid 5.268 (ppl  194.05) *
+epoch   5 | train 4.951 (ppl  141.29) | valid 5.207 (ppl  182.46) *
+epoch   6 | train 4.807 (ppl  122.30) | valid 5.092 (ppl  162.72) *
+epoch   7 | train 4.766 (ppl  117.47) | valid 5.081 (ppl  160.92) *
+epoch   8 | train 4.681 (ppl  107.92) | valid 5.064 (ppl  158.17) *
+epoch  10 | train 4.616 (ppl  101.14) | valid 5.046 (ppl  155.33) *
+epoch  13 | train 4.533 (ppl   93.03) | valid 5.008 (ppl  149.56) *
+epoch  14 | train 4.490 (ppl   89.12) | valid 5.008 (ppl  149.55) *
+epoch  15 | train 4.455 (ppl   86.10) | valid 5.036 (ppl  153.84)
+epoch  20 | train 4.282 (ppl   72.41) | valid 5.053 (ppl  156.45)
+epoch  25 | train 4.141 (ppl   62.87) | valid 5.107 (ppl  165.24)
+early stop at epoch 29
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.1, 'lr': 0.001, 'valid_ppl': 149.55, 'valid_chrf++': 2.08, 'best_epoch': 14}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.423 (ppl  226.54) | valid 5.556 (ppl  258.89) *
+epoch   2 | train 5.307 (ppl  201.68) | valid 5.492 (ppl  242.73) *
+epoch   3 | train 5.043 (ppl  154.93) | valid 5.244 (ppl  189.44) *
+epoch   4 | train 4.987 (ppl  146.51) | valid 5.194 (ppl  180.15) *
+epoch   5 | train 4.847 (ppl  127.41) | valid 5.117 (ppl  166.90) *
+epoch   6 | train 4.771 (ppl  118.05) | valid 5.074 (ppl  159.76) *
+epoch   7 | train 4.658 (ppl  105.48) | valid 5.046 (ppl  155.44) *
+epoch   9 | train 4.504 (ppl   90.35) | valid 5.011 (ppl  150.03) *
+epoch  10 | train 4.431 (ppl   84.04) | valid 5.001 (ppl  148.53) *
+epoch  11 | train 4.354 (ppl   77.81) | valid 4.980 (ppl  145.45) *
+epoch  12 | train 4.236 (ppl   69.13) | valid 4.947 (ppl  140.79) *
+epoch  13 | train 4.164 (ppl   64.36) | valid 4.900 (ppl  134.34) *
+epoch  14 | train 4.071 (ppl   58.61) | valid 4.883 (ppl  132.09) *
+epoch  15 | train 3.976 (ppl   53.31) | valid 4.891 (ppl  133.10)
+epoch  18 | train 3.692 (ppl   40.14) | valid 4.838 (ppl  126.16) *
+epoch  20 | train 3.518 (ppl   33.71) | valid 4.866 (ppl  129.77)
+epoch  22 | train 3.331 (ppl   27.95) | valid 4.837 (ppl  126.10) *
+epoch  25 | train 3.069 (ppl   21.51) | valid 4.825 (ppl  124.54) *
+epoch  26 | train 2.975 (ppl   19.59) | valid 4.809 (ppl  122.61) *
+epoch  30 | train 2.621 (ppl   13.76) | valid 4.830 (ppl  125.27)
+epoch  35 | train 2.282 (ppl    9.79) | valid 4.883 (ppl  132.06)
+epoch  40 | train 2.058 (ppl    7.83) | valid 4.930 (ppl  138.33)
+early stop at epoch 41
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.3, 'lr': 0.0003, 'valid_ppl': 122.61, 'valid_chrf++': 7.67, 'best_epoch': 26}
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.428 (ppl  227.80) | valid 5.559 (ppl  259.46) *
+epoch   2 | train 5.358 (ppl  212.32) | valid 5.519 (ppl  249.36) *
+epoch   4 | train 5.223 (ppl  185.53) | valid 5.482 (ppl  240.21) *
+epoch   5 | train 5.159 (ppl  173.94) | valid 5.387 (ppl  218.65) *
+epoch   6 | train 5.140 (ppl  170.80) | valid 5.378 (ppl  216.55) *
+epoch   7 | train 5.115 (ppl  166.49) | valid 5.377 (ppl  216.46) *
+epoch   8 | train 5.081 (ppl  160.87) | valid 5.336 (ppl  207.67) *
+epoch  10 | train 5.073 (ppl  159.65) | valid 5.337 (ppl  207.92)
+epoch  15 | train 5.169 (ppl  175.73) | valid 5.521 (ppl  249.98)
+epoch  20 | train 5.160 (ppl  174.21) | valid 5.509 (ppl  246.86)
+early stop at epoch 23
+SWEEP {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 8, 'dropout': 0.3, 'lr': 0.001, 'valid_ppl': 207.67, 'valid_chrf++': 3.1, 'best_epoch': 8}
+best: {'layers': 3, 'hid_dim': 256, 'pf_dim': 512, 'heads': 4, 'dropout': 0.1, 'lr': 0.0003, 'valid_ppl': 89.03, 'valid_chrf++': 10.96, 'best_epoch': 13}

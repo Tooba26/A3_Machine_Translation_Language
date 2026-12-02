@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+app/frontend/node_modules/
+app/frontend/build/
+
+# Legacy v1 checkpoints (superseded by models/v2, ~70 MB of duplicates)
+models/Seq2SeqTransformer_*.pt
+app/model/
+
+# Source dictionary – third-party copyrighted material, cite instead of redistributing
+A_Digital_Khowar-English_Dictionary*.pdf
+A_Digital_Khowar-English_Dictionary*.docx
+
+# Video build intermediates
+demo/_build/
+
+# Unrelated to this project (ER diagram of another app)
+reports/figures/v1/ER_DIAGRAM.png
+
+# Fine-tuned NLLB-200 (1.2 GB) exceeds GitHub's 100 MB limit – regenerate with pipeline/finetune_nllb.py
+models/nllb-khowar/
+
+# Superseded experiment checkpoints (metrics/logs are kept)
+models/v2_initial/*.pt
+models/v2_vocab2000/*.pt
+
+# Local server logs
+*.log

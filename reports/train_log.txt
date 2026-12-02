@@ -1,0 +1,54 @@
+device: cuda
+subword vocab: en=1000 kh=1000
+
+=== general attention | 4.79M parameters ===
+epoch   1 | train 5.166 (ppl  175.21) | valid 5.433 (ppl  228.90) *
+epoch   2 | train 4.850 (ppl  127.79) | valid 5.148 (ppl  172.03) *
+epoch   3 | train 4.583 (ppl   97.82) | valid 5.021 (ppl  151.50) *
+epoch   4 | train 4.286 (ppl   72.69) | valid 4.952 (ppl  141.47) *
+epoch   5 | train 3.944 (ppl   51.63) | valid 4.831 (ppl  125.30) *
+epoch   6 | train 3.620 (ppl   37.35) | valid 4.689 (ppl  108.75) *
+epoch   7 | train 3.300 (ppl   27.11) | valid 4.636 (ppl  103.09) *
+epoch   8 | train 2.987 (ppl   19.83) | valid 4.596 (ppl   99.09) *
+epoch   9 | train 2.731 (ppl   15.34) | valid 4.539 (ppl   93.64) *
+epoch  10 | train 2.439 (ppl   11.47) | valid 4.507 (ppl   90.64) *
+epoch  13 | train 1.707 (ppl    5.51) | valid 4.489 (ppl   89.03) *
+epoch  15 | train 1.277 (ppl    3.59) | valid 4.584 (ppl   97.93)
+epoch  20 | train 0.501 (ppl    1.65) | valid 4.647 (ppl  104.23)
+epoch  25 | train 0.246 (ppl    1.28) | valid 4.699 (ppl  109.78)
+early stop at epoch 28
+
+=== multiplicative attention | 4.83M parameters ===
+epoch   1 | train 5.100 (ppl  164.04) | valid 5.338 (ppl  208.08) *
+epoch   2 | train 4.840 (ppl  126.43) | valid 5.166 (ppl  175.24) *
+epoch   3 | train 4.547 (ppl   94.35) | valid 5.012 (ppl  150.15) *
+epoch   4 | train 4.250 (ppl   70.13) | valid 4.930 (ppl  138.37) *
+epoch   5 | train 3.923 (ppl   50.53) | valid 4.859 (ppl  128.93) *
+epoch   6 | train 3.591 (ppl   36.26) | valid 4.774 (ppl  118.38) *
+epoch   7 | train 3.274 (ppl   26.42) | valid 4.728 (ppl  113.09) *
+epoch   8 | train 3.007 (ppl   20.23) | valid 4.663 (ppl  105.92) *
+epoch  10 | train 2.431 (ppl   11.37) | valid 4.658 (ppl  105.41) *
+epoch  11 | train 2.151 (ppl    8.60) | valid 4.645 (ppl  104.09) *
+epoch  13 | train 1.691 (ppl    5.43) | valid 4.644 (ppl  103.93) *
+epoch  15 | train 1.266 (ppl    3.55) | valid 4.678 (ppl  107.59)
+epoch  20 | train 0.508 (ppl    1.66) | valid 4.730 (ppl  113.29)
+epoch  25 | train 0.242 (ppl    1.27) | valid 4.884 (ppl  132.20)
+early stop at epoch 28
+
+=== additive attention | 4.86M parameters ===
+epoch   1 | train 5.207 (ppl  182.58) | valid 5.448 (ppl  232.37) *
+epoch   2 | train 4.877 (ppl  131.27) | valid 5.136 (ppl  170.05) *
+epoch   3 | train 4.576 (ppl   97.10) | valid 5.067 (ppl  158.64) *
+epoch   4 | train 4.202 (ppl   66.80) | valid 4.927 (ppl  137.91) *
+epoch   5 | train 3.883 (ppl   48.56) | valid 4.862 (ppl  129.28) *
+epoch   6 | train 3.549 (ppl   34.78) | valid 4.794 (ppl  120.74) *
+epoch   7 | train 3.235 (ppl   25.40) | valid 4.766 (ppl  117.41) *
+epoch   8 | train 2.923 (ppl   18.60) | valid 4.733 (ppl  113.60) *
+epoch   9 | train 2.672 (ppl   14.47) | valid 4.653 (ppl  104.86) *
+epoch  10 | train 2.392 (ppl   10.94) | valid 4.607 (ppl  100.18) *
+epoch  15 | train 1.264 (ppl    3.54) | valid 4.714 (ppl  111.49)
+epoch  20 | train 0.636 (ppl    1.89) | valid 4.772 (ppl  118.14)
+epoch  25 | train 0.376 (ppl    1.46) | valid 4.883 (ppl  132.00)
+early stop at epoch 25
+
+saved D:\2nd Semester\Natural Language Understanding\A3_data\reports\training_history.json
