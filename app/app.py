@@ -33,12 +33,19 @@ from text_norm import model_input_english, normalize_khowar  # noqa: E402
 translator = Translator()
 print(f"Loaded models: {list(translator.models)} on {translator.device}")
 
-# Optional transfer-learning model (models/nllb-khowar, ~1.2 GB, not stored in git).
+# Optional transfer-learning model (~1.2 GB, not stored in git). Uses the local copy in
+# models/nllb-khowar if present, otherwise downloads it from the Hugging Face Hub.
+NLLB_HUB_ID = os.environ.get("NLLB_MODEL", "ToobiBabe/nllb-200-khowar")
 nllb = None
-if (ROOT / "models" / "nllb-khowar" / "config.json").exists() and os.environ.get("DISABLE_NLLB") != "1":
-    from finetune_nllb import NLLBTranslator
-    nllb = NLLBTranslator()
-    print("Loaded fine-tuned NLLB-200")
+if os.environ.get("DISABLE_NLLB") != "1":
+    local = ROOT / "models" / "nllb-khowar"
+    source = local if (local / "config.json").exists() else NLLB_HUB_ID
+    try:
+        from finetune_nllb import NLLBTranslator
+        nllb = NLLBTranslator(source)
+        print(f"Loaded fine-tuned NLLB-200 from {source}")
+    except Exception as e:  # missing transformers, no network, etc. – serve the other models
+        print(f"NLLB-200 not loaded ({type(e).__name__}: {e})")
 
 LEXICON = pd.read_csv(DATA_DIR / "lexicon.csv").fillna("")
 SENTENCES = pd.read_csv(DATA_DIR / "sentences.csv").fillna("")

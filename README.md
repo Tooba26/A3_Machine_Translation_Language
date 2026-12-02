@@ -8,6 +8,8 @@ Machine translation from **English** into **Khowar** (کھوار), a low-resourc
 4. measures every model against two simple baselines, and
 5. serves all models through a **FastAPI + React web app**.
 
+🤗 **Fine-tuned model on Hugging Face:** [`ToobiBabe/nllb-200-khowar`](https://huggingface.co/ToobiBabe/nllb-200-khowar)
+
 > Course: Natural Language Understanding, Assignment 3 (Machine Translation + Attention)
 
 ---
@@ -154,6 +156,7 @@ A standard encoder–decoder Transformer whose **attention scoring function is s
 Final config: 3 encoder + 3 decoder layers, hidden 256, 4 heads, feed-forward 512, dropout 0.1, ~4.8M parameters, SentencePiece vocab 1,000 per language.
 
 ### 2. NLLB-200 fine-tuned (`pipeline/finetune_nllb.py`)
+- **Weights:** [huggingface.co/ToobiBabe/nllb-200-khowar](https://huggingface.co/ToobiBabe/nllb-200-khowar) (the model card includes usage code)
 - Base: `facebook/nllb-200-distilled-600M` (615M params).
 - NLLB has no Khowar, so the **Urdu code (`urd_Arab`)** is used for the target: same Perso-Arabic script and many shared loanwords.
 - Four Khowar-specific letters missing from NLLB's tokenizer are **reversibly mapped** onto unused Pashto/Sindhi letters, then mapped back after decoding.
@@ -318,7 +321,19 @@ python pipeline/train.py --attention all --layers 3 --heads 4 --dropout 0.1 --lr
 python pipeline/finetune_nllb.py          # optional, ~30 min on a 6 GB GPU
 python pipeline/evaluate.py               # metrics.json, test_predictions.csv, figures
 ```
-The trained Transformer checkpoints are already in `models/v2/`, so you can skip straight to the app. The fine-tuned NLLB model (1.2 GB) is **not** in git because it exceeds GitHub's file-size limit; run `finetune_nllb.py` to create it. The app runs without it, using the three Transformers.
+The trained Transformer checkpoints are already in `models/v2/`, so you can skip straight to the app. The fine-tuned NLLB model (1.2 GB) is too large for GitHub, so it is hosted on **[Hugging Face](https://huggingface.co/ToobiBabe/nllb-200-khowar)**. The app downloads it automatically on first start, or uses a local copy in `models/nllb-khowar/` if you ran `finetune_nllb.py`.
+
+Using the model directly:
+```python
+from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
+repo = "ToobiBabe/nllb-200-khowar"
+tok = AutoTokenizer.from_pretrained(repo, src_lang="eng_Latn", tgt_lang="urd_Arab")
+model = AutoModelForSeq2SeqLM.from_pretrained(repo)
+out = model.generate(**tok("I have come today.", return_tensors="pt"),
+                     forced_bos_token_id=tok.convert_tokens_to_ids("urd_Arab"), num_beams=4)
+# map back the 4 Khowar letters NLLB lacks (see pipeline/finetune_nllb.py)
+print(tok.decode(out[0], skip_special_tokens=True).translate(str.maketrans("ڇښږڃ", "ݯݰݱݮ")))
+```
 
 ### 3. Run the web app
 ```powershell
@@ -329,7 +344,7 @@ or manually:
 cd app && uvicorn app:app --port 8000          # backend  -> http://127.0.0.1:8000/docs
 cd app/frontend && npm start                    # frontend -> http://localhost:3000
 ```
-Set `DISABLE_NLLB=1` to skip loading NLLB.
+Set `DISABLE_NLLB=1` to skip loading NLLB (for example on a machine without a GPU or internet access).
 
 ### 4. Rebuild the demo video
 With both servers running: `python demo/make_video.py` (Windows; needs Playwright + Chrome, pyttsx3, imageio-ffmpeg).
